@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 12:59:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 12:59:18 +0000</lastBuildDate>
+    <item>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>UI-UX Pro Max is a design intelligence skill for coding agents: you describe what you want in plain words and it generates a complete design system, the pattern, the colors, the fonts, and the anti-patterns to avoid, drawing on 194 industry-specific rules. Instead of an agent guessing at a layout and landing on the same generic look every time, the skill hands it a coherent design language to work from, so the result looks like a designer chose it.</p>
+<p><strong>Stars:</strong> 153999</p>
+<p><strong>Practical use:</strong> Give your coding agent a real design system to follow so its interfaces stop looking like every other AI-made page.</p>
+<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>farion1231/cc-switch</title>
+      <link>https://github.com/farion1231/cc-switch</link>
+      <guid isPermaLink="true">https://github.com/farion1231/cc-switch</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>CC Switch is a desktop app that manages Claude Code, Codex, OpenCode, and more from one place. If you juggle several AI coding tools, each with its own settings file, switching between them or swapping API providers means hand-editing configuration files. CC Switch puts it in a window: switch providers in one click, manage your MCP servers, skills, and prompts, all without opening a config file.</p>
+<p><strong>Stars:</strong> 157074</p>
+<p><strong>Practical use:</strong> Manage all your AI coding tools and their API providers from one app instead of editing config files by hand.</p>
+<p><a href="https://github.com/farion1231/cc-switch">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>tt-a1i/archify</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <guid isPermaLink="true">https://github.com/tt-a1i/archify</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Archify is an agent skill that turns any idea, plan, or codebase into an interactive diagram you can explore and share. Instead of a static picture, you get a diagram you can click through, and it also diagnoses the architecture, pointing out where the structure is tangled, and walks you through pull requests so you can see what a change actually touches.</p>
+<p><strong>Stars:</strong> 99774</p>
+<p><strong>Practical use:</strong> Turn a codebase or an idea into an explorable diagram when you need to understand or explain how something is put together.</p>
+<p><a href="https://github.com/tt-a1i/archify">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>hieunc229/mailflare</title>
+      <link>https://github.com/hieunc229/mailflare</link>
+      <guid isPermaLink="true">https://github.com/hieunc229/mailflare</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Mailflare is a self-hosted alternative to Google Workspace: custom-domain email, calendar, drive, and booking, with built-in AI agents, that you run yourself on Cloudflare or Docker. Instead of paying a monthly per-user fee and keeping your mail on somebody else&#x27;s servers, you host the whole suite and your data stays on infrastructure you control.</p>
+<p><strong>Stars:</strong> 7640</p>
+<p><strong>Practical use:</strong> Run your own email, calendar, and drive on your own domain if you want off the big subscription suites.</p>
+<p><a href="https://github.com/hieunc229/mailflare">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>runkids/skillshare</title>
+      <link>https://github.com/runkids/skillshare</link>
+      <guid isPermaLink="true">https://github.com/runkids/skillshare</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Skillshare syncs your skills, agents, MCP connections, and plugins across all your AI coding tools with one command. The problem it solves is drift: you set up a skill in one tool and it is missing in the next, so you keep rebuilding the same setup. It also runs a built-in security audit before a skill reaches your agent, so a shared skill cannot quietly do something you did not expect.</p>
+<p><strong>Stars:</strong> 3334</p>
+<p><strong>Practical use:</strong> Keep the same skills and plugins on every coding agent you use, with a security check before anything new is installed.</p>
+<p><a href="https://github.com/runkids/skillshare">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>Owl-Listener/designer-skills</title>
+      <link>https://github.com/Owl-Listener/designer-skills</link>
+      <guid isPermaLink="true">https://github.com/Owl-Listener/designer-skills</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Designer Skills is a collection of 273 design skills and 76 commands across five collections for Claude Code and Gemini CLI, covering research, design systems, UX strategy, interaction, and critique. Instead of a coding agent designing by feel, it gets a large library of structured design knowledge to draw on, from how to research users to how to critique a finished screen.</p>
+<p><strong>Stars:</strong> 3498</p>
+<p><strong>Practical use:</strong> Give your coding agent a deep design library so its work covers research, strategy, and critique, not just layout.</p>
+<p><a href="https://github.com/Owl-Listener/designer-skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>firecrawl/firecrawl</title>
       <link>https://github.com/firecrawl/firecrawl</link>
