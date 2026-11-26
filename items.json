@@ -622,5 +622,13 @@
   "stars": 3498,
   "description": "Designer Skills is a collection of 273 design skills and 76 commands across five collections for Claude Code and Gemini CLI, covering research, design systems, UX strategy, interaction, and critique. Instead of a coding agent designing by feel, it gets a large library of structured design knowledge to draw on, from how to research users to how to critique a finished screen.",
   "usage": "Give your coding agent a deep design library so its work covers research, strategy, and critique, not just layout."
+ },
+ {
+  "repo": "n8n-io/nod",
+  "link": "https://github.com/n8n-io/nod",
+  "date": "2026-11-26",
+  "stars": 3771,
+  "description": "Nod, from the team behind n8n, is an open-source personal agent with its own computer, and it does errands instead of writing code. It chases unpaid invoices, cancels trials you forgot about, files month-end paperwork, books a team offsite, and preps your calls: every morning it reads your email, calendar, and news about the people you are meeting, then writes a one-page brief for each call. When you owe someone a reply it drafts it from your own documents, in your voice, and then waits, because it sends nothing and spends nothing until you say yes. It runs on your own machine, so your files, memories, and logins stay there, and it remembers your preferences, like who handles invoices, with every memory visible, editable, and deletable. The safety checks live in the software itself rather than in a text prompt, secrets never reach the AI model, and every action shows up in a usage log with its cost. It is free under the Apache 2.0 license, works with more than 20 AI providers or a ChatGPT Plus or Pro sign-in, and takes about ten minutes to set up on Mac, Windows, or Linux. It is a research preview, so pick a capable model and let it ask before it acts.",
+  "usage": "Hand Nod the admin chores that eat your afternoons, like chasing invoices and prepping for calls, and let it draft and research while you approve anything it sends or spends."
  }
 ]

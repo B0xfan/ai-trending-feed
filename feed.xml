@@ -5,7 +5,17 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 12:59:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 12:59:07 +0000</lastBuildDate>
+    <item>
+      <title>n8n-io/nod</title>
+      <link>https://github.com/n8n-io/nod</link>
+      <guid isPermaLink="true">https://github.com/n8n-io/nod</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Nod, from the team behind n8n, is an open-source personal agent with its own computer, and it does errands instead of writing code. It chases unpaid invoices, cancels trials you forgot about, files month-end paperwork, books a team offsite, and preps your calls: every morning it reads your email, calendar, and news about the people you are meeting, then writes a one-page brief for each call. When you owe someone a reply it drafts it from your own documents, in your voice, and then waits, because it sends nothing and spends nothing until you say yes. It runs on your own machine, so your files, memories, and logins stay there, and it remembers your preferences, like who handles invoices, with every memory visible, editable, and deletable. The safety checks live in the software itself rather than in a text prompt, secrets never reach the AI model, and every action shows up in a usage log with its cost. It is free under the Apache 2.0 license, works with more than 20 AI providers or a ChatGPT Plus or Pro sign-in, and takes about ten minutes to set up on Mac, Windows, or Linux. It is a research preview, so pick a capable model and let it ask before it acts.</p>
+<p><strong>Stars:</strong> 3771</p>
+<p><strong>Practical use:</strong> Hand Nod the admin chores that eat your afternoons, like chasing invoices and prepping for calls, and let it draft and research while you approve anything it sends or spends.</p>
+<p><a href="https://github.com/n8n-io/nod">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
