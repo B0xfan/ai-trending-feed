@@ -5,7 +5,17 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 12:59:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 12:59:14 +0000</lastBuildDate>
+    <item>
+      <title>obsidianmd/obsidian-skills</title>
+      <link>https://github.com/obsidianmd/obsidian-skills</link>
+      <guid isPermaLink="true">https://github.com/obsidianmd/obsidian-skills</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Obsidian Skills is the official Agent Skills package from the Obsidian team, and it teaches AI coding agents how to work with Obsidian, the notes app that keeps everything as plain text files you own. An agent that can write code can also write a Markdown file, but Obsidian has its own flavor of Markdown, with links between notes, databases called Bases, and whiteboards called JSON Canvas, and an agent that does not know those rules makes a mess of your vault. The package has seven skills: one for Obsidian-flavored Markdown, one for building Bases tables and views, a command-line skill for working with the vault and building plugins and themes, a headless skill for syncing and publishing vaults without opening the app, and three utilities for making Canvas whiteboards, pulling clean text out of messy web pages with Defuddle, and rendering Markdown templates from data with Knap. It works with nearly every agent out there, including Claude Code, ChatGPT, Cursor, GitHub Copilot, Grok Bot, Kiro, and OpenCode, and it is free and open source under the MIT license.</p>
+<p><strong>Stars:</strong> 54201</p>
+<p><strong>Practical use:</strong> If you keep notes in Obsidian, install it so your coding agent can organize, summarize, and build with your vault instead of fumbling the formatting.</p>
+<p><a href="https://github.com/obsidianmd/obsidian-skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>n8n-io/nod</title>
       <link>https://github.com/n8n-io/nod</link>
