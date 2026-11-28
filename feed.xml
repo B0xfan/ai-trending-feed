@@ -5,7 +5,47 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:59:09 +0000</lastBuildDate>
+    <item>
+      <title>tobi/qmd</title>
+      <link>https://github.com/tobi/qmd</link>
+      <guid isPermaLink="true">https://github.com/tobi/qmd</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>qmd is a small command-line search engine for your own documents: your notes, knowledge bases, meeting transcripts, and docs, all indexed locally on your machine. Instead of pasting pages of notes into a chat window so an AI assistant can find the right bit, you let the agent query qmd and it pulls back exactly the page it needs. It is built to track the current best approaches to local search while keeping everything on your own computer, so nothing leaves your machine.</p>
+<p><strong>Stars:</strong> 31680</p>
+<p><strong>Practical use:</strong> If you use Claude or another agent with a big pile of notes, point it at qmd so it can find the right page itself instead of you pasting notes into the chat.</p>
+<p><a href="https://github.com/tobi/qmd">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>bradautomates/claude-video</title>
+      <link>https://github.com/bradautomates/claude-video</link>
+      <guid isPermaLink="true">https://github.com/bradautomates/claude-video</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.</p>
+<p><strong>Stars:</strong> 22051</p>
+<p><strong>Practical use:</strong> Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through.</p>
+<p><a href="https://github.com/bradautomates/claude-video">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>microsoft/azure-skills</title>
+      <link>https://github.com/microsoft/azure-skills</link>
+      <guid isPermaLink="true">https://github.com/microsoft/azure-skills</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>azure-skills is Microsoft&#x27;s official agent plugin for working with Azure, the company&#x27;s cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.</p>
+<p><strong>Stars:</strong> 1682</p>
+<p><strong>Practical use:</strong> If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands.</p>
+<p><a href="https://github.com/microsoft/azure-skills">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>we-promise/sure</title>
+      <link>https://github.com/we-promise/sure</link>
+      <guid isPermaLink="true">https://github.com/we-promise/sure</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Sure is the community fork keeping the Maybe Finance personal finance app alive. Maybe was a free, open-source, self-hosted finance app that the original company spent nearly a million dollars building before shutting down, and this fork picks up where it left off so the project keeps going. You run it yourself, your money data stays on your own machine, and there is no subscription or company in the middle.</p>
+<p><strong>Stars:</strong> 18278</p>
+<p><strong>Practical use:</strong> If you want a free personal finance app you host yourself, run Sure to track your money without handing your data to a company.</p>
+<p><a href="https://github.com/we-promise/sure">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>obsidianmd/obsidian-skills</title>
       <link>https://github.com/obsidianmd/obsidian-skills</link>
