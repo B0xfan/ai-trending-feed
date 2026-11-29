@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -670,5 +670,53 @@
     "stars": 18278,
     "description": "Sure is the community fork keeping the Maybe Finance personal finance app alive. Maybe was a free, open-source, self-hosted finance app that the original company spent nearly a million dollars building before shutting down, and this fork picks up where it left off so the project keeps going. You run it yourself, your money data stays on your own machine, and there is no subscription or company in the middle.",
     "usage": "If you want a free personal finance app you host yourself, run Sure to track your money without handing your data to a company."
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "link": "https://github.com/NousResearch/hermes-agent",
+    "date": "2026-11-29",
+    "stars": 266902,
+    "description": "Hermes Agent, from Nous Research, is a personal AI assistant with a built-in learning loop: it watches how you work, creates little skills from experience, and improves them as it uses them. It searches its own past conversations, so the second time you ask for something it already knows your preferences, like a weekly summary kept short and plain, without being told again. You can run it on a cheap virtual server, a graphics card cluster, or a serverless setup that costs nearly nothing when idle, and there is a desktop app. It is free under the MIT license.",
+    "usage": "Try it if you want an assistant that gets smarter the more you use it instead of starting every conversation from scratch."
+  },
+  {
+    "repo": "mdiri-ai/SoduWork",
+    "link": "https://github.com/mdiri-ai/SoduWork",
+    "date": "2026-11-29",
+    "stars": 9087,
+    "description": "SoduWork is a self-hosted engine for teams that hand work to AI agents. Its tagline is the whole pitch: a chat ends with an answer, but a SoduWork request ends when the person who asked signs off. Somebody files a request, an AI agent does the work, a separate AI review checks it, and then the requester reviews and signs off; only then is it done. It works with Pi, OpenCode, the DeepSeek and Qwen Code harnesses, Kimi Code, and Codex, so a team is not locked into one company's tools, and it runs on your own machines with a desktop app and a web dashboard. It is brand new, created at the end of October, and already passed nine thousand stars.",
+    "usage": "Use it when your team hands real tasks to agents and the follow-through is getting messy; it keeps score until a human signs off."
+  },
+  {
+    "repo": "genspark-ai/genoffice",
+    "link": "https://github.com/genspark-ai/genoffice",
+    "date": "2026-11-29",
+    "stars": 13121,
+    "description": "GenOffice, from Genspark, is a free, open-source AI office suite: word processing, spreadsheets, slides, PDF editing, Markdown, and web pages in one place, with a built-in AI agent, on Mac, Windows, and Linux. The part that matters is the agent skill: it ships a command line tool and a skill for Claude Code, Codex, and Cursor, so your coding assistant can create and edit real Word, Excel, and PowerPoint files on your own computer. Ask for a slide deck from your notes and you get an actual PowerPoint file you can open and present. You bring your own AI key, so you pay only your model provider, and the project is free under the Apache license.",
+    "usage": "Use it when you want your coding assistant to write real office files you can open, not just describe them."
+  },
+  {
+    "repo": "Egonex-AI/Understand-Anything",
+    "link": "https://github.com/Egonex-AI/Understand-Anything",
+    "date": "2026-11-29",
+    "stars": 94872,
+    "description": "Understand Anything turns any codebase into an interactive knowledge graph, which is a fancy way of saying it draws you a map of the code. You can explore it, search it, and ask questions about it in plain language. Joining a new project, you ask where the login flow happens and it shows you the chain of files and functions involved, like a subway map of the code. It works with Claude Code, Codex, Cursor, Copilot, and the Gemini command line tool, so it meets you in whatever assistant you already use.",
+    "usage": "Ask it where things live in an unfamiliar codebase before you touch anything, instead of spending your first week reading files."
+  },
+  {
+    "repo": "BaaRai/ARTEX",
+    "link": "https://github.com/BaaRai/ARTEX",
+    "date": "2026-11-29",
+    "stars": 25179,
+    "description": "ARTEX is an autonomous penetration testing system: penetration testing is the job of trying to break into a system, with permission, to find the holes before a real attacker does. ARTEX does that job with a team of agents: a planner explores, worker agents run real security tools, and every finding is stored together with the network traffic that proves it. That evidence is the key detail: instead of a list of possible problems, each finding is bound to the actual requests and responses that show the hole exists. It is self-hosted, works with whichever AI model you choose, and is a community continuation of an earlier project under an open license. It gained more than eleven thousand five hundred stars in a single week. For authorized testing only, on systems you own or have written permission to test.",
+    "usage": "Point it at systems you own or have written permission to test, and get security findings with the evidence attached."
+  },
+  {
+    "repo": "erkamyaman/rust-anything",
+    "link": "https://github.com/erkamyaman/rust-anything",
+    "date": "2026-11-29",
+    "stars": 11359,
+    "description": "Rust Anything rewrites your app in Rust piece by piece, checking each piece against the original at every step so you know nothing broke along the way. Rust is a programming language famous for speed and safety, and lots of teams would love to move their slow parts into it, but rewriting a whole app is a huge and risky job. This tool takes the incremental path: it converts one piece at a time, runs checks to confirm the new piece behaves exactly like the old one, and only then moves on. It works with eleven languages on the way in, including TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, and PowerShell. It first appeared in mid-November, so it is only about two weeks old, and is under the Apache license.",
+    "usage": "Point it at the slowest function in a service and get the speed of Rust there, without a risky whole-app rewrite."
   }
 ]

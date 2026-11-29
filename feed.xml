@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:59:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:00:26 +0000</lastBuildDate>
+    <item>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Hermes Agent, from Nous Research, is a personal AI assistant with a built-in learning loop: it watches how you work, creates little skills from experience, and improves them as it uses them. It searches its own past conversations, so the second time you ask for something it already knows your preferences, like a weekly summary kept short and plain, without being told again. You can run it on a cheap virtual server, a graphics card cluster, or a serverless setup that costs nearly nothing when idle, and there is a desktop app. It is free under the MIT license.</p>
+<p><strong>Stars:</strong> 266902</p>
+<p><strong>Practical use:</strong> Try it if you want an assistant that gets smarter the more you use it instead of starting every conversation from scratch.</p>
+<p><a href="https://github.com/NousResearch/hermes-agent">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>mdiri-ai/SoduWork</title>
+      <link>https://github.com/mdiri-ai/SoduWork</link>
+      <guid isPermaLink="true">https://github.com/mdiri-ai/SoduWork</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>SoduWork is a self-hosted engine for teams that hand work to AI agents. Its tagline is the whole pitch: a chat ends with an answer, but a SoduWork request ends when the person who asked signs off. Somebody files a request, an AI agent does the work, a separate AI review checks it, and then the requester reviews and signs off; only then is it done. It works with Pi, OpenCode, the DeepSeek and Qwen Code harnesses, Kimi Code, and Codex, so a team is not locked into one company&#x27;s tools, and it runs on your own machines with a desktop app and a web dashboard. It is brand new, created at the end of October, and already passed nine thousand stars.</p>
+<p><strong>Stars:</strong> 9087</p>
+<p><strong>Practical use:</strong> Use it when your team hands real tasks to agents and the follow-through is getting messy; it keeps score until a human signs off.</p>
+<p><a href="https://github.com/mdiri-ai/SoduWork">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>genspark-ai/genoffice</title>
+      <link>https://github.com/genspark-ai/genoffice</link>
+      <guid isPermaLink="true">https://github.com/genspark-ai/genoffice</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>GenOffice, from Genspark, is a free, open-source AI office suite: word processing, spreadsheets, slides, PDF editing, Markdown, and web pages in one place, with a built-in AI agent, on Mac, Windows, and Linux. The part that matters is the agent skill: it ships a command line tool and a skill for Claude Code, Codex, and Cursor, so your coding assistant can create and edit real Word, Excel, and PowerPoint files on your own computer. Ask for a slide deck from your notes and you get an actual PowerPoint file you can open and present. You bring your own AI key, so you pay only your model provider, and the project is free under the Apache license.</p>
+<p><strong>Stars:</strong> 13121</p>
+<p><strong>Practical use:</strong> Use it when you want your coding assistant to write real office files you can open, not just describe them.</p>
+<p><a href="https://github.com/genspark-ai/genoffice">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>Egonex-AI/Understand-Anything</title>
+      <link>https://github.com/Egonex-AI/Understand-Anything</link>
+      <guid isPermaLink="true">https://github.com/Egonex-AI/Understand-Anything</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Understand Anything turns any codebase into an interactive knowledge graph, which is a fancy way of saying it draws you a map of the code. You can explore it, search it, and ask questions about it in plain language. Joining a new project, you ask where the login flow happens and it shows you the chain of files and functions involved, like a subway map of the code. It works with Claude Code, Codex, Cursor, Copilot, and the Gemini command line tool, so it meets you in whatever assistant you already use.</p>
+<p><strong>Stars:</strong> 94872</p>
+<p><strong>Practical use:</strong> Ask it where things live in an unfamiliar codebase before you touch anything, instead of spending your first week reading files.</p>
+<p><a href="https://github.com/Egonex-AI/Understand-Anything">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>BaaRai/ARTEX</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="true">https://github.com/BaaRai/ARTEX</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>ARTEX is an autonomous penetration testing system: penetration testing is the job of trying to break into a system, with permission, to find the holes before a real attacker does. ARTEX does that job with a team of agents: a planner explores, worker agents run real security tools, and every finding is stored together with the network traffic that proves it. That evidence is the key detail: instead of a list of possible problems, each finding is bound to the actual requests and responses that show the hole exists. It is self-hosted, works with whichever AI model you choose, and is a community continuation of an earlier project under an open license. It gained more than eleven thousand five hundred stars in a single week. For authorized testing only, on systems you own or have written permission to test.</p>
+<p><strong>Stars:</strong> 25179</p>
+<p><strong>Practical use:</strong> Point it at systems you own or have written permission to test, and get security findings with the evidence attached.</p>
+<p><a href="https://github.com/BaaRai/ARTEX">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>erkamyaman/rust-anything</title>
+      <link>https://github.com/erkamyaman/rust-anything</link>
+      <guid isPermaLink="true">https://github.com/erkamyaman/rust-anything</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Rust Anything rewrites your app in Rust piece by piece, checking each piece against the original at every step so you know nothing broke along the way. Rust is a programming language famous for speed and safety, and lots of teams would love to move their slow parts into it, but rewriting a whole app is a huge and risky job. This tool takes the incremental path: it converts one piece at a time, runs checks to confirm the new piece behaves exactly like the old one, and only then moves on. It works with eleven languages on the way in, including TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, and PowerShell. It first appeared in mid-November, so it is only about two weeks old, and is under the Apache license.</p>
+<p><strong>Stars:</strong> 11359</p>
+<p><strong>Practical use:</strong> Point it at the slowest function in a service and get the speed of Rust there, without a risky whole-app rewrite.</p>
+<p><a href="https://github.com/erkamyaman/rust-anything">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>tobi/qmd</title>
       <link>https://github.com/tobi/qmd</link>
