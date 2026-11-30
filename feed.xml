@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:00:01 +0000</lastBuildDate>
+    <item>
+      <title>gary23w/f-ck_data_brokers</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <guid isPermaLink="true">https://github.com/gary23w/f-ck_data_brokers</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>One free Python file that writes legal deletion letters to more than 600 registered data brokers and chases the ones that stay quiet. You give it only your name, email, and city, and it quotes the privacy law where you live, sends the letters from your own mailbox, reads the replies, tells you which excuse each broker is using, and writes the answer back. It also works as an MCP server, so you can ask Claude to run it for you, and a schedule mode covers the whole list in a few months with one weekly run. The honest catch: a deletion request has to say who you are, so some brokers will hear your name for the first time.</p>
+<p><strong>Stars:</strong> 2894</p>
+<p><strong>Practical use:</strong> Run it once a week to get your name removed from data brokers, or ask Claude to run it for you.</p>
+<p><a href="https://github.com/gary23w/f-ck_data_brokers">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>pierridotite/mobile-agent-testers</title>
+      <link>https://github.com/pierridotite/mobile-agent-testers</link>
+      <guid isPermaLink="true">https://github.com/pierridotite/mobile-agent-testers</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Twenty Claude Code agents on twenty phones at once, testing your app like brand-new users and writing bug reports with screenshots, on GitHub&#x27;s free runners. Each tester gets its own iPhone simulator or Android emulator and a persona, like an iPhone SE in Swedish at the largest text size or a Pixel zoomed to 200 percent, then explores, runs a feature end to end, reproduces a bug report, or compares two versions side by side. On LocalSend, twenty phones in fourteen languages found 46 distinct bugs in 69 minutes for $4.62 of model usage. Every screen lands on one map with a heat map of taps, and each Android tester&#x27;s tap-by-tap path can replay with no model at all, so a bug check flips from failing to passing once it is fixed.</p>
+<p><strong>Stars:</strong> 2902</p>
+<p><strong>Practical use:</strong> Test your phone app on twenty virtual phones at once for a few dollars and find the bugs real users would hit.</p>
+<p><a href="https://github.com/pierridotite/mobile-agent-testers">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>FrigadeHQ/yogurt</title>
+      <link>https://github.com/FrigadeHQ/yogurt</link>
+      <guid isPermaLink="true">https://github.com/FrigadeHQ/yogurt</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Private AI meeting notes with no bot in the call. Yogurt records your microphone and your computer&#x27;s audio, then transcribes and summarizes everything on your own machine: no account, no upload, nothing leaves your computer. It names speakers on Zoom, Teams, and Meet, handles 99 languages, and lets you ask questions across all your meetings, like what did we decide about pricing, and points you at the source. Transcription runs through Whisper or NVIDIA&#x27;s Parakeet, summaries come from a small open model running locally, and a local MCP server lets your assistant read your notes, off by default. It needs at least 8 GB of memory, and because no bot joins the call, nobody on the other end knows you are recording, so tell them.</p>
+<p><strong>Stars:</strong> 3929</p>
+<p><strong>Practical use:</strong> Take meeting notes that never leave your computer, and search or ask questions across all of them.</p>
+<p><a href="https://github.com/FrigadeHQ/yogurt">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>janestreet/agent_skills</title>
+      <link>https://github.com/janestreet/agent_skills</link>
+      <guid isPermaLink="true">https://github.com/janestreet/agent_skills</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Jane Street&#x27;s agent skills, starting with a single skill that turns any AI into a strict private teacher. The Socratic tutor tests what you know, maps the skill from level zero to five, then asks one question at a time, with spaced review and a final assessment at the end. Jane Street says it uses this inside the company day to day and decided to share it, and you do not even need Claude Code: you paste the skill file into any chatbot and say, teach me. It is MIT licensed.</p>
+<p><strong>Stars:</strong> 12416</p>
+<p><strong>Practical use:</strong> Paste the Socratic tutor skill into any chatbot and get taught one question at a time, with review built in.</p>
+<p><a href="https://github.com/janestreet/agent_skills">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>alesha-pro/llm.asm</title>
+      <link>https://github.com/alesha-pro/llm.asm</link>
+      <guid isPermaLink="true">https://github.com/alesha-pro/llm.asm</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Somebody wrote the program that runs an AI model by hand, in assembly, the rawest language a computer has. The whole thing is 12 kilobytes, not megabytes, and on the author&#x27;s benchmark it runs 18 to 36 percent faster than llama.cpp, the standard tool for this job. The same repo has a bootable bare-metal operating system, 25 kilobytes, that boots in under a tenth of a second and runs the model with no operating system underneath it at all, plus a from-scratch Mini-GPT trainer with a live Braille display in the terminal so you can watch it learn. The model&#x27;s brain is still a file of about 600 megabytes, and the code is written for Intel and AMD chips, so you will probably never install it, but it is one of the wildest pieces of engineering of the year.</p>
+<p><strong>Stars:</strong> 3965</p>
+<p><strong>Practical use:</strong> Study how the rawest possible LLM runtime works, and watch a model train in a terminal display made of Braille.</p>
+<p><a href="https://github.com/alesha-pro/llm.asm">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>storytold/craft-anything</title>
+      <link>https://github.com/storytold/craft-anything</link>
+      <guid isPermaLink="true">https://github.com/storytold/craft-anything</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Point it at any website, app, or game and a coding agent builds your own version, then checks it against the original and refines it until it is close. It works in four steps: study, build, check, and ready. First it inspects the original, screenshots at three screen widths, colors, fonts, spacing, visible text. Then your coding agent, Claude Code first, builds a new project from scratch. Then it compares the two and lists what does not match yet. One test team rebuilt a whole website from screenshots alone and got it 91 percent alike. The inspection half needs no AI at all: it is a pure Rust engine with 320 tools, each also a command-line and MCP tool. Clean room mode, the default, only works from what you can see, like a visitor sees the website. It is early alpha and dual licensed MIT or Apache.</p>
+<p><strong>Stars:</strong> 46120</p>
+<p><strong>Practical use:</strong> Rebuild a site, app, or game you admire as a learning exercise, starting from screenshots alone.</p>
+<p><a href="https://github.com/storytold/craft-anything">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>NousResearch/hermes-agent</title>
       <link>https://github.com/NousResearch/hermes-agent</link>

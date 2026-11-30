@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -718,5 +718,53 @@
     "stars": 11359,
     "description": "Rust Anything rewrites your app in Rust piece by piece, checking each piece against the original at every step so you know nothing broke along the way. Rust is a programming language famous for speed and safety, and lots of teams would love to move their slow parts into it, but rewriting a whole app is a huge and risky job. This tool takes the incremental path: it converts one piece at a time, runs checks to confirm the new piece behaves exactly like the old one, and only then moves on. It works with eleven languages on the way in, including TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, and PowerShell. It first appeared in mid-November, so it is only about two weeks old, and is under the Apache license.",
     "usage": "Point it at the slowest function in a service and get the speed of Rust there, without a risky whole-app rewrite."
+  },
+  {
+    "repo": "gary23w/f-ck_data_brokers",
+    "link": "https://github.com/gary23w/f-ck_data_brokers",
+    "date": "2026-11-30",
+    "stars": 2894,
+    "description": "One free Python file that writes legal deletion letters to more than 600 registered data brokers and chases the ones that stay quiet. You give it only your name, email, and city, and it quotes the privacy law where you live, sends the letters from your own mailbox, reads the replies, tells you which excuse each broker is using, and writes the answer back. It also works as an MCP server, so you can ask Claude to run it for you, and a schedule mode covers the whole list in a few months with one weekly run. The honest catch: a deletion request has to say who you are, so some brokers will hear your name for the first time.",
+    "usage": "Run it once a week to get your name removed from data brokers, or ask Claude to run it for you."
+  },
+  {
+    "repo": "pierridotite/mobile-agent-testers",
+    "link": "https://github.com/pierridotite/mobile-agent-testers",
+    "date": "2026-11-30",
+    "stars": 2902,
+    "description": "Twenty Claude Code agents on twenty phones at once, testing your app like brand-new users and writing bug reports with screenshots, on GitHub's free runners. Each tester gets its own iPhone simulator or Android emulator and a persona, like an iPhone SE in Swedish at the largest text size or a Pixel zoomed to 200 percent, then explores, runs a feature end to end, reproduces a bug report, or compares two versions side by side. On LocalSend, twenty phones in fourteen languages found 46 distinct bugs in 69 minutes for $4.62 of model usage. Every screen lands on one map with a heat map of taps, and each Android tester's tap-by-tap path can replay with no model at all, so a bug check flips from failing to passing once it is fixed.",
+    "usage": "Test your phone app on twenty virtual phones at once for a few dollars and find the bugs real users would hit."
+  },
+  {
+    "repo": "FrigadeHQ/yogurt",
+    "link": "https://github.com/FrigadeHQ/yogurt",
+    "date": "2026-11-30",
+    "stars": 3929,
+    "description": "Private AI meeting notes with no bot in the call. Yogurt records your microphone and your computer's audio, then transcribes and summarizes everything on your own machine: no account, no upload, nothing leaves your computer. It names speakers on Zoom, Teams, and Meet, handles 99 languages, and lets you ask questions across all your meetings, like what did we decide about pricing, and points you at the source. Transcription runs through Whisper or NVIDIA's Parakeet, summaries come from a small open model running locally, and a local MCP server lets your assistant read your notes, off by default. It needs at least 8 GB of memory, and because no bot joins the call, nobody on the other end knows you are recording, so tell them.",
+    "usage": "Take meeting notes that never leave your computer, and search or ask questions across all of them."
+  },
+  {
+    "repo": "janestreet/agent_skills",
+    "link": "https://github.com/janestreet/agent_skills",
+    "date": "2026-11-30",
+    "stars": 12416,
+    "description": "Jane Street's agent skills, starting with a single skill that turns any AI into a strict private teacher. The Socratic tutor tests what you know, maps the skill from level zero to five, then asks one question at a time, with spaced review and a final assessment at the end. Jane Street says it uses this inside the company day to day and decided to share it, and you do not even need Claude Code: you paste the skill file into any chatbot and say, teach me. It is MIT licensed.",
+    "usage": "Paste the Socratic tutor skill into any chatbot and get taught one question at a time, with review built in."
+  },
+  {
+    "repo": "alesha-pro/llm.asm",
+    "link": "https://github.com/alesha-pro/llm.asm",
+    "date": "2026-11-30",
+    "stars": 3965,
+    "description": "Somebody wrote the program that runs an AI model by hand, in assembly, the rawest language a computer has. The whole thing is 12 kilobytes, not megabytes, and on the author's benchmark it runs 18 to 36 percent faster than llama.cpp, the standard tool for this job. The same repo has a bootable bare-metal operating system, 25 kilobytes, that boots in under a tenth of a second and runs the model with no operating system underneath it at all, plus a from-scratch Mini-GPT trainer with a live Braille display in the terminal so you can watch it learn. The model's brain is still a file of about 600 megabytes, and the code is written for Intel and AMD chips, so you will probably never install it, but it is one of the wildest pieces of engineering of the year.",
+    "usage": "Study how the rawest possible LLM runtime works, and watch a model train in a terminal display made of Braille."
+  },
+  {
+    "repo": "storytold/craft-anything",
+    "link": "https://github.com/storytold/craft-anything",
+    "date": "2026-11-30",
+    "stars": 46120,
+    "description": "Point it at any website, app, or game and a coding agent builds your own version, then checks it against the original and refines it until it is close. It works in four steps: study, build, check, and ready. First it inspects the original, screenshots at three screen widths, colors, fonts, spacing, visible text. Then your coding agent, Claude Code first, builds a new project from scratch. Then it compares the two and lists what does not match yet. One test team rebuilt a whole website from screenshots alone and got it 91 percent alike. The inspection half needs no AI at all: it is a pure Rust engine with 320 tools, each also a command-line and MCP tool. Clean room mode, the default, only works from what you can see, like a visitor sees the website. It is early alpha and dual licensed MIT or Apache.",
+    "usage": "Rebuild a site, app, or game you admire as a learning exercise, starting from screenshots alone."
   }
 ]
