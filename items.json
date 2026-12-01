@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -766,5 +766,53 @@
     "stars": 46120,
     "description": "Point it at any website, app, or game and a coding agent builds your own version, then checks it against the original and refines it until it is close. It works in four steps: study, build, check, and ready. First it inspects the original, screenshots at three screen widths, colors, fonts, spacing, visible text. Then your coding agent, Claude Code first, builds a new project from scratch. Then it compares the two and lists what does not match yet. One test team rebuilt a whole website from screenshots alone and got it 91 percent alike. The inspection half needs no AI at all: it is a pure Rust engine with 320 tools, each also a command-line and MCP tool. Clean room mode, the default, only works from what you can see, like a visitor sees the website. It is early alpha and dual licensed MIT or Apache.",
     "usage": "Rebuild a site, app, or game you admire as a learning exercise, starting from screenshots alone."
+  },
+  {
+    "repo": "nexu-io/opengame",
+    "link": "https://github.com/nexu-io/opengame",
+    "date": "2026-12-01",
+    "stars": 4400,
+    "description": "OpenGame, from the Nexu team, calls itself the first super game agent: it helps a coding agent build, remix, and publish real games in Unity and Unreal, the two big professional game engines. You start from 25 built-in playable templates or remix one of more than 100 viral games that ship with it, then your agent builds the game with you, and when it is ready you can publish to TapTap, WeChat, Douyin, Telegram, and itch.io, or turn it into a playable ad. It works with more than 20 coding agents, including Claude Code, Codex, and DeepSeek. Created November 25, 2026, it is less than a week old and already has about 4,400 stars, gaining roughly 1,100 in the last seven days.",
+    "usage": "Go from a game idea to a playable game on people's phones, with a coding agent doing the building in Unity or Unreal."
+  },
+  {
+    "repo": "erkamyaman/unslop-anything",
+    "link": "https://github.com/erkamyaman/unslop-anything",
+    "date": "2026-12-01",
+    "stars": 1602,
+    "description": "Unslop Anything is a skill for coding agents that finds and fixes the tell-tale signs of AI-generated design in apps and websites: the purple gradient background, the same rounded cards in a row, the generic hero section with three feature boxes underneath. It audits your app, points out where it looks machine-made, and guides your coding agent through focused redesign passes until it looks like a person with taste made it. It works with six different coding agents, is free under the MIT license, and was created in early November 2026. Its readme is dedicated to Vincent van Gogh, with the line that users do not hate your purple gradient, they hate what you did to the back button.",
+    "usage": "Run it over an AI-built app or site to catch the generic look and redesign it until it feels hand-crafted."
+  },
+  {
+    "repo": "sol1560/Captae",
+    "link": "https://github.com/sol1560/Captae",
+    "date": "2026-12-01",
+    "stars": 1619,
+    "description": "Captae is a local media downloader and library for Mac, Windows, and Linux. Paste a link or click download next to a video in your browser, and it picks the quality, downloads the file, and adds it to a library you can search by subtitles, so if you remember a line someone said in a video but not which video, you can just search for the words. AI assistants like Claude and Cursor can drive it through an MCP connection to download videos, find footage, and transcribe it for you. Everything stays on your own computer: your files, your media, your login sessions, nothing goes to a cloud server. It handles YouTube, Bilibili, X, TikTok, and Instagram, among others, is open source under the AGPL license, and was created November 26, 2026.",
+    "usage": "Keep a searchable library of videos you download on your own machine, and let your assistant find clips and transcribe them for you."
+  },
+  {
+    "repo": "XinaTian/MROffice",
+    "link": "https://github.com/XinaTian/MROffice",
+    "date": "2026-12-01",
+    "stars": 5467,
+    "description": "MROffice is an open-source AI office suite that claims to be the closest open-source office suite to Microsoft Office. It covers documents, spreadsheets, presentations, PDFs, and even code, all in the browser, and every editor has a Copilot built in that edits real Word, Excel, and PowerPoint files with you. It also has an MCP server, so Claude, ChatGPT, Cursor, and Codex can create and edit your office files directly, and you can embed the whole suite in your own app with one line of code. Created in early November 2026, it has about 5,467 stars and gained nearly 600 in the last week.",
+    "usage": "Run your own office suite with an AI helper in every editor, and let your coding assistant edit real Word and Excel files directly."
+  },
+  {
+    "repo": "DeadInternetStudios/100x-engineer-skill",
+    "link": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "date": "2026-12-01",
+    "stars": 3106,
+    "description": "100x Engineer Skill, from Dead Internet Studios and built by a former Cursor engineer, is a skill that turns prompts into formally verified, production-ready code. Formally verified means the code is not just checked against a few tests, but checked against a formal proof, a mathematical argument that it does what it is supposed to do, like the difference between a bridge that looks sturdy and one an engineer has calculated will hold the weight. As a skill it teaches your coding agent a method, not just a trick. Created November 23, 2026, it has about 3,106 stars and was the number one trending agent skill on November 27.",
+    "usage": "Teach your coding agent a method for producing code you can actually trust, checked by proof rather than just a few passing tests."
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "link": "https://github.com/nexu-io/open-design",
+    "date": "2026-12-01",
+    "stars": 110520,
+    "description": "OpenDesign, from the team at Nexu, is a local-first design workspace with 139 agent skills built in. You open a project and your coding agent can see the files, preview the design, and make changes through an MCP connection, the standard plug that lets an AI assistant talk to other software. The workspace handles motion, prototypes, websites, apps, dashboards, presentations, images, and video, and your team can share feedback and iterate together in the same place. It just crossed 110,000 stars, has been around since April 2026, and picked up about 1,100 stars this week alone.",
+    "usage": "Give your coding agent a proper design studio to work in, with 139 skills covering everything from prototypes to video."
   }
 ]

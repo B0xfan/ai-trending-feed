@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:59:12 +0000</lastBuildDate>
+    <item>
+      <title>nexu-io/opengame</title>
+      <link>https://github.com/nexu-io/opengame</link>
+      <guid isPermaLink="true">https://github.com/nexu-io/opengame</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenGame, from the Nexu team, calls itself the first super game agent: it helps a coding agent build, remix, and publish real games in Unity and Unreal, the two big professional game engines. You start from 25 built-in playable templates or remix one of more than 100 viral games that ship with it, then your agent builds the game with you, and when it is ready you can publish to TapTap, WeChat, Douyin, Telegram, and itch.io, or turn it into a playable ad. It works with more than 20 coding agents, including Claude Code, Codex, and DeepSeek. Created November 25, 2026, it is less than a week old and already has about 4,400 stars, gaining roughly 1,100 in the last seven days.</p>
+<p><strong>Stars:</strong> 4400</p>
+<p><strong>Practical use:</strong> Go from a game idea to a playable game on people&#x27;s phones, with a coding agent doing the building in Unity or Unreal.</p>
+<p><a href="https://github.com/nexu-io/opengame">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>erkamyaman/unslop-anything</title>
+      <link>https://github.com/erkamyaman/unslop-anything</link>
+      <guid isPermaLink="true">https://github.com/erkamyaman/unslop-anything</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Unslop Anything is a skill for coding agents that finds and fixes the tell-tale signs of AI-generated design in apps and websites: the purple gradient background, the same rounded cards in a row, the generic hero section with three feature boxes underneath. It audits your app, points out where it looks machine-made, and guides your coding agent through focused redesign passes until it looks like a person with taste made it. It works with six different coding agents, is free under the MIT license, and was created in early November 2026. Its readme is dedicated to Vincent van Gogh, with the line that users do not hate your purple gradient, they hate what you did to the back button.</p>
+<p><strong>Stars:</strong> 1602</p>
+<p><strong>Practical use:</strong> Run it over an AI-built app or site to catch the generic look and redesign it until it feels hand-crafted.</p>
+<p><a href="https://github.com/erkamyaman/unslop-anything">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>sol1560/Captae</title>
+      <link>https://github.com/sol1560/Captae</link>
+      <guid isPermaLink="true">https://github.com/sol1560/Captae</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Captae is a local media downloader and library for Mac, Windows, and Linux. Paste a link or click download next to a video in your browser, and it picks the quality, downloads the file, and adds it to a library you can search by subtitles, so if you remember a line someone said in a video but not which video, you can just search for the words. AI assistants like Claude and Cursor can drive it through an MCP connection to download videos, find footage, and transcribe it for you. Everything stays on your own computer: your files, your media, your login sessions, nothing goes to a cloud server. It handles YouTube, Bilibili, X, TikTok, and Instagram, among others, is open source under the AGPL license, and was created November 26, 2026.</p>
+<p><strong>Stars:</strong> 1619</p>
+<p><strong>Practical use:</strong> Keep a searchable library of videos you download on your own machine, and let your assistant find clips and transcribe them for you.</p>
+<p><a href="https://github.com/sol1560/Captae">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>XinaTian/MROffice</title>
+      <link>https://github.com/XinaTian/MROffice</link>
+      <guid isPermaLink="true">https://github.com/XinaTian/MROffice</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>MROffice is an open-source AI office suite that claims to be the closest open-source office suite to Microsoft Office. It covers documents, spreadsheets, presentations, PDFs, and even code, all in the browser, and every editor has a Copilot built in that edits real Word, Excel, and PowerPoint files with you. It also has an MCP server, so Claude, ChatGPT, Cursor, and Codex can create and edit your office files directly, and you can embed the whole suite in your own app with one line of code. Created in early November 2026, it has about 5,467 stars and gained nearly 600 in the last week.</p>
+<p><strong>Stars:</strong> 5467</p>
+<p><strong>Practical use:</strong> Run your own office suite with an AI helper in every editor, and let your coding assistant edit real Word and Excel files directly.</p>
+<p><a href="https://github.com/XinaTian/MROffice">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>DeadInternetStudios/100x-engineer-skill</title>
+      <link>https://github.com/DeadInternetStudios/100x-engineer-skill</link>
+      <guid isPermaLink="true">https://github.com/DeadInternetStudios/100x-engineer-skill</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>100x Engineer Skill, from Dead Internet Studios and built by a former Cursor engineer, is a skill that turns prompts into formally verified, production-ready code. Formally verified means the code is not just checked against a few tests, but checked against a formal proof, a mathematical argument that it does what it is supposed to do, like the difference between a bridge that looks sturdy and one an engineer has calculated will hold the weight. As a skill it teaches your coding agent a method, not just a trick. Created November 23, 2026, it has about 3,106 stars and was the number one trending agent skill on November 27.</p>
+<p><strong>Stars:</strong> 3106</p>
+<p><strong>Practical use:</strong> Teach your coding agent a method for producing code you can actually trust, checked by proof rather than just a few passing tests.</p>
+<p><a href="https://github.com/DeadInternetStudios/100x-engineer-skill">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>nexu-io/open-design</title>
+      <link>https://github.com/nexu-io/open-design</link>
+      <guid isPermaLink="true">https://github.com/nexu-io/open-design</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenDesign, from the team at Nexu, is a local-first design workspace with 139 agent skills built in. You open a project and your coding agent can see the files, preview the design, and make changes through an MCP connection, the standard plug that lets an AI assistant talk to other software. The workspace handles motion, prototypes, websites, apps, dashboards, presentations, images, and video, and your team can share feedback and iterate together in the same place. It just crossed 110,000 stars, has been around since April 2026, and picked up about 1,100 stars this week alone.</p>
+<p><strong>Stars:</strong> 110520</p>
+<p><strong>Practical use:</strong> Give your coding agent a proper design studio to work in, with 139 skills covering everything from prototypes to video.</p>
+<p><a href="https://github.com/nexu-io/open-design">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>gary23w/f-ck_data_brokers</title>
       <link>https://github.com/gary23w/f-ck_data_brokers</link>
