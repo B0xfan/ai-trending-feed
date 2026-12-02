@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:59:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:59:44 +0000</lastBuildDate>
+    <item>
+      <title>heydamir/unslop</title>
+      <link>https://github.com/heydamir/unslop</link>
+      <guid isPermaLink="true">https://github.com/heydamir/unslop</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Unslop is a skill for Claude Code, Codex, and Google Antigravity that turns a generic, AI-looking interface into a designed one. Its creator, Damir Sokolovsky, ran a series on X called Unslopping, where he took those familiar vibecoded screens, purple gradients, glowing buttons, emoji labels, shouty copy, uneven spacing, and redesigned them live, pass by pass, like a designer doing a redline review. Then he turned that whole process into a skill. You point it at your screen, and it finds the slop first, then sets a direction based on your actual product and fixes the screen step by step. It works with the frameworks people actually use, like Next.js, React, Vue, Svelte, and Tailwind, plus plain HTML and CSS, on dashboards, apps, and landing pages, and even on a live site when all you have is a link. The important part is that it is not a template: a template gives every app the same look, which is just a different kind of slop. Unslop reads your product first and picks a direction that fits it, so a finance dashboard gets a different treatment from a music app. Created on October 29, it already has more than twenty-five thousand stars, one of the fastest climbs we have seen for a design tool. The reason is simple: AI can now build a working app in an afternoon, so the difference between a good app and a forgettable one is no longer whether it works, it is whether it looks like somebody cared.</p>
+<p><strong>Stars:</strong> 25039</p>
+<p><strong>Practical use:</strong> Point it at an AI-built interface and let it redesign the screen to look like a designer worked on it, instead of shipping the same generic purple-gradient look.</p>
+<p><a href="https://github.com/heydamir/unslop">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>composio-community/awesome-codex-skills</title>
+      <link>https://github.com/composio-community/awesome-codex-skills</link>
+      <guid isPermaLink="true">https://github.com/composio-community/awesome-codex-skills</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Awesome Codex Skills is a curated list of practical skills for automating workflows across the Codex command line and API, built by the Composio community. Codex is OpenAI&#x27;s coding agent, and when OpenAI folded the Codex product line into its main offering, it left a gap: there was no official first-party directory of community skills for Codex. So the community built one. It is not a pile of links but a list somebody actually maintains, with pull requests welcome, and it has around seventeen thousand stars, which tells you how hungry people are for a map of this territory. The timing matters: within about seventy-two hours, three competing skills directories appeared, and this one was the Codex-native entry. The lesson is that the directory itself has become the valuable thing. A skill is only useful if you can find it and trust it, and a directory does both jobs: it collects the good ones and signals which ones are maintained.</p>
+<p><strong>Stars:</strong> 17495</p>
+<p><strong>Practical use:</strong> Find maintained, practical skills for automating workflows with the Codex CLI and API instead of hunting through scattered repos.</p>
+<p><a href="https://github.com/composio-community/awesome-codex-skills">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>earendil-works/pi</title>
+      <link>https://github.com/earendil-works/pi</link>
+      <guid isPermaLink="true">https://github.com/earendil-works/pi</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Pi is a coding agent, but really it is a harness, the frame that holds the agent together. Think of it like the chassis of a car: the engine is the language model, and Pi is everything around it, the steering, the dashboard, and the doors. What makes Pi different is how little it assumes. It ships with strong defaults, but it is built to be taken apart and rebuilt for your workflow: you can add extensions and skills, change the prompt templates and the themes, then bundle all of that up as a Pi package and share it with other people through npm or git. It has more than one hundred twenty thousand stars, which puts it in the very top tier of open source projects, and it has been around since August 2025, so this is not an overnight spike, it is a slow build that keeps climbing. The reason it is climbing now is that everyone is building their own agent setup and wants a frame they can make their own instead of a black box they have to accept as is. A product like Claude Code gives you a finished coding agent, great when you want to get going fast. Pi gives you the pieces to build your own, better when you want something that fits the way you already work. And because the whole thing is open source, you can read every line of it, which matters when the agent is going to touch your code.</p>
+<p><strong>Stars:</strong> 125223</p>
+<p><strong>Practical use:</strong> Build your own coding agent on a frame you can take apart and rebuild for your workflow, instead of accepting a black-box product.</p>
+<p><a href="https://github.com/earendil-works/pi">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>oomol-lab/open-connector</title>
+      <link>https://github.com/oomol-lab/open-connector</link>
+      <guid isPermaLink="true">https://github.com/oomol-lab/open-connector</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Open Connector, from Oomol Lab, is an open-source auth gateway that connects more than 1,700 software services to AI agents. It solves a problem every agent runs into sooner or later: your agent can write code all day, but the moment it needs to actually do something in the real world, like send an email, check a calendar, or update a spreadsheet, it needs permission to talk to that app, and every app has its own login dance, its own tokens, its own rules. Open Connector is a gateway that handles all of that in one place. You connect once, and then your agent can reach those services through a software kit, a command line tool, an MCP server, a web connection, or an open API standard. The key word is self-hostable: you can run it on your own machine, which matters if you do not want your logins sitting on somebody else&#x27;s server. It has about six thousand three hundred stars and was created in June, so it has been quietly growing while the flashier agent projects got the headlines. But if agents are going to do real work, something like this has to exist, and a self-hosted gateway narrows the circle of trust back down: your credentials live on your machine, and the agent borrows them through the gateway instead of collecting them itself.</p>
+<p><strong>Stars:</strong> 6330</p>
+<p><strong>Practical use:</strong> Let your agent reach the apps you already use, email, calendar, spreadsheets, and more, through one gateway, with your logins kept on your own machine.</p>
+<p><a href="https://github.com/oomol-lab/open-connector">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>jackulau/coding.sh</title>
+      <link>https://github.com/jackulau/coding.sh</link>
+      <guid isPermaLink="true">https://github.com/jackulau/coding.sh</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Coding.sh is an open-source, local-first observability and evals layer for AI agents: observability is just a grown-up word for being able to see what happened. You ask Claude Code to fix a bug, it spins up sub-agents, those sub-agents call tools, and twenty minutes later you have a fix, but you have no idea what it did or what it cost. Coding.sh traces all of that on your own machine: it shows you each session, how long it took, which model it used, and roughly what it cost in tokens. It also runs evals, graded tests for your agent, so you can check whether your agent actually does the job well instead of just trusting that it does. It works with Claude Code, Codex, Cursor, and others. It is tiny right now, only about three hundred twenty stars, and it was created on November 7, so it is genuinely new. But the idea is a big one, because the moment agents start spending your money and touching your files, you want a receipt. A tool like this turns a session into a record you can replay, see where it went wrong, and compare one run against another. That is how you get from a clever demo to a reliable workflow.</p>
+<p><strong>Stars:</strong> 324</p>
+<p><strong>Practical use:</strong> Get a receipt for what your agent did and what it cost, and grade it against tests so you know when it gets worse.</p>
+<p><a href="https://github.com/jackulau/coding.sh">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>blotato/contentskills</title>
+      <link>https://github.com/blotato/contentskills</link>
+      <guid isPermaLink="true">https://github.com/blotato/contentskills</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Content Skills, from Blotato, is a set of skills that turns your AI agent into a content creator. You give your agent one raw video take, just you talking to a camera, and it can edit that take, add effects and themes and captions, write the script, build a storyboard, schedule the finished post to social media, and even set up automatic direct messages to turn viewers into customers. It comes with more than one hundred themes and effects, and it works with Claude Code, Codex, Cursor, OpenClaw, Gemini CLI, GitHub Copilot, and more. One demo shows a single raw take turned into twenty different finished looks; another shows a faceless video where the agent wrote the script and a free voice read it. The audience is worth naming: this is not built for a big media team with an editing suite, it is built for a solo creator, a small founder, or a shop owner who needs to post every day and cannot hire an editor. One person, one camera, one take, and the agent does the rest. It is small, about four hundred thirty stars, and it was created on November 21, so it is brand new. But it points at something real: the same agents that write your code are now being pointed at your marketing, your videos, and your audience.</p>
+<p><strong>Stars:</strong> 435</p>
+<p><strong>Practical use:</strong> Turn one raw video take into finished, scheduled social posts with captions and DM follow-ups, without hiring an editor.</p>
+<p><a href="https://github.com/blotato/contentskills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>nexu-io/opengame</title>
       <link>https://github.com/nexu-io/opengame</link>
