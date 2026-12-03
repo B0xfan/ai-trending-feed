@@ -5,7 +5,17 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:59:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:59:39 +0000</lastBuildDate>
+    <item>
+      <title>Jakeschincariol/replica-skill</title>
+      <link>https://github.com/Jakeschincariol/replica-skill</link>
+      <guid isPermaLink="true">https://github.com/Jakeschincariol/replica-skill</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Replica Skill is a set of eleven free skills for Claude Code that clones any app, step by step. You point it at an app you like and Recon reverse-engineers it from public pages, screenshots, and your own account, mapping its screens, flows, and features. Architect plans the stack and database, Design rebuilds the look with your own colors and fonts, Build recreates the app screen by screen, and Backend wires up sign-up, payments, and integrations. Test clicks through every flow hunting for bugs, and Diff scores your clone against the original with a real parity number. The cleverest step is Entrepreneur, which reads real user reviews of the original app and turns the top complaints into a fix plan and a positioning angle, so your version is the one its users wish existed. Brand gives it a new name and look and sweeps the code clean of anything copied, Launch writes the landing page and pricing, and Deploy ships it on your own domain. It rebuilds what an app does, never what it owns: no code, logos, copy, content, or trademarks, and it only reads public pages and your own account. It is free under the MIT license, with no signup and no API key.</p>
+<p><strong>Stars:</strong> 11255</p>
+<p><strong>Practical use:</strong> Clone an app you admire and launch your own version that fixes what its users complain about, or just use the Entrepreneur skill for free market research from public reviews.</p>
+<p><a href="https://github.com/Jakeschincariol/replica-skill">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>heydamir/unslop</title>
       <link>https://github.com/heydamir/unslop</link>
