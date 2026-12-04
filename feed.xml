@@ -5,7 +5,57 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:59:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:03:04 +0000</lastBuildDate>
+    <item>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenUI, from Thesys, is an open standard for generative UI: when you ask an AI assistant a question, instead of answering in plain text it can build you a live interface, like a dashboard with a chart, a table, and a filter you can click. The problem it solves is cost and speed: early generative interfaces made the model spit out a huge pile of JSON to describe the screen. OpenUI centers on a compact streaming language called OpenUI Lang, so the model sends short, tight instructions and the screen renders progressively as they arrive, using up to 67 percent fewer tokens than the equivalent JSON. You define the library of components the model is allowed to build with, charts, forms, tables, and layouts, and it works across React, Vue, Svelte, and Angular, with ready-made chat layouts if you want to move fast.</p>
+<p><strong>Stars:</strong> 16758</p>
+<p><strong>Practical use:</strong> If you are building an AI product, let your assistant show instead of tell: build live interfaces from a chat answer, using far fewer tokens than JSON.</p>
+<p><a href="https://github.com/thesysdev/openui">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>andrewyng/openworker</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenWorker, from Andrew Ng, is an open-source AI coworker desktop app that does real work for you: turn a folder of meeting notes into a one-page brief of key decisions and open questions, research a topic, review code, scan for security risks, and pull together documents, spreadsheets, and reports, connecting to tools you already use like GitHub, Slack, email, and calendar. It runs on your own machine and you bring your own model, a cloud provider or a local model through Ollama, so your conversations, keys, and files stay local. It is governed by design: every action is approval gated by default, dangerous operations are human only, and every tool call is recorded in an audit trail. It also sandboxes what the agent runs, so a command lands inside a sealed box with only that session&#x27;s folders and an allow list of network hosts. For developers there is a second half, the Harness SDK, for building your own agentic desktop or web apps with the agent loop, tool calls, approvals, and streaming handled for you. It is open source under the MIT license.</p>
+<p><strong>Stars:</strong> 20196</p>
+<p><strong>Practical use:</strong> Get a governed AI coworker on your own computer that asks before it writes and records everything it does, or use the SDK to build your own agentic app.</p>
+<p><a href="https://github.com/andrewyng/openworker">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>anthropics/formal-math</title>
+      <link>https://github.com/anthropics/formal-math</link>
+      <guid isPermaLink="true">https://github.com/anthropics/formal-math</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Formal-math, from Anthropic, is a collection of machine-checked mathematical proofs written in Lean 4, a system that verifies every step of a proof the way a spell checker verifies spelling, except with much higher stakes. Some of these proofs were produced by Claude itself: one claims to refute the Exponential Time Hypothesis, a famous open question in computer science about whether certain problems can ever be solved fast; another claims to prove that VP does not equal VNP, a cousin of the biggest unsolved problem in the field; and there is work on the Riemann zeta function, one of the most famous problems in mathematics. A word of caution: a formal proof still needs the mathematical community to read the statement itself and agree it says what it claims to say. The honest version is that Claude produced machine-checked formalizations of some extremely hard results, and the community is now reading them.</p>
+<p><strong>Stars:</strong> 1849</p>
+<p><strong>Practical use:</strong> Read the frontier: inspect machine-checked proofs produced by Claude, including claimed results on famous open problems, and judge them for yourself.</p>
+<p><a href="https://github.com/anthropics/formal-math">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>VoltAgent/awesome-design-md</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <guid isPermaLink="true">https://github.com/VoltAgent/awesome-design-md</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Awesome-design-md, from VoltAgent, is a collection of DESIGN.md files distilled from the design systems of more than 130 popular brands, from Anthropic and OpenAI to Figma, Notion, and Linear. A DESIGN.md file is a plain-text document that an AI coding agent reads to understand how a user interface should look: the colors, fonts, spacing, button shapes, and general mood. You drop one into your project and tell your coding agent to build a page that looks like it, and it works because the files are written in Markdown, the format language models read best, with no Figma export or complicated schema. It is the antidote to the generic look AI agents produce by default, the purple gradients and glowing buttons people call AI slop: a DESIGN.md file gives the agent taste. The repository is ranked among the top 150 projects on all of GitHub.</p>
+<p><strong>Stars:</strong> 132449</p>
+<p><strong>Practical use:</strong> Drop a DESIGN.md file into your project so your coding agent builds UI that looks like a designer touched it instead of generic AI slop.</p>
+<p><a href="https://github.com/VoltAgent/awesome-design-md">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>yc-software/qm</title>
+      <link>https://github.com/yc-software/qm</link>
+      <guid isPermaLink="true">https://github.com/yc-software/qm</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>QM, from Y Combinator, is a multiplayer agent harness for teams: a shared AI coworker that lives in Slack and on the web, which everyone on the team uses together. Every person gets their own isolated workspace, and every channel or project room gets its own scoped memory, files, and permissions. The agents are always on: they keep working on schedules and incoming messages while you are away, and you can ask them to search internal notes, email, documents, and the web all at once, triage an inbox on a schedule, or watch a repository, run the tests, and open a pull request. The key difference from the hosted assistants from the big labs is that QM runs in your own cloud, with your own models and your own keys, and you can switch models whenever you want. It is built on an agent loop called Pi and is open source under the MIT license.</p>
+<p><strong>Stars:</strong> 16225</p>
+<p><strong>Practical use:</strong> Give your whole team a shared AI colleague in Slack that runs in your own cloud, with scoped memory and permissions per person and per room.</p>
+<p><a href="https://github.com/yc-software/qm">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>Jakeschincariol/replica-skill</title>
       <link>https://github.com/Jakeschincariol/replica-skill</link>
