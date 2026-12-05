@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -910,5 +910,45 @@
     "stars": 16225,
     "description": "QM, from Y Combinator, is a multiplayer agent harness for teams: a shared AI coworker that lives in Slack and on the web, which everyone on the team uses together. Every person gets their own isolated workspace, and every channel or project room gets its own scoped memory, files, and permissions. The agents are always on: they keep working on schedules and incoming messages while you are away, and you can ask them to search internal notes, email, documents, and the web all at once, triage an inbox on a schedule, or watch a repository, run the tests, and open a pull request. The key difference from the hosted assistants from the big labs is that QM runs in your own cloud, with your own models and your own keys, and you can switch models whenever you want. It is built on an agent loop called Pi and is open source under the MIT license.",
     "usage": "Give your whole team a shared AI colleague in Slack that runs in your own cloud, with scoped memory and permissions per person and per room."
+  },
+  {
+    "repo": "Infisical/infisical",
+    "link": "https://github.com/Infisical/infisical",
+    "date": "2026-12-05",
+    "stars": 31628,
+    "description": "Infisical is an open-source platform for managing secrets, which is the industry word for the passwords, keys, and tokens that let software talk to other software. It keeps all of those credentials in one vault, with versioning, rotation, and leak prevention built in, plus certificates and privileged access management, and you can self-host it on your own servers under the MIT license. What is driving it today is a new feature called Agent Vault, built for the moment when AI agents need to call real services. Instead of handing an agent your keys, the agent sends its request through a proxy and the real credential is attached at the network boundary on the way out, so the agent itself never sees the secret and a tricked agent has nothing to leak. You group the services an agent may call into access bundles, one per job, with time-bound sessions that expire on their own, and every request is logged in an encrypted record stored in your own storage. It works with Claude Code, Codex, OpenCode, and agents you build yourself.",
+    "usage": "Let your coding agents call GitHub, Slack, and your model provider without ever handing them a real API key."
+  },
+  {
+    "repo": "jundot/omlx",
+    "link": "https://github.com/jundot/omlx",
+    "date": "2026-12-05",
+    "stars": 24321,
+    "description": "oMLX is an LLM inference server built for Apple Silicon, the chips in modern Macs, using Apple's MLX framework. You install it, it sits in your macOS menu bar, and it serves models to anything that speaks the OpenAI API, the standard plug most AI tools expect, so instead of paying a cloud provider every time you ask a model a question, you run the model on your own Mac and point your tools at it. The clever part is a tiered cache: it keeps the conversation notes a model uses often in fast memory and moves the rest to your solid-state drive, restoring them later instead of recomputing them, even after you restart the server. It also batches requests together so several tools can use the model at once, has a built-in chat window, downloads models straight from Hugging Face, and has a special optimization for Claude Code so your coding assistant can use a smaller local model without timing out on long jobs. There is even an experimental feature that splits one model across two Macs. It is open source under the Apache license.",
+    "usage": "Turn your Mac into a private model server for your coding tools, instead of paying a cloud provider per question."
+  },
+  {
+    "repo": "unslothai/unsloth",
+    "link": "https://github.com/unslothai/unsloth",
+    "date": "2026-12-05",
+    "stars": 80979,
+    "description": "Unsloth calls itself the first desktop app to run and train models, and it does the whole loop in one place. Running a model is asking it questions; training is teaching it new things, like fine-tuning it on your own documents or your own style of writing. Its claim is that it trains models twice as fast while using 70 percent less memory, and it does it on ordinary hardware, Windows, Linux, and Mac, with Nvidia, AMD, and Intel graphics cards. It supports the newest models, Qwen 4, DeepSeek 4.1, and Gemma 4, plus image models like Flux. You can run a model, chat with it, hook it up to Claude Code or Codex with a single command, and let it browse the web, edit files on your desktop, and fill out forms, with sandboxing that limits which files it can touch. You can even reach your models from your phone through a secure link. The project has been around since 2023 and has more than 80,000 stars, which puts it in the top tier of everything on GitHub, not just AI projects.",
+    "usage": "Run and fine-tune models on your own machine, and connect them to your coding agent with one command."
+  },
+  {
+    "repo": "Niko1221/Strata",
+    "link": "https://github.com/Niko1221/Strata",
+    "date": "2026-12-05",
+    "stars": 51492,
+    "description": "Strata is the friendly face of the local AI wave: big AI models on any consumer hardware, with a one-click install. You download the app for Windows, Linux, or Mac, pick a model, and start chatting. No account, no command line, no configuration. It was created in September 2026, so it is barely two months old and already one of the most starred projects covered here. The part that solves the hardest question in local AI, will this model even fit on my machine, is its model packs sized for your graphics card: a 12-gigabyte card gets the compact pack, 24 gigabytes the balanced pack, 32 the ultra pack, and every pack starts on a 6-gigabyte card or a Mac with 16 gigabytes of memory, running faster with more. It works with Nvidia, AMD, Intel, and Apple Silicon, which is almost unheard of, one project covering all four is rare. Once it is running, your coding tools, Claude Code, Codex, and OpenCode, can connect to it through the standard API, so your assistant runs on a model sitting in your own living room.",
+    "usage": "The simplest possible start for running a big model locally: download it, pick a model, chat."
+  },
+  {
+    "repo": "figma/mcp-server-guide",
+    "link": "https://github.com/figma/mcp-server-guide",
+    "date": "2026-12-05",
+    "stars": 2299,
+    "description": "The Figma MCP server guide is Figma's official instructions for connecting Figma to your AI coding agent, and it is the smallest project of the day at just over 2,000 stars but possibly the most practical. MCP, the Model Context Protocol, is the standard plug that lets an agent reach outside tools. You connect the Figma server to Claude Code, Cursor, VS Code, or the Gemini command line tool, then copy the link to a frame or a layer in Figma, paste it into your agent's chat, and the agent pulls the design context through the server, the colors, spacing, components, and layout, and then writes the code. It goes further than reading: in beta, the agent can write back to the canvas, creating and updating frames and components in your Figma file, using your design system as the source of truth. It can generate placeholder images, turn a web page into a Figma design, and through a feature called Code Connect, reuse your actual components so the generated code matches your codebase instead of inventing new buttons every time. The guide spends a lot of time on best practices: name your layers properly, use components for anything reused, use variables for spacing, color, and type, and tell the agent which tools to use when it picks the wrong one.",
+    "usage": "Point your coding agent at a Figma frame and have it build the design, using your real components."
   }
 ]
