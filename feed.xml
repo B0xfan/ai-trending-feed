@@ -5,7 +5,17 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:59:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:58:54 +0000</lastBuildDate>
+    <item>
+      <title>RinDig/icm-architect</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <guid isPermaLink="true">https://github.com/RinDig/icm-architect</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>ICM Architect is an agent skill built on Interpretable Context Methodology, a method from a research paper by Van Clief and McDermott, with a simple idea: replace a tangle of multi-agent orchestration code with nothing but folders. Numbered folders carry the sequence of steps, the folder hierarchy decides what context the agent sees at each moment, and plain Markdown files carry the state of the work, so one agent reading the right files at the right moment can do the work of a whole multi-agent framework, and a person can see exactly where things stand just by looking at the files. It has two modes. Build takes a process, idea, or problem described in plain language and scaffolds the smallest workspace that can carry it, built from three primitives, sequences, shelves, and catalogs, combined into five forms like pipelines and knowledge bundles. Restructure audits an existing messy folder, sorts every file into one of five buckets, catalog, contract, factory, product, or dead, traces what points at each file, and proposes a migration map that waits for your approval before anything moves. Every step ends at a checkpoint, a person, a script, or a small model, so a wrong turn gets caught before the next step amplifies it, and the walk test asks whether a stranger with no memory of the project could orient itself from the files alone. The workspaces are plain folders and Markdown with an agents.md entry file, so they work with Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, and more, and it ships with optional Python scripts using only the standard library. It is MIT licensed, and notably the skill itself was built by Claude and the Cursor agent.</p>
+<p><strong>Stars:</strong> 6671</p>
+<p><strong>Practical use:</strong> If you use a coding agent and your project folder has grown messy, point restructure mode at it to see your files sorted into catalog, contract, factory, product, and dead, or use build mode to scaffold a small checked workspace for any multi-step process an agent will run.</p>
+<p><a href="https://github.com/RinDig/icm-architect">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>Infisical/infisical</title>
       <link>https://github.com/Infisical/infisical</link>
