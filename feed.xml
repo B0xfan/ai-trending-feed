@@ -5,7 +5,47 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:58:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:59:21 +0000</lastBuildDate>
+    <item>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Basalt is a local inference engine built on the Strata engine and tuned for one specific chip: NVIDIA&#x27;s Blackwell GPUs, the newest generation, including the RTX 50-series cards and the DGX Spark desktop machines. Big open models are split into hundreds of small pieces called experts, and only a tiny slice is active for any given word; Basalt keeps the busy pieces on the graphics card and spills the rest into regular system memory, and it speaks the same standard interfaces as the big commercial services, so a coding agent can point at it without knowing the difference. Some models it supports can hold around a million tokens of context in memory. It is free and open source under the MIT license, but you need a Blackwell card or a Spark machine and to be comfortable installing software yourself.</p>
+<p><strong>Stars:</strong> 3795</p>
+<p><strong>Practical use:</strong> Run large open models like DeepSeek, Qwen, or Gemma at top speed on a Blackwell GPU you already own, with no cloud and no token bills.</p>
+<p><a href="https://github.com/jesdga95/basalt">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Magnitude is an open-source inference engine that spreads a model across your GPU, RAM, and SSD so it runs on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a plain CPU, and it figures out the best way to run a model on whatever machine you have: the pieces you are using right now stay on the graphics card, the ones you will probably need next sit in regular memory, and the rest wait on your solid-state drive, fetched up the chain before they are needed. It compiles optimized code for your exact hardware, picks the best helper model to guess the next word ahead of time, and shrinks its memory use when you are not chatting so your computer stays responsive. Once the model is downloaded you need no internet connection at all, and it connects to Claude Code, Codex, or OpenCode with one click. It is free under the Apache license.</p>
+<p><strong>Stars:</strong> 11039</p>
+<p><strong>Practical use:</strong> Run serious AI models privately on whatever computer you already own, with no cloud, no token bills, and no internet needed after setup.</p>
+<p><a href="https://github.com/magnitudedev/magnitude">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>jackwener/OpenCLI</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <guid isPermaLink="true">https://github.com/jackwener/OpenCLI</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenCLI turns any website into a command-line tool your AI agent can use through your logged-in browser. Most agents can only work with websites that have a proper programming interface; OpenCLI installs a small browser extension in Chrome and lets the agent drive your real browser, your real logged-in session, with simple commands: navigate here, click that, read this, type that in. It comes with ready-made adapters for sites like Reddit and X, so common tasks are one command, and the commands return structured answers the agent can reason about instead of guessing from screenshots. It is a powerful idea with an obvious tension: the agent is operating with your identity, your logins, and your sessions.</p>
+<p><strong>Stars:</strong> 31965</p>
+<p><strong>Practical use:</strong> Let your coding agent check notifications, pull posts, or fill in forms on any website you are logged into, the way you would yourself.</p>
+<p><a href="https://github.com/jackwener/OpenCLI">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Decepticon is an autonomous hacking agent for red-team security testing: a red team is hired to attack a company&#x27;s systems the way a real attacker would, to find the holes before the bad guys do, and Decepticon automates that job. You give it a target you own and rules about what it is allowed to touch, and it runs a full attack chain by itself: reconnaissance, breaking in, escalating its access, and moving sideways through the network, with sixteen specialist agents each handling one phase, coordinated by a central planner. Commands run inside a sandboxed Kali Linux environment on an isolated network. On the industry benchmark XBOW it passed 102 out of 104 challenges. It is open source under the Apache license, usable from a terminal, as a library, or plugged into Claude Code and Codex.</p>
+<p><strong>Stars:</strong> 8221</p>
+<p><strong>Practical use:</strong> If you are on the security side, test your own systems with an agent that attacks like a real adversary, under rules you set.</p>
+<p><a href="https://github.com/BitterSecurity/Decepticon">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>RinDig/icm-architect</title>
       <link>https://github.com/RinDig/icm-architect</link>

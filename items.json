@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -958,5 +958,37 @@
     "stars": 6671,
     "description": "ICM Architect is an agent skill built on Interpretable Context Methodology, a method from a research paper by Van Clief and McDermott, with a simple idea: replace a tangle of multi-agent orchestration code with nothing but folders. Numbered folders carry the sequence of steps, the folder hierarchy decides what context the agent sees at each moment, and plain Markdown files carry the state of the work, so one agent reading the right files at the right moment can do the work of a whole multi-agent framework, and a person can see exactly where things stand just by looking at the files. It has two modes. Build takes a process, idea, or problem described in plain language and scaffolds the smallest workspace that can carry it, built from three primitives, sequences, shelves, and catalogs, combined into five forms like pipelines and knowledge bundles. Restructure audits an existing messy folder, sorts every file into one of five buckets, catalog, contract, factory, product, or dead, traces what points at each file, and proposes a migration map that waits for your approval before anything moves. Every step ends at a checkpoint, a person, a script, or a small model, so a wrong turn gets caught before the next step amplifies it, and the walk test asks whether a stranger with no memory of the project could orient itself from the files alone. The workspaces are plain folders and Markdown with an agents.md entry file, so they work with Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, and more, and it ships with optional Python scripts using only the standard library. It is MIT licensed, and notably the skill itself was built by Claude and the Cursor agent.",
     "usage": "If you use a coding agent and your project folder has grown messy, point restructure mode at it to see your files sorted into catalog, contract, factory, product, and dead, or use build mode to scaffold a small checked workspace for any multi-step process an agent will run."
+  },
+  {
+    "repo": "jesdga95/basalt",
+    "link": "https://github.com/jesdga95/basalt",
+    "date": "2026-12-07",
+    "stars": 3795,
+    "description": "Basalt is a local inference engine built on the Strata engine and tuned for one specific chip: NVIDIA's Blackwell GPUs, the newest generation, including the RTX 50-series cards and the DGX Spark desktop machines. Big open models are split into hundreds of small pieces called experts, and only a tiny slice is active for any given word; Basalt keeps the busy pieces on the graphics card and spills the rest into regular system memory, and it speaks the same standard interfaces as the big commercial services, so a coding agent can point at it without knowing the difference. Some models it supports can hold around a million tokens of context in memory. It is free and open source under the MIT license, but you need a Blackwell card or a Spark machine and to be comfortable installing software yourself.",
+    "usage": "Run large open models like DeepSeek, Qwen, or Gemma at top speed on a Blackwell GPU you already own, with no cloud and no token bills."
+  },
+  {
+    "repo": "magnitudedev/magnitude",
+    "link": "https://github.com/magnitudedev/magnitude",
+    "date": "2026-12-07",
+    "stars": 11039,
+    "description": "Magnitude is an open-source inference engine that spreads a model across your GPU, RAM, and SSD so it runs on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a plain CPU, and it figures out the best way to run a model on whatever machine you have: the pieces you are using right now stay on the graphics card, the ones you will probably need next sit in regular memory, and the rest wait on your solid-state drive, fetched up the chain before they are needed. It compiles optimized code for your exact hardware, picks the best helper model to guess the next word ahead of time, and shrinks its memory use when you are not chatting so your computer stays responsive. Once the model is downloaded you need no internet connection at all, and it connects to Claude Code, Codex, or OpenCode with one click. It is free under the Apache license.",
+    "usage": "Run serious AI models privately on whatever computer you already own, with no cloud, no token bills, and no internet needed after setup."
+  },
+  {
+    "repo": "jackwener/OpenCLI",
+    "link": "https://github.com/jackwener/OpenCLI",
+    "date": "2026-12-07",
+    "stars": 31965,
+    "description": "OpenCLI turns any website into a command-line tool your AI agent can use through your logged-in browser. Most agents can only work with websites that have a proper programming interface; OpenCLI installs a small browser extension in Chrome and lets the agent drive your real browser, your real logged-in session, with simple commands: navigate here, click that, read this, type that in. It comes with ready-made adapters for sites like Reddit and X, so common tasks are one command, and the commands return structured answers the agent can reason about instead of guessing from screenshots. It is a powerful idea with an obvious tension: the agent is operating with your identity, your logins, and your sessions.",
+    "usage": "Let your coding agent check notifications, pull posts, or fill in forms on any website you are logged into, the way you would yourself."
+  },
+  {
+    "repo": "BitterSecurity/Decepticon",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "date": "2026-12-07",
+    "stars": 8221,
+    "description": "Decepticon is an autonomous hacking agent for red-team security testing: a red team is hired to attack a company's systems the way a real attacker would, to find the holes before the bad guys do, and Decepticon automates that job. You give it a target you own and rules about what it is allowed to touch, and it runs a full attack chain by itself: reconnaissance, breaking in, escalating its access, and moving sideways through the network, with sixteen specialist agents each handling one phase, coordinated by a central planner. Commands run inside a sandboxed Kali Linux environment on an isolated network. On the industry benchmark XBOW it passed 102 out of 104 challenges. It is open source under the Apache license, usable from a terminal, as a library, or plugged into Claude Code and Codex.",
+    "usage": "If you are on the security side, test your own systems with an agent that attacks like a real adversary, under rules you set."
   }
 ]
