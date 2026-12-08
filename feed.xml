@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:59:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:59:33 +0000</lastBuildDate>
+    <item>
+      <title>wrong-nebula/sculta</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
+      <guid isPermaLink="true">https://github.com/wrong-nebula/sculta</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Sculta is a tiny replacement for headless Blender, built specifically for AI agents that need to make 3D models. Blender, the free 3D modeling program, is a huge download of about 950 megabytes, and agents normally drive it through fragile scripts. Sculta throws away everything an agent does not need, no menus, no windows, no mouse, and rebuilds just the modeling engine from scratch in Rust, in a single file of about 1.7 megabytes. Instead of fifty lines of script, the agent writes short plain commands, like box, then bevel, then shell, then cut, and out comes the part. On a test suite of twelve models it was about 77 to 89 times faster at starting up and exporting, used about three and a half times fewer tokens, and got the model right 95 to 100 percent of the time, versus about 79 percent for headless Blender. It exports all the standard formats, has a built-in renderer that needs no graphics card, and talks to agents through MCP, the standard plug that lets an agent use outside tools. It was created on December 2 and picked up about thirteen thousand stars in less than a week. It is free under the GPL license, and it used to be called Forma, so you may still see the old name around.</p>
+<p><strong>Stars:</strong> 13460</p>
+<p><strong>Practical use:</strong> Let a coding agent design real 3D parts, like a bracket or an enclosure, and export a file a 3D printer or machine shop can use.</p>
+<p><a href="https://github.com/wrong-nebula/sculta">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>microsoft/FreeHand</title>
+      <link>https://github.com/microsoft/FreeHand</link>
+      <guid isPermaLink="true">https://github.com/microsoft/FreeHand</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>FreeHand, from Microsoft&#x27;s research team, is an agent harness, the wrapper program that runs an AI agent, built on the opposite philosophy from most harnesses. Most harnesses pile on tools, rules, guardrails, and preset workflows. FreeHand gives a strong model about two hundred words of instructions, one single tool, which is just a command line, and control over its own context, the model&#x27;s working memory. It also shows the model a little meter for context, cost, and time, so the model can pace itself. Microsoft tested it against Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness across five test suites, and FreeHand scored highest and cost least in every setting, averaging about 63 percent and about $3.23 per task, and it was also the fastest, at about 32 minutes per task. The catch is the model has to be good enough to handle the freedom: the README says to use it with a frontier model, and with weaker models the traditional harnesses still do better. It is still in alpha, and it has no sandbox, so the model&#x27;s commands run with your permissions and nothing asks first, which means you should run it in a container or virtual machine for code you do not trust. It is free under the MIT license and part of a bigger Microsoft series called AgentOpt.</p>
+<p><strong>Stars:</strong> 7229</p>
+<p><strong>Practical use:</strong> Run a capable coding agent with almost no harness in the way, inside a container, and let the model manage its own work.</p>
+<p><a href="https://github.com/microsoft/FreeHand">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>lemomo-ai/lemo-opuscar</title>
+      <link>https://github.com/lemomo-ai/lemo-opuscar</link>
+      <guid isPermaLink="true">https://github.com/lemomo-ai/lemo-opuscar</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Lemo Opuscar, from a team called Lemomo, is a toolbox of 99 film styles made in code for Claude Code. Each style is a written prompt plus a demo film, and the demo films were made entirely in code by Claude Opus 4.5, with no video model at all: the program draws every frame with code. Want a short film in the style of a moody noir detective movie, a bright Wes Anderson style comedy, or an old silent film? You pick a style, or describe your own, and your coding agent writes the code that renders the film. It is a creative tool, not a productivity tool, showing Claude Code becoming a creative partner rather than just a code writer. It has been around since late September and picked up about 3,473 stars this week, which is why the roundups caught it.</p>
+<p><strong>Stars:</strong> 26953</p>
+<p><strong>Practical use:</strong> Make short films or social video in a chosen film style by having your coding agent write the code that draws every frame.</p>
+<p><a href="https://github.com/lemomo-ai/lemo-opuscar">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>HKUDS/Game-Anything</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <guid isPermaLink="true">https://github.com/HKUDS/Game-Anything</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Game-Anything, from the Hong Kong University team behind CLI-Anything, turns anything you want to learn into an interactive game with AI. Instead of memorizing a list of facts, you play, and the game teaches you by making you decide, because the knowledge lives inside the rules. The built-in examples show how it works: Big O Warehouse teaches sorting algorithms by having you run a warehouse, Street Band teaches music theory by having you pick chords for a street performance, and Objection teaches courtroom evidence rules by having you object to bad questions in a trial. It was created on December 6, two days ago, and already has about 3,200 stars, growing 167 percent this week, the fastest growth rate on the list. It is free under the MIT license and part of a bigger platform called AGX, an agent-native gaming platform for learning, with a hub where people can share the games they build.</p>
+<p><strong>Stars:</strong> 3243</p>
+<p><strong>Practical use:</strong> Turn a topic you are learning, or teaching, into a playable game so the knowledge sticks because you have to use it to win.</p>
+<p><a href="https://github.com/HKUDS/Game-Anything">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>INK-Q/agy-fast</title>
+      <link>https://github.com/INK-Q/agy-fast</link>
+      <guid isPermaLink="true">https://github.com/INK-Q/agy-fast</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Agy Fast, from a developer called INK-Q, is an MCP accelerator plugin for Google Antigravity, Google&#x27;s AI coding platform, and it does one job: making MCP faster. MCP, the Model Context Protocol, is the standard plug that lets an agent connect to outside tools like databases and file systems, but every MCP call costs the model time and tokens, and those costs add up. Agy Fast sits in the middle and makes those calls cheaper: it cuts the number of turns the model needs by 34 percent, token quota by 31 percent, and upload traffic by 40 percent, all without changing how Antigravity looks or works. You install it and everything just gets faster. It has five MCP tools built in, zero extra dependencies, and installs with one command. It was created in mid-November and is free under the MIT license.</p>
+<p><strong>Stars:</strong> 4816</p>
+<p><strong>Practical use:</strong> If you use Google Antigravity every day, install it to make its MCP calls a third cheaper with no change to how you work.</p>
+<p><a href="https://github.com/INK-Q/agy-fast">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>OpenMontageInc/OpenMontage</title>
+      <link>https://github.com/OpenMontageInc/OpenMontage</link>
+      <guid isPermaLink="true">https://github.com/OpenMontageInc/OpenMontage</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenMontage, from OpenMontage Inc, is an open-source agentic video production system that turns your AI coding assistant into a full video production studio. It has 12 production pipelines, more than 100 tools, and more than 700 agent skill files, the small instruction files that teach an agent how to do one job well. So it is not one tool, it is a whole studio crew written as skills your agent can call on: a pipeline for scripting, pipelines for editing, captions, thumbnails, and more. It has been around since March, making it the oldest repo in today&#x27;s batch, but it gained about 1,887 stars this week, which put it back on the roundups. Example results include a sixty-second animated story made for about a dollar and thirty-three cents, a documentary built from real footage with narration and animated maps, and a fly-through 3D world built from one prompt. It estimates the cost before generating anything, keeps an audit trail of every decision, shows a live storyboard as it runs, and pauses for your approval before rendering.</p>
+<p><strong>Stars:</strong> 86317</p>
+<p><strong>Practical use:</strong> Make a real video from a single idea, with cost estimates up front and an approval step before the final render.</p>
+<p><a href="https://github.com/OpenMontageInc/OpenMontage">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>jesdga95/basalt</title>
       <link>https://github.com/jesdga95/basalt</link>

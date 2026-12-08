@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -990,5 +990,53 @@
     "stars": 8221,
     "description": "Decepticon is an autonomous hacking agent for red-team security testing: a red team is hired to attack a company's systems the way a real attacker would, to find the holes before the bad guys do, and Decepticon automates that job. You give it a target you own and rules about what it is allowed to touch, and it runs a full attack chain by itself: reconnaissance, breaking in, escalating its access, and moving sideways through the network, with sixteen specialist agents each handling one phase, coordinated by a central planner. Commands run inside a sandboxed Kali Linux environment on an isolated network. On the industry benchmark XBOW it passed 102 out of 104 challenges. It is open source under the Apache license, usable from a terminal, as a library, or plugged into Claude Code and Codex.",
     "usage": "If you are on the security side, test your own systems with an agent that attacks like a real adversary, under rules you set."
+  },
+  {
+    "repo": "wrong-nebula/sculta",
+    "link": "https://github.com/wrong-nebula/sculta",
+    "date": "2026-12-08",
+    "stars": 13460,
+    "description": "Sculta is a tiny replacement for headless Blender, built specifically for AI agents that need to make 3D models. Blender, the free 3D modeling program, is a huge download of about 950 megabytes, and agents normally drive it through fragile scripts. Sculta throws away everything an agent does not need, no menus, no windows, no mouse, and rebuilds just the modeling engine from scratch in Rust, in a single file of about 1.7 megabytes. Instead of fifty lines of script, the agent writes short plain commands, like box, then bevel, then shell, then cut, and out comes the part. On a test suite of twelve models it was about 77 to 89 times faster at starting up and exporting, used about three and a half times fewer tokens, and got the model right 95 to 100 percent of the time, versus about 79 percent for headless Blender. It exports all the standard formats, has a built-in renderer that needs no graphics card, and talks to agents through MCP, the standard plug that lets an agent use outside tools. It was created on December 2 and picked up about thirteen thousand stars in less than a week. It is free under the GPL license, and it used to be called Forma, so you may still see the old name around.",
+    "usage": "Let a coding agent design real 3D parts, like a bracket or an enclosure, and export a file a 3D printer or machine shop can use."
+  },
+  {
+    "repo": "microsoft/FreeHand",
+    "link": "https://github.com/microsoft/FreeHand",
+    "date": "2026-12-08",
+    "stars": 7229,
+    "description": "FreeHand, from Microsoft's research team, is an agent harness, the wrapper program that runs an AI agent, built on the opposite philosophy from most harnesses. Most harnesses pile on tools, rules, guardrails, and preset workflows. FreeHand gives a strong model about two hundred words of instructions, one single tool, which is just a command line, and control over its own context, the model's working memory. It also shows the model a little meter for context, cost, and time, so the model can pace itself. Microsoft tested it against Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness across five test suites, and FreeHand scored highest and cost least in every setting, averaging about 63 percent and about $3.23 per task, and it was also the fastest, at about 32 minutes per task. The catch is the model has to be good enough to handle the freedom: the README says to use it with a frontier model, and with weaker models the traditional harnesses still do better. It is still in alpha, and it has no sandbox, so the model's commands run with your permissions and nothing asks first, which means you should run it in a container or virtual machine for code you do not trust. It is free under the MIT license and part of a bigger Microsoft series called AgentOpt.",
+    "usage": "Run a capable coding agent with almost no harness in the way, inside a container, and let the model manage its own work."
+  },
+  {
+    "repo": "lemomo-ai/lemo-opuscar",
+    "link": "https://github.com/lemomo-ai/lemo-opuscar",
+    "date": "2026-12-08",
+    "stars": 26953,
+    "description": "Lemo Opuscar, from a team called Lemomo, is a toolbox of 99 film styles made in code for Claude Code. Each style is a written prompt plus a demo film, and the demo films were made entirely in code by Claude Opus 4.5, with no video model at all: the program draws every frame with code. Want a short film in the style of a moody noir detective movie, a bright Wes Anderson style comedy, or an old silent film? You pick a style, or describe your own, and your coding agent writes the code that renders the film. It is a creative tool, not a productivity tool, showing Claude Code becoming a creative partner rather than just a code writer. It has been around since late September and picked up about 3,473 stars this week, which is why the roundups caught it.",
+    "usage": "Make short films or social video in a chosen film style by having your coding agent write the code that draws every frame."
+  },
+  {
+    "repo": "HKUDS/Game-Anything",
+    "link": "https://github.com/HKUDS/Game-Anything",
+    "date": "2026-12-08",
+    "stars": 3243,
+    "description": "Game-Anything, from the Hong Kong University team behind CLI-Anything, turns anything you want to learn into an interactive game with AI. Instead of memorizing a list of facts, you play, and the game teaches you by making you decide, because the knowledge lives inside the rules. The built-in examples show how it works: Big O Warehouse teaches sorting algorithms by having you run a warehouse, Street Band teaches music theory by having you pick chords for a street performance, and Objection teaches courtroom evidence rules by having you object to bad questions in a trial. It was created on December 6, two days ago, and already has about 3,200 stars, growing 167 percent this week, the fastest growth rate on the list. It is free under the MIT license and part of a bigger platform called AGX, an agent-native gaming platform for learning, with a hub where people can share the games they build.",
+    "usage": "Turn a topic you are learning, or teaching, into a playable game so the knowledge sticks because you have to use it to win."
+  },
+  {
+    "repo": "INK-Q/agy-fast",
+    "link": "https://github.com/INK-Q/agy-fast",
+    "date": "2026-12-08",
+    "stars": 4816,
+    "description": "Agy Fast, from a developer called INK-Q, is an MCP accelerator plugin for Google Antigravity, Google's AI coding platform, and it does one job: making MCP faster. MCP, the Model Context Protocol, is the standard plug that lets an agent connect to outside tools like databases and file systems, but every MCP call costs the model time and tokens, and those costs add up. Agy Fast sits in the middle and makes those calls cheaper: it cuts the number of turns the model needs by 34 percent, token quota by 31 percent, and upload traffic by 40 percent, all without changing how Antigravity looks or works. You install it and everything just gets faster. It has five MCP tools built in, zero extra dependencies, and installs with one command. It was created in mid-November and is free under the MIT license.",
+    "usage": "If you use Google Antigravity every day, install it to make its MCP calls a third cheaper with no change to how you work."
+  },
+  {
+    "repo": "OpenMontageInc/OpenMontage",
+    "link": "https://github.com/OpenMontageInc/OpenMontage",
+    "date": "2026-12-08",
+    "stars": 86317,
+    "description": "OpenMontage, from OpenMontage Inc, is an open-source agentic video production system that turns your AI coding assistant into a full video production studio. It has 12 production pipelines, more than 100 tools, and more than 700 agent skill files, the small instruction files that teach an agent how to do one job well. So it is not one tool, it is a whole studio crew written as skills your agent can call on: a pipeline for scripting, pipelines for editing, captions, thumbnails, and more. It has been around since March, making it the oldest repo in today's batch, but it gained about 1,887 stars this week, which put it back on the roundups. Example results include a sixty-second animated story made for about a dollar and thirty-three cents, a documentary built from real footage with narration and animated maps, and a fly-through 3D world built from one prompt. It estimates the cost before generating anything, keeps an audit trail of every decision, shows a live storyboard as it runs, and pauses for your approval before rendering.",
+    "usage": "Make a real video from a single idea, with cost estimates up front and an approval step before the final render."
   }
 ]
