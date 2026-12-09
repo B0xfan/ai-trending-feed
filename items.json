@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -1038,5 +1038,45 @@
     "stars": 86317,
     "description": "OpenMontage, from OpenMontage Inc, is an open-source agentic video production system that turns your AI coding assistant into a full video production studio. It has 12 production pipelines, more than 100 tools, and more than 700 agent skill files, the small instruction files that teach an agent how to do one job well. So it is not one tool, it is a whole studio crew written as skills your agent can call on: a pipeline for scripting, pipelines for editing, captions, thumbnails, and more. It has been around since March, making it the oldest repo in today's batch, but it gained about 1,887 stars this week, which put it back on the roundups. Example results include a sixty-second animated story made for about a dollar and thirty-three cents, a documentary built from real footage with narration and animated maps, and a fly-through 3D world built from one prompt. It estimates the cost before generating anything, keeps an audit trail of every decision, shows a live storyboard as it runs, and pauses for your approval before rendering.",
     "usage": "Make a real video from a single idea, with cost estimates up front and an approval step before the final render."
+  },
+  {
+    "repo": "hindsightai/hindsight",
+    "link": "https://github.com/hindsightai/hindsight",
+    "date": "2026-12-09",
+    "stars": 66962,
+    "description": "Hindsight gives an AI agent a memory that learns. Most agent memory today is just a transcript of what was said; Hindsight stores what happened, recalls the relevant bits when a new question comes up, and then reflects on all of it to build a picture of what a person likes, how they decide, and what has worked before. The team calls those three steps retain, recall, and reflect. It reports the best score ever recorded on the LongMemEval benchmark, a result checked independently by researchers at Virginia Tech and by the Washington Post, and it is already used in production at large companies. A two-line wrapper swaps in for your existing model connection, and it works with more than 25 model providers and more than 60 integrations, including Claude Code, Cursor, Codex, and GitHub Copilot. It is free and open source under the MIT license. The project was formerly called Vectorize; the company renamed itself after its own product.",
+    "usage": "Give a coding assistant a memory that learns your preferences and past mistakes, so it stops starting from zero every session."
+  },
+  {
+    "repo": "PurpleDoubleD/locally-uncensored",
+    "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "date": "2026-12-09",
+    "stars": 5795,
+    "description": "Locally Uncensored is an all-in-one AI studio for your desktop: chat, image and video generation, and a coding agent in one free open-source app, with everything running on your own machine. There is no Docker, no terminal, and no configuration files: you install it like any other program, pick a model, and go. It runs on Windows and Linux, plus Macs with Apple Silicon and Android. The image and video side covers text-to-image, image editing, animation, and training a character on your own photos. The coding agent maps your project, edits only the lines you asked for, and shows you the difference before applying anything. An agent mode can search the web, read and write files, and use your own MCP servers. The models it ships answer directly without refusals, which the project is upfront about. It is open source under the AGPL license, currently at version 3.1.6.",
+    "usage": "Run chat, image and video generation, and a coding agent on your own computer with nothing sent to the cloud."
+  },
+  {
+    "repo": "langbot-app/LangBot",
+    "link": "https://github.com/langbot-app/LangBot",
+    "date": "2026-12-09",
+    "stars": 20309,
+    "description": "LangBot is a production-grade platform for building AI chat bots, started in December 2022. Its trick is that one bot can live on many chat apps at once: Discord, Telegram, Slack, LINE, WeChat, QQ, and more, all managed from one dashboard. It holds multi-turn conversations, calls tools, and answers from a knowledge base, so it can handle customer support questions using your own documents. It plugs into tools people already use, like Dify, Coze, n8n, and Langflow, and has a plugin system with hundreds of plugins. A web panel manages everything, so you never edit configuration files by hand, and there is a hosted cloud version if you do not want to run a server. It includes access control, rate limiting, and monitoring, the unglamorous stuff that matters once a bot is live. It is open source under the Apache license.",
+    "usage": "Build one AI bot once and run it across Discord, Slack, Telegram, WeChat, and LINE from a single dashboard."
+  },
+  {
+    "repo": "ethanplusai/sellbird",
+    "link": "https://github.com/ethanplusai/sellbird",
+    "date": "2026-12-09",
+    "stars": 9391,
+    "description": "Sellbird, formerly called Harvey, is an open-source outreach platform that finds companies that need what you sell, finds the person who decides, verifies their email address, writes each one a personal cold email, sends it, and handles the replies. It runs on the subscription you already pay for: it thinks through Claude Code on a Claude Pro or Max plan, or through Codex on a ChatGPT plan, so there is no separate AI bill and no per-message token charge. Finding businesses is free on OpenStreetMap, and reading their websites costs nothing because it is plain web requests, not model calls. It searches for businesses matching your customer, reads each company's own website for buying signals you confirmed in advance, like no online booking, ads running, or a role they are hiring for, then finds the owner or manager named on the company's own pages. Nothing sends without you: every email waits in an outbox for approval until you deliberately turn on autopilot, and a pre-send check rejects anything with unfilled blanks, banned phrases, or undeliverable addresses. It is open source under the AGPL license and lives inside Claude Code, Claude Desktop, and Codex.",
+    "usage": "Find customers, verify their emails, and draft personal cold outreach on the AI plan you already pay for, with nothing sent until you approve it."
+  },
+  {
+    "repo": "Asymptote-Labs/agent-beacon",
+    "link": "https://github.com/Asymptote-Labs/agent-beacon",
+    "date": "2026-12-09",
+    "stars": 4294,
+    "description": "Agent Beacon is a cross-harness, self-improving memory layer for AI agents. It quietly captures session history across Claude Code, Cursor, Codex, OpenCode, and more than 20 other tools, then pulls out the useful patterns: the right way to run a migration, a debugging path that finally fixed an obscure problem, a testing convention your agents keep getting wrong, a correction you have given to three different agents. You review and approve those patterns, and future agents can look them up. The project's own line is that a problem solved by one agent should not have to be learned from scratch by another. Most agent memory belongs to one tool; Beacon sits across all of them, storing everything in one common format, so your history keeps compounding even as you switch tools. It is local-first, keeping your data in plain files on your own machine, and open source under the MIT license, with optional cloud sync.",
+    "usage": "Let what one coding agent learned in one tool carry over to the next agent, even in a different tool."
   }
 ]

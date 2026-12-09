@@ -5,7 +5,57 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:59:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:59:29 +0000</lastBuildDate>
+    <item>
+      <title>hindsightai/hindsight</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <guid isPermaLink="true">https://github.com/hindsightai/hindsight</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Hindsight gives an AI agent a memory that learns. Most agent memory today is just a transcript of what was said; Hindsight stores what happened, recalls the relevant bits when a new question comes up, and then reflects on all of it to build a picture of what a person likes, how they decide, and what has worked before. The team calls those three steps retain, recall, and reflect. It reports the best score ever recorded on the LongMemEval benchmark, a result checked independently by researchers at Virginia Tech and by the Washington Post, and it is already used in production at large companies. A two-line wrapper swaps in for your existing model connection, and it works with more than 25 model providers and more than 60 integrations, including Claude Code, Cursor, Codex, and GitHub Copilot. It is free and open source under the MIT license. The project was formerly called Vectorize; the company renamed itself after its own product.</p>
+<p><strong>Stars:</strong> 66962</p>
+<p><strong>Practical use:</strong> Give a coding assistant a memory that learns your preferences and past mistakes, so it stops starting from zero every session.</p>
+<p><a href="https://github.com/hindsightai/hindsight">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>PurpleDoubleD/locally-uncensored</title>
+      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
+      <guid isPermaLink="true">https://github.com/PurpleDoubleD/locally-uncensored</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Locally Uncensored is an all-in-one AI studio for your desktop: chat, image and video generation, and a coding agent in one free open-source app, with everything running on your own machine. There is no Docker, no terminal, and no configuration files: you install it like any other program, pick a model, and go. It runs on Windows and Linux, plus Macs with Apple Silicon and Android. The image and video side covers text-to-image, image editing, animation, and training a character on your own photos. The coding agent maps your project, edits only the lines you asked for, and shows you the difference before applying anything. An agent mode can search the web, read and write files, and use your own MCP servers. The models it ships answer directly without refusals, which the project is upfront about. It is open source under the AGPL license, currently at version 3.1.6.</p>
+<p><strong>Stars:</strong> 5795</p>
+<p><strong>Practical use:</strong> Run chat, image and video generation, and a coding agent on your own computer with nothing sent to the cloud.</p>
+<p><a href="https://github.com/PurpleDoubleD/locally-uncensored">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>langbot-app/LangBot</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>LangBot is a production-grade platform for building AI chat bots, started in December 2022. Its trick is that one bot can live on many chat apps at once: Discord, Telegram, Slack, LINE, WeChat, QQ, and more, all managed from one dashboard. It holds multi-turn conversations, calls tools, and answers from a knowledge base, so it can handle customer support questions using your own documents. It plugs into tools people already use, like Dify, Coze, n8n, and Langflow, and has a plugin system with hundreds of plugins. A web panel manages everything, so you never edit configuration files by hand, and there is a hosted cloud version if you do not want to run a server. It includes access control, rate limiting, and monitoring, the unglamorous stuff that matters once a bot is live. It is open source under the Apache license.</p>
+<p><strong>Stars:</strong> 20309</p>
+<p><strong>Practical use:</strong> Build one AI bot once and run it across Discord, Slack, Telegram, WeChat, and LINE from a single dashboard.</p>
+<p><a href="https://github.com/langbot-app/LangBot">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>ethanplusai/sellbird</title>
+      <link>https://github.com/ethanplusai/sellbird</link>
+      <guid isPermaLink="true">https://github.com/ethanplusai/sellbird</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Sellbird, formerly called Harvey, is an open-source outreach platform that finds companies that need what you sell, finds the person who decides, verifies their email address, writes each one a personal cold email, sends it, and handles the replies. It runs on the subscription you already pay for: it thinks through Claude Code on a Claude Pro or Max plan, or through Codex on a ChatGPT plan, so there is no separate AI bill and no per-message token charge. Finding businesses is free on OpenStreetMap, and reading their websites costs nothing because it is plain web requests, not model calls. It searches for businesses matching your customer, reads each company&#x27;s own website for buying signals you confirmed in advance, like no online booking, ads running, or a role they are hiring for, then finds the owner or manager named on the company&#x27;s own pages. Nothing sends without you: every email waits in an outbox for approval until you deliberately turn on autopilot, and a pre-send check rejects anything with unfilled blanks, banned phrases, or undeliverable addresses. It is open source under the AGPL license and lives inside Claude Code, Claude Desktop, and Codex.</p>
+<p><strong>Stars:</strong> 9391</p>
+<p><strong>Practical use:</strong> Find customers, verify their emails, and draft personal cold outreach on the AI plan you already pay for, with nothing sent until you approve it.</p>
+<p><a href="https://github.com/ethanplusai/sellbird">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>Asymptote-Labs/agent-beacon</title>
+      <link>https://github.com/Asymptote-Labs/agent-beacon</link>
+      <guid isPermaLink="true">https://github.com/Asymptote-Labs/agent-beacon</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Agent Beacon is a cross-harness, self-improving memory layer for AI agents. It quietly captures session history across Claude Code, Cursor, Codex, OpenCode, and more than 20 other tools, then pulls out the useful patterns: the right way to run a migration, a debugging path that finally fixed an obscure problem, a testing convention your agents keep getting wrong, a correction you have given to three different agents. You review and approve those patterns, and future agents can look them up. The project&#x27;s own line is that a problem solved by one agent should not have to be learned from scratch by another. Most agent memory belongs to one tool; Beacon sits across all of them, storing everything in one common format, so your history keeps compounding even as you switch tools. It is local-first, keeping your data in plain files on your own machine, and open source under the MIT license, with optional cloud sync.</p>
+<p><strong>Stars:</strong> 4294</p>
+<p><strong>Practical use:</strong> Let what one coding agent learned in one tool carry over to the next agent, even in a different tool.</p>
+<p><a href="https://github.com/Asymptote-Labs/agent-beacon">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>wrong-nebula/sculta</title>
       <link>https://github.com/wrong-nebula/sculta</link>
