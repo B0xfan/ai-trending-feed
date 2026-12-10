@@ -653,14 +653,14 @@
     "date": "2026-11-28",
     "stars": 22051,
     "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-    "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
+    "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
   },
   {
     "repo": "microsoft/azure-skills",
     "link": "https://github.com/microsoft/azure-skills",
     "date": "2026-11-28",
     "stars": 1682,
-    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+    "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
     "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
   },
   {
@@ -1078,5 +1078,29 @@
     "stars": 4294,
     "description": "Agent Beacon is a cross-harness, self-improving memory layer for AI agents. It quietly captures session history across Claude Code, Cursor, Codex, OpenCode, and more than 20 other tools, then pulls out the useful patterns: the right way to run a migration, a debugging path that finally fixed an obscure problem, a testing convention your agents keep getting wrong, a correction you have given to three different agents. You review and approve those patterns, and future agents can look them up. The project's own line is that a problem solved by one agent should not have to be learned from scratch by another. Most agent memory belongs to one tool; Beacon sits across all of them, storing everything in one common format, so your history keeps compounding even as you switch tools. It is local-first, keeping your data in plain files on your own machine, and open source under the MIT license, with optional cloud sync.",
     "usage": "Let what one coding agent learned in one tool carry over to the next agent, even in a different tool."
+  },
+  {
+    "repo": "forcedotcom/sf-skills",
+    "link": "https://github.com/forcedotcom/sf-skills",
+    "date": "2026-12-10",
+    "stars": 1241,
+    "description": "Salesforce's own curated collection of agent skills for building applications on its platform. An agent skill is a small packet of instructions that teaches a coding assistant how to do one specific job well, so instead of explaining Salesforce's pieces, its Apex programming language, its SOQL query language, Flow automation, or Lightning apps, every single time, the assistant already knows the patterns and the gotchas. It is tuned for Agentforce Vibes, Salesforce's own AI development environment, but works with any coding assistant that supports skills, including Claude Code, Codex, Cursor, and OpenCode. The demos are fun: type a plain-English request like build me a Lightning app and about thirty-five seconds later the app is built and deployed. One honest caveat, straight from the repo: the library is evolving fast, and skills can be renamed, restructured, or removed between releases, so expect some churn. It was created in November 2025 and is still young, but the signal is bigger than one repo: the biggest enterprise software company in the world is betting that skills are how developers will work with AI going forward.",
+    "usage": "If you work in Salesforce, grab the repo and try building one small thing with it, because the demos suggest the learning curve just got a lot shorter."
+  },
+  {
+    "repo": "koala73/worldmonitor",
+    "link": "https://github.com/koala73/worldmonitor",
+    "date": "2026-12-10",
+    "stars": 92008,
+    "description": "World Monitor is a mission control room for the entire planet: an open-source, real-time global intelligence dashboard with a spinning three-dimensional globe showing live news, conflicts, shipping routes, markets, and even military flights. It pulls news feeds from around the world and turns them into short AI briefings, tracks a Country Instability Index that scores 31 major countries on how stable they are right now and how that score moved in the last day, and has finance views with stock exchanges, commodities, and crypto, plus variants for tech news, energy, and even one called happy for the good news only. It is not just a website: you can run it in your terminal with a single command and no setup, as a desktop app for Mac, Windows, and Linux, through software kits for Python, Ruby, and Go, and there is an MCP server, the standard way AI assistants connect to outside tools, so your coding assistant can ask it questions directly, like the risk level in a particular country or what is happening at a shipping chokepoint. It is open source under the AGPL license, has been around since January 2026, and is very actively built, with more than eleven thousand commits.",
+    "usage": "If you follow news or markets, open the free web dashboard and poke around; if you build with AI assistants, plug in its API or MCP server for live country-risk and shipping answers."
+  },
+  {
+    "repo": "MiniMax-AI/minimax-code",
+    "link": "https://github.com/MiniMax-AI/minimax-code",
+    "date": "2026-12-10",
+    "stars": 2806,
+    "description": "MiniMax Code is an open-source coding assistant from MiniMax, and its big claim is about cost. The team published a technical paper alongside it, running the same AI model through eight popular coding tools on 230 tasks, and the headline result is that MiniMax Code matched Claude Code's quality while using 57 percent fewer tokens. Tokens are what everyone pays for when they use AI: every word the model reads or writes costs a tiny amount of money, and in a long coding session those costs add up fast, so an assistant that does the same quality of work while reading and writing a little more than half as much is a big deal. The tool itself is called mcode and works in a few ways: an interactive terminal version, a headless version for automated pipelines so it can review code in continuous integration, and official software kits for TypeScript and Python, plus a server that connects to editors like Zed, JetBrains, and Neovim. You can sign in with a MiniMax account or bring your own key from OpenAI, Anthropic, or Google, so you are not locked into one company's model. A preview feature called Bunny is a multi-workline coordinator, like an AI chief of staff that keeps a running ledger of what it is working on so it can juggle several tasks at once. It is open source under the MIT license, created in June 2026, and version 0.8.5 is the current release.",
+    "usage": "If you code for a living and have ever winced at an AI bill, give it an afternoon of testing, because if that 57 percent number holds up in your own work, it pays for itself fast."
   }
 ]
