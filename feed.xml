@@ -5,7 +5,47 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:59:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:00:01 +0000</lastBuildDate>
+    <item>
+      <title>KKKKhazix/khazix-skills</title>
+      <link>https://github.com/KKKKhazix/khazix-skills</link>
+      <guid isPermaLink="true">https://github.com/KKKKhazix/khazix-skills</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>A set of seven everyday skills for AI agents from a Chinese creator, built for Claude Code, Codex and more than 40 other agents. Instead of coding tricks, these cover the jobs people actually hand to an agent: getting several AI models to work together on one task, setting a clear goal so a long agent run stays on track, cleaning up disk space, keeping up with AI news, tidying documents, writing deep research reports, and long-form writing. Each skill is a ready-made instruction pack the agent follows, so you get a consistent result without writing the prompt yourself every time.</p>
+<p><strong>Stars:</strong> 23340</p>
+<p><strong>Practical use:</strong> Install the pack in Claude Code or Codex and reach for the research, cleanup or writing skill when a task needs a repeatable routine.</p>
+<p><a href="https://github.com/KKKKhazix/khazix-skills">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>MervinPraison/PraisonAI</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <guid isPermaLink="true">https://github.com/MervinPraison/PraisonAI</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>A framework for building private AI agents that run on your own computers, even fully offline, aimed at regulated teams like banks and hospitals that cannot send their data to outside AI services. It bundles agents, chat bots, a coding agent, MCP tool connections and model training into one Python framework, so a team can assemble a multi-agent system that keeps everything inside its own walls. The pitch is privacy and control: the agents do the same kind of work as cloud assistants, but the data never leaves the building.</p>
+<p><strong>Stars:</strong> 9936</p>
+<p><strong>Practical use:</strong> Worth a look if you need agents on private or sensitive data and want one framework instead of stitching several together.</p>
+<p><a href="https://github.com/MervinPraison/PraisonAI">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>weave-os/router</title>
+      <link>https://github.com/weave-os/router</link>
+      <guid isPermaLink="true">https://github.com/weave-os/router</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>A model router for agentic systems that picks the right AI model for each prompt in under 50 milliseconds. The idea is simple: not every request needs the most expensive model, so the router reads each prompt and sends easy work to a cheaper model and hard work to a stronger one, claiming 40 to 70 percent lower costs. It works as a drop-in endpoint change, meaning an app that already talks to a model API can point at the router instead and keep the rest of its code as is.</p>
+<p><strong>Stars:</strong> 5866</p>
+<p><strong>Practical use:</strong> Point an existing agent app at the router endpoint to cut model bills without rewriting the app.</p>
+<p><a href="https://github.com/weave-os/router">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>arjun988/blender-skills</title>
+      <link>https://github.com/arjun988/blender-skills</link>
+      <guid isPermaLink="true">https://github.com/arjun988/blender-skills</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>A library of 95 specialist skills that teach AI coding assistants how to work inside Blender, the free 3D modeling and animation program. It works with Cursor, Claude Code, Kiro and Codex through MCP, the connection standard that lets an assistant drive another program. The skills cover a full production pipeline, from rough blockout of a scene through modeling, materials and lighting, all the way to exporting finished assets into a game engine. Instead of the assistant guessing at Blender&#x27;s Python API, each skill gives it the right procedure for one job.</p>
+<p><strong>Stars:</strong> 6782</p>
+<p><strong>Practical use:</strong> Connect it to Claude Code or Cursor and ask for Blender scenes, props or exports in plain language.</p>
+<p><a href="https://github.com/arjun988/blender-skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>forcedotcom/sf-skills</title>
       <link>https://github.com/forcedotcom/sf-skills</link>
