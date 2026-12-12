@@ -1134,5 +1134,53 @@
   "stars": 6782,
   "description": "A library of 95 specialist skills that teach AI coding assistants how to work inside Blender, the free 3D modeling and animation program. It works with Cursor, Claude Code, Kiro and Codex through MCP, the connection standard that lets an assistant drive another program. The skills cover a full production pipeline, from rough blockout of a scene through modeling, materials and lighting, all the way to exporting finished assets into a game engine. Instead of the assistant guessing at Blender's Python API, each skill gives it the right procedure for one job.",
   "usage": "Connect it to Claude Code or Cursor and ask for Blender scenes, props or exports in plain language."
+ },
+ {
+  "repo": "ersinkoc/phonebox",
+  "link": "https://github.com/ersinkoc/phonebox",
+  "date": "2026-12-12",
+  "stars": 15457,
+  "description": "PhoneBox turns an old Android phone into a desk panel and touch control deck for your computer. Propped next to your monitor, it shows live computer stats like processor load, memory, network speed and what music is playing, and the part that has everyone excited is the AI coding panel. It shows Claude Code and Codex sessions on the phone, including how much usage quota you have left, when it resets and how fast you are burning through it, and when Claude Code stops to ask permission, the Allow or Deny prompt appears on the phone for a quick tap. It connects over USB or Wi-Fi with no cloud service in the middle, works with Windows, Linux and macOS, needs only Android 5 or later, and offers a browser-based visual editor with more than 160 widgets and 30 templates, including layouts for several phones at once. It is JavaScript, MIT licensed, and worth noting that the phone app comes from the project's release page rather than the Play Store and the Windows companion app is not signed yet.",
+  "usage": "Prop a spare Android phone by your monitor and tap to approve Claude Code prompts without switching windows."
+ },
+ {
+  "repo": "nexu-io/openmotion",
+  "link": "https://github.com/nexu-io/openmotion",
+  "date": "2026-12-12",
+  "stars": 19700,
+  "description": "OpenMotion is an open-source agentic video studio that recreates a reference video instead of starting from a blank timeline. You upload a video you like or paste a link, and an AI agent studies its shots, transitions and pacing, then rebuilds it as editable motion graphics code using your own brand colors, logo and words. Because the video is built from code, you can adjust timing, swap text and change colors in a studio view, then render a finished MP4 ready for YouTube, Shorts, Reels or TikTok. The project says it works with 22 AI agents, including Claude Code and Codex, ships with more than 300 style guides, and uses a bring your own agent and bring your own keys model, so the tool is free under the Apache license and model costs run on your own accounts.",
+  "usage": "Recreate a video style you like with your own product and branding, then export a ready to post MP4."
+ },
+ {
+  "repo": "51bodila/all-uncensored-ai",
+  "link": "https://github.com/51bodila/all-uncensored-ai",
+  "date": "2026-12-12",
+  "stars": 5471,
+  "description": "One command checks your computer, looks at your graphics card, memory and free disk space, and picks the strongest local AI model that will actually fit and run well. It installs Ollama, the popular free tool for running models on your own hardware, downloads the model and tunes the settings for you. The uncensored part means it favors model variants that answer questions more freely, without the refusals and hedging of the big cloud assistants, and it ranks hundreds of models while showing the freer pick next to the original maker's version so you can compare. It also sizes conversation memory to your free hardware, from 8,000 to 64,000 tokens, so long chats remember more of how they started, and includes a test command with 20 harmless questions mainstream assistants often refuse. Everything runs offline and privately on your own machine, with no account and no subscription, on Windows, macOS and Linux.",
+  "usage": "Run one command to set up a private local AI model sized to your computer, with no account or subscription."
+ },
+ {
+  "repo": "RitOnchain/awesome-free-ai-apis",
+  "link": "https://github.com/RitOnchain/awesome-free-ai-apis",
+  "date": "2026-12-12",
+  "stars": 2348,
+  "description": "A hand-verified catalog of free ways to reach AI models through APIs, the doorways software uses to talk to a model. It lists 89 free AI API providers and 458 free model routes, with 82 providers that do not even ask for a credit card, and the list was last checked on December 10. Each provider gets its own page covering what is free, what the limits are, how annoying the sign-up is, and copy and paste code to get started. There are ready-made setups for Claude Code, Cursor and Codex, ten providers speak the same API language as Anthropic's models so they plug straight into Claude Code, and a failover guide shows how to switch automatically to a backup provider when your first one hits its free limit.",
+  "usage": "Bookmark it before paying for model access, and use its failover guide to chain free tiers together."
+ },
+ {
+  "repo": "sai2fast/zword",
+  "link": "https://github.com/sai2fast/zword",
+  "date": "2026-12-12",
+  "stars": 2603,
+  "description": "Zword is a reverse engineering engine built for AI agents. Reverse engineering means taking compiled software, machine code a human cannot read, and working out what the program actually does, the slow expert work security researchers do on suspicious software and engineers do on old programs whose source code is lost. Zword reads executables, libraries, firmware and app packages, finds every function inside, follows the references between them, and decompiles the machine code back into clean, readable C code. It claims to decompile every function in a 12,000 function binary in under seven seconds, and in a head to head against Ghidra, the best known free tool in this space, its output won 53 comparisons to 33 with 18 ties. It ships with an MCP server, the standard way agents connect to outside tools, so you can point an agent at a mystery binary and ask what the program does, and each answer shows the evidence behind it and marks functions complete or partial. It is Rust, Apache licensed, and runs as a single program on Linux, macOS and Windows.",
+  "usage": "Point an agent at a mystery binary or an old program and ask what it does, with evidence for each answer."
+ },
+ {
+  "repo": "Covex-Code/covex-neuron",
+  "link": "https://github.com/Covex-Code/covex-neuron",
+  "date": "2026-12-12",
+  "stars": 3474,
+  "description": "Covex Neuron is an open-source inference engine for Amazon's Trainium chips. Inference is running an AI model to get answers, as opposed to training it, and an inference engine is the software that serves those answers fast and efficiently. Trainium is Amazon's own AI chip, its answer to Nvidia's processors, and this engine is built on vLLM, the most popular open-source serving engine, with the goal of squeezing more speed out of Trainium hardware, especially as more users pile on at once. Its headline claim is serving Amazon Ergo, a mixture of experts model with 1.1 trillion parameters, on a single Trainium 2 instance, a class of model that normally needs a small fleet of machines. Published benchmarks show a recent tuning change lifting single user speed by about 42 percent, from 14 tokens per second to just under 20, and the team publishes its measurements openly, including the caveats. It is Apache licensed.",
+  "usage": "Worth watching if you run models on Trainium, or want a sign that Amazon chip software is catching up."
  }
 ]
