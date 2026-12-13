@@ -653,14 +653,14 @@
   "date": "2026-11-28",
   "stars": 22051,
   "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-  "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
+  "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
  },
  {
   "repo": "microsoft/azure-skills",
   "link": "https://github.com/microsoft/azure-skills",
   "date": "2026-11-28",
   "stars": 1682,
-  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
   "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
  },
  {
@@ -1182,5 +1182,21 @@
   "stars": 3474,
   "description": "Covex Neuron is an open-source inference engine for Amazon's Trainium chips. Inference is running an AI model to get answers, as opposed to training it, and an inference engine is the software that serves those answers fast and efficiently. Trainium is Amazon's own AI chip, its answer to Nvidia's processors, and this engine is built on vLLM, the most popular open-source serving engine, with the goal of squeezing more speed out of Trainium hardware, especially as more users pile on at once. Its headline claim is serving Amazon Ergo, a mixture of experts model with 1.1 trillion parameters, on a single Trainium 2 instance, a class of model that normally needs a small fleet of machines. Published benchmarks show a recent tuning change lifting single user speed by about 42 percent, from 14 tokens per second to just under 20, and the team publishes its measurements openly, including the caveats. It is Apache licensed.",
   "usage": "Worth watching if you run models on Trainium, or want a sign that Amazon chip software is catching up."
+ },
+ {
+  "repo": "KeygraphHQ/shannon",
+  "link": "https://github.com/KeygraphHQ/shannon",
+  "date": "2026-12-13",
+  "stars": 53127,
+  "description": "Shannon is an autonomous AI penetration tester for web applications and APIs, built on one rule: no exploit, no report. It reads your source code, maps likely weak points, then attacks the running app with browser automation and command-line tools and only reports a vulnerability if it produced a working proof of concept, so you get evidence instead of a list of guesses. It tests for the classic flaws that still cause most breaches, like injection attacks, cross-site scripting, and broken authentication and authorization, and it can test behind a login, including two-factor flows. You run the open source agent yourself in your own infrastructure with your own model key, including local models, and it plugs into GitHub Actions and GitLab so it can run on every build or release and block a release when it proves a serious flaw. The makers are plain that it does not replace human pentesters; it covers the long tail of internal apps and fast-moving services that rarely get tested at all. Reports come out as PDF, markdown, and machine-readable formats, and sample reports from real scans are in the repo. It actively executes exploits, so only run it against apps you own or have explicit written permission to test, and never against production.",
+  "usage": "Run it against a staging copy of your own web app in your release pipeline and get proven findings with evidence, instead of waiting a year between human pentests."
+ },
+ {
+  "repo": "AlexsJones/llmfit",
+  "link": "https://github.com/AlexsJones/llmfit",
+  "date": "2026-12-13",
+  "stars": 39997,
+  "description": "llmfit answers a simple question with one command: which open-source language models will actually run well on your hardware? It inspects your machine automatically, detecting processor cores, system memory, and graphics hardware including Apple Silicon, NVIDIA, and AMD cards, then scores hundreds of models on fit, speed, quality, and context, meaning how much text the model can hold in mind at once. It understands quantizations, the compressed versions of a model that trade a little quality for a much smaller memory footprint, and picks the right size for your machine, and it knows the popular local runtimes like Ollama, llama.cpp, MLX, and LM Studio, so the recommendation is a model in a form your tools can use. You get an interactive terminal browser, a web dashboard, or plain JSON output for automation. Newer features include cluster mode, which looks across several machines or GPUs and says the biggest model the group can serve together, and benchmark-and-share, where you measure a model's real speed on your machine and contribute it back so the next person with the same hardware sees measured results instead of estimates. It runs on Mac, Windows, and Linux.",
+  "usage": "Run one command before downloading a local model and get a ranked list tailored to your exact machine, instead of guessing from parameter counts and file names."
  }
 ]

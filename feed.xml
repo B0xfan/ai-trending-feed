@@ -5,7 +5,27 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:01:06 +0000</lastBuildDate>
+    <item>
+      <title>KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Shannon is an autonomous AI penetration tester for web applications and APIs, built on one rule: no exploit, no report. It reads your source code, maps likely weak points, then attacks the running app with browser automation and command-line tools and only reports a vulnerability if it produced a working proof of concept, so you get evidence instead of a list of guesses. It tests for the classic flaws that still cause most breaches, like injection attacks, cross-site scripting, and broken authentication and authorization, and it can test behind a login, including two-factor flows. You run the open source agent yourself in your own infrastructure with your own model key, including local models, and it plugs into GitHub Actions and GitLab so it can run on every build or release and block a release when it proves a serious flaw. The makers are plain that it does not replace human pentesters; it covers the long tail of internal apps and fast-moving services that rarely get tested at all. Reports come out as PDF, markdown, and machine-readable formats, and sample reports from real scans are in the repo. It actively executes exploits, so only run it against apps you own or have explicit written permission to test, and never against production.</p>
+<p><strong>Stars:</strong> 53127</p>
+<p><strong>Practical use:</strong> Run it against a staging copy of your own web app in your release pipeline and get proven findings with evidence, instead of waiting a year between human pentests.</p>
+<p><a href="https://github.com/KeygraphHQ/shannon">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>llmfit answers a simple question with one command: which open-source language models will actually run well on your hardware? It inspects your machine automatically, detecting processor cores, system memory, and graphics hardware including Apple Silicon, NVIDIA, and AMD cards, then scores hundreds of models on fit, speed, quality, and context, meaning how much text the model can hold in mind at once. It understands quantizations, the compressed versions of a model that trade a little quality for a much smaller memory footprint, and picks the right size for your machine, and it knows the popular local runtimes like Ollama, llama.cpp, MLX, and LM Studio, so the recommendation is a model in a form your tools can use. You get an interactive terminal browser, a web dashboard, or plain JSON output for automation. Newer features include cluster mode, which looks across several machines or GPUs and says the biggest model the group can serve together, and benchmark-and-share, where you measure a model&#x27;s real speed on your machine and contribute it back so the next person with the same hardware sees measured results instead of estimates. It runs on Mac, Windows, and Linux.</p>
+<p><strong>Stars:</strong> 39997</p>
+<p><strong>Practical use:</strong> Run one command before downloading a local model and get a ranked list tailored to your exact machine, instead of guessing from parameter counts and file names.</p>
+<p><a href="https://github.com/AlexsJones/llmfit">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>ersinkoc/phonebox</title>
       <link>https://github.com/ersinkoc/phonebox</link>
