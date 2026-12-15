@@ -653,14 +653,14 @@
   "date": "2026-11-28",
   "stars": 22051,
   "description": "claude-video gives Claude the ability to watch any video. One /watch command downloads the video, pulls out the captions, grabs frames at their timestamps, and hands the whole package to Claude, so you can ask questions about what was said and shown without watching it yourself. It turns a long video into something Claude can actually read and reason about, like a document.",
-  "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
+  "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
  },
  {
   "repo": "microsoft/azure-skills",
   "link": "https://github.com/microsoft/azure-skills",
   "date": "2026-11-28",
   "stars": 1682,
-  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
   "usage": "If your agent needs to work in Azure, install this so it has the right skills and tools for the job instead of guessing at commands."
  },
  {
@@ -1214,5 +1214,21 @@
   "stars": 77954,
   "description": "The OpenAI Cookbook is OpenAI's official collection of example code and guides for building with the OpenAI API, the connection that lets software talk to OpenAI models, organized like a cookbook: you look up the task you want and follow a tested recipe instead of reading cover to cover. Most examples are notebooks, documents that mix explanation with runnable code so you can read a step, run it, and see the result, mostly in Python, and running them takes an OpenAI account and an API key. The recipes cover building and orchestrating agents, meaning coordinating several agents or steps on a larger task; retrieval, where the model searches your own documents first and then answers from what it found, the pattern behind most business chatbots; embeddings, which turn text into numbers that capture meaning so you can search by meaning instead of exact keywords; guardrails that keep output safe and on topic; reducing hallucinations, where a model states something false with confidence; prompt caching to make repeated work faster and cheaper; fine-tuning a model further on your own examples; realtime voice conversation; and using one model to judge another model's output. Longer articles go deeper on reliability and on how Codex plans its work. Created in 2022 and still actively updated, it is MIT licensed, so the code can be reused freely, including commercially, though API calls themselves cost money based on usage.",
   "usage": "Check here for a tested, official recipe before building an OpenAI API feature from scratch, especially an agent, a document-answering helper, or guardrails."
+ },
+ {
+  "repo": "openai/plugins",
+  "link": "https://github.com/openai/plugins",
+  "date": "2026-12-15",
+  "stars": 8900,
+  "description": "OpenAI's official collection of plugins for Codex, its coding agent. A skill teaches an agent one method, like a recipe card. A plugin is the whole kit: several skills bundled together, plus the connections that let the agent reach an outside app, extra commands, and supporting files, all described by a small manifest that tells Codex what is inside. The repo holds 65 ready-made plugins in an official marketplace inside Codex, covering design tools like Figma and Canva, office apps like Notion, Gmail, Google Calendar, Slack, and Linear, app builders for iPhone, Mac, web, and Expo, and plumbing like Stripe for payments, Shopify for shops, and Supabase for databases. The Figma plugin, for example, can read a design and turn it into code, or send code back to the design canvas, while carrying the house rules for colors, spacing, and type so the result looks like it belongs. It replaces the older loose skills catalog and is the reference shelf for what a well-formed plugin looks like.",
+  "usage": "If you use Codex, install the plugin for the app you live in most and stop re-explaining that app to the agent on every task."
+ },
+ {
+  "repo": "EL4CTEO/blender-skills",
+  "link": "https://github.com/EL4CTEO/blender-skills",
+  "date": "2026-12-15",
+  "stars": 6225,
+  "description": "Professional Blender workflows packaged as agent skills for Claude Code, Codex, Gemini CLI, Copilot, and Cursor. Blender is free software for making 3D art, modeling characters and props, animating them, and rendering finished pictures and video. This toolkit ships 32 skills and 45 headless tools, meaning tools that run Blender in the background with no one clicking menus, so an agent can inspect a scene, change a working copy, render pictures as evidence, and check what survived export to a game engine. Skills cover scene setup, modeling, retopology and UV work, realistic materials and baking, rigging and facial expressions, animation, camera framing, lighting, rendering, and compositing. Its center of gravity is verification: an export check re-imports the exported file and compares it against the original across the whole animation, reporting the worst frame and the size of the error, and a require-pass mode makes the command fail loudly when a check does not pass. Version 2.0 supports Blender 5.2 and 5.3 and is MIT licensed.",
+  "usage": "Hand a 3D asset to a game engine with receipts: run the export check across the full animation and catch bending errors before the engine does."
  }
 ]

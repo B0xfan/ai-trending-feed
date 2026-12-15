@@ -5,7 +5,27 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:59:16 +0000</lastBuildDate>
+    <item>
+      <title>openai/plugins</title>
+      <link>https://github.com/openai/plugins</link>
+      <guid isPermaLink="true">https://github.com/openai/plugins</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI&#x27;s official collection of plugins for Codex, its coding agent. A skill teaches an agent one method, like a recipe card. A plugin is the whole kit: several skills bundled together, plus the connections that let the agent reach an outside app, extra commands, and supporting files, all described by a small manifest that tells Codex what is inside. The repo holds 65 ready-made plugins in an official marketplace inside Codex, covering design tools like Figma and Canva, office apps like Notion, Gmail, Google Calendar, Slack, and Linear, app builders for iPhone, Mac, web, and Expo, and plumbing like Stripe for payments, Shopify for shops, and Supabase for databases. The Figma plugin, for example, can read a design and turn it into code, or send code back to the design canvas, while carrying the house rules for colors, spacing, and type so the result looks like it belongs. It replaces the older loose skills catalog and is the reference shelf for what a well-formed plugin looks like.</p>
+<p><strong>Stars:</strong> 8900</p>
+<p><strong>Practical use:</strong> If you use Codex, install the plugin for the app you live in most and stop re-explaining that app to the agent on every task.</p>
+<p><a href="https://github.com/openai/plugins">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>EL4CTEO/blender-skills</title>
+      <link>https://github.com/EL4CTEO/blender-skills</link>
+      <guid isPermaLink="true">https://github.com/EL4CTEO/blender-skills</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Professional Blender workflows packaged as agent skills for Claude Code, Codex, Gemini CLI, Copilot, and Cursor. Blender is free software for making 3D art, modeling characters and props, animating them, and rendering finished pictures and video. This toolkit ships 32 skills and 45 headless tools, meaning tools that run Blender in the background with no one clicking menus, so an agent can inspect a scene, change a working copy, render pictures as evidence, and check what survived export to a game engine. Skills cover scene setup, modeling, retopology and UV work, realistic materials and baking, rigging and facial expressions, animation, camera framing, lighting, rendering, and compositing. Its center of gravity is verification: an export check re-imports the exported file and compares it against the original across the whole animation, reporting the worst frame and the size of the error, and a require-pass mode makes the command fail loudly when a check does not pass. Version 2.0 supports Blender 5.2 and 5.3 and is MIT licensed.</p>
+<p><strong>Stars:</strong> 6225</p>
+<p><strong>Practical use:</strong> Hand a 3D asset to a game engine with receipts: run the export check across the full animation and catch bending errors before the engine does.</p>
+<p><a href="https://github.com/EL4CTEO/blender-skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>openai/skills</title>
       <link>https://github.com/openai/skills</link>
