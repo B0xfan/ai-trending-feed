@@ -5,7 +5,57 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:59:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:01:36 +0000</lastBuildDate>
+    <item>
+      <title>shanraisshan/claude-code-best-practice</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid isPermaLink="true">https://github.com/shanraisshan/claude-code-best-practice</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>A living field guide to Claude Code, Anthropic&#x27;s coding assistant, built around the tagline from vibe coding to agentic engineering. Vibe coding is asking an AI for code and hoping it works; agentic engineering is giving the assistant clear instructions, tools, and checks, then letting it work through a plan. The guide teaches that shift with worked examples rather than slogans: subagents, which are smaller helper agents handed a specific job like reviewing code or searching a project; typed commands; skills, which are reusable instruction packs the assistant loads when a job matches; hooks, which are automatic checks that run at set moments, such as running tests right after a file edit; memory files that help the assistant remember how a project works between sessions; and MCP servers, the standard plug that connects an assistant to other software. It also compares several well known workflows side by side and shows they converge on the same shape: research first, then plan, then do the work, then review it, and only then ship it. It includes 84 tips and tricks and is MIT licensed.</p>
+<p><strong>Stars:</strong> 70739</p>
+<p><strong>Practical use:</strong> Keep it open while you set up Claude Code, and copy a worked pattern for subagents, hooks, or memory instead of prompting and hoping.</p>
+<p><a href="https://github.com/shanraisshan/claude-code-best-practice">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>jamwithai/production-agentic-rag-course</title>
+      <link>https://github.com/jamwithai/production-agentic-rag-course</link>
+      <guid isPermaLink="true">https://github.com/jamwithai/production-agentic-rag-course</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>A seven-week hands-on course that builds a production research assistant over academic papers from arXiv, the public archive where researchers post their work. RAG, short for retrieval-augmented generation, means the system first looks up relevant documents, hands the model those passages, and then asks it to answer from what it just read instead of from memory. What sets the course apart is the order: week one sets up the infrastructure, week two builds the pipeline that fetches and reads papers, week three does plain keyword search properly, and only then does week four add chunking and hybrid search that blends keyword matching with meaning matching. Week five completes the system with a local AI model and a chat interface, week six adds monitoring and caching, and week seven makes it agentic with LangGraph: the assistant grades the documents it found, rewrites its own search question when results are weak, refuses questions outside what the papers cover instead of making something up, and gets a Telegram bot so you can ask from your phone.</p>
+<p><strong>Stars:</strong> 10706</p>
+<p><strong>Practical use:</strong> Work through it week by week to build a document search assistant that starts with solid keyword search before adding the AI layers.</p>
+<p><a href="https://github.com/jamwithai/production-agentic-rag-course">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>Zaneris/passenger</title>
+      <link>https://github.com/Zaneris/passenger</link>
+      <guid isPermaLink="true">https://github.com/Zaneris/passenger</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Passenger is a free, open-source IDE for C# and .NET on Windows, Mac, and Linux. An IDE is the main workshop app a programmer writes, runs, and fixes code in. Its standout feature is step-back debugging: every program you run is recorded as it goes, so when something breaks you can step backwards through what led to the failure and see the actual values at each step, like a flight recorder for your program. Tools like that usually live in expensive paid editors; here they are built in with no account and no license key, alongside Hot Reload and profiling, which measures where a program&#x27;s time and memory go. The AI angle is an MCP server, the standard plug, so Claude Code, Codex, or Copilot can connect to the editor and use it the way you do: build the project, run the tests, step through the debugger, and profile the program. It was created in October 2026 and is being built very fast, with over nine thousand commits already.</p>
+<p><strong>Stars:</strong> 1688</p>
+<p><strong>Practical use:</strong> If you write .NET software, let your coding agent build, test, and step back through a failure inside the same editor you use.</p>
+<p><a href="https://github.com/Zaneris/passenger">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>vllm-project/vllm-ascend</title>
+      <link>https://github.com/vllm-project/vllm-ascend</link>
+      <guid isPermaLink="true">https://github.com/vllm-project/vllm-ascend</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>The community hardware plugin that runs vLLM on Huawei Ascend AI chips. vLLM is one of the most popular open-source engines for serving large AI models, the software that keeps a model answering many users&#x27; requests quickly and cheaply. Most of that software was built for NVIDIA graphics chips, because NVIDIA dominates AI hardware, so running it on Huawei&#x27;s competing Ascend chips was painful or impossible. This plugin is the adapter that fixes that: transformer, mixture-of-experts, embedding, and multimodal models can run on Ascend hardware instead of only NVIDIA GPUs. It is a mature project, not a weekend experiment, with over eight thousand commits and fifty releases. The reason it matters beyond engineering is that every credible alternative to a single dominant chip supplier puts pressure on prices and gives companies real options for running models.</p>
+<p><strong>Stars:</strong> 3301</p>
+<p><strong>Practical use:</strong> Run vLLM model serving on Huawei Ascend hardware instead of being limited to NVIDIA GPUs.</p>
+<p><a href="https://github.com/vllm-project/vllm-ascend">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>MengTo/Skills</title>
+      <link>https://github.com/MengTo/Skills</link>
+      <guid isPermaLink="true">https://github.com/MengTo/Skills</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Agent skills for designers and builders, open-sourced by Meng To from his own landing pages, games, and short films. A skill is a reusable instruction pack: you hand one to Codex, Claude Code, or Cursor along with the page or scene you want to build, and the agent follows a proven procedure instead of improvising from scratch. The library is large, with over a hundred web design skills, about fifty for 3D rendering, and more than forty for game development, plus skills for video editing, illustration, and interface design. Each one comes from a finished piece of work, with a working example you can run and a demo you can look at, down to specific effects like rain collecting on glass buttons and dripping off, or a readable 3D book whose pages turn without stretching the print. His stated philosophy pushes against lazy AI design: prompts are assets to save and reuse, specs beat vibes, and references beat paragraphs.</p>
+<p><strong>Stars:</strong> 10548</p>
+<p><strong>Practical use:</strong> Hand a skill to your coding agent with a reference example when you want a polished web, 3D, or game effect without improvising from scratch.</p>
+<p><a href="https://github.com/MengTo/Skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
