@@ -1270,5 +1270,13 @@
   "stars": 10548,
   "description": "Agent skills for designers and builders, open-sourced by Meng To from his own landing pages, games, and short films. A skill is a reusable instruction pack: you hand one to Codex, Claude Code, or Cursor along with the page or scene you want to build, and the agent follows a proven procedure instead of improvising from scratch. The library is large, with over a hundred web design skills, about fifty for 3D rendering, and more than forty for game development, plus skills for video editing, illustration, and interface design. Each one comes from a finished piece of work, with a working example you can run and a demo you can look at, down to specific effects like rain collecting on glass buttons and dripping off, or a readable 3D book whose pages turn without stretching the print. His stated philosophy pushes against lazy AI design: prompts are assets to save and reuse, specs beat vibes, and references beat paragraphs.",
   "usage": "Hand a skill to your coding agent with a reference example when you want a polished web, 3D, or game effect without improvising from scratch."
+ },
+ {
+  "repo": "google-gemini/gemini-skills",
+  "link": "https://github.com/google-gemini/gemini-skills",
+  "date": "2026-12-17",
+  "stars": 5673,
+  "description": "Google's library of agent skills for building apps with the Gemini API. A skill is a small pack of instructions and examples an AI coding assistant can pick up for a specific job, like a cheat sheet taped to a workshop wall. These six skills exist because a model often does not know about newer versions of itself: its training is frozen at a point in time, so it can write code for retired model names or old patterns. Google hands the agent current, official guidance instead, covering text and chat, images, music, speech, live audio and video conversations, and searching your own documents with citations, plus video editing and generated 3D worlds. The same library installs in Claude Code, Codex, Cursor, and Google's Antigravity, so rival assistants can use Gemini correctly too. In Google's own evaluations, loading the skill lifted correct API code to 87 percent with Gemini 3 Flash and 96 percent with Gemini 3.1 Pro. It is free under the Apache license, though Google notes it is not an officially supported product.",
+  "usage": "Install it in your coding assistant before building on Gemini so the agent writes current, correct API code instead of guessing from stale training."
  }
 ]
