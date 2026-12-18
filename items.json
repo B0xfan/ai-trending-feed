@@ -1278,5 +1278,37 @@
   "stars": 5673,
   "description": "Google's library of agent skills for building apps with the Gemini API. A skill is a small pack of instructions and examples an AI coding assistant can pick up for a specific job, like a cheat sheet taped to a workshop wall. These six skills exist because a model often does not know about newer versions of itself: its training is frozen at a point in time, so it can write code for retired model names or old patterns. Google hands the agent current, official guidance instead, covering text and chat, images, music, speech, live audio and video conversations, and searching your own documents with citations, plus video editing and generated 3D worlds. The same library installs in Claude Code, Codex, Cursor, and Google's Antigravity, so rival assistants can use Gemini correctly too. In Google's own evaluations, loading the skill lifted correct API code to 87 percent with Gemini 3 Flash and 96 percent with Gemini 3.1 Pro. It is free under the Apache license, though Google notes it is not an officially supported product.",
   "usage": "Install it in your coding assistant before building on Gemini so the agent writes current, correct API code instead of guessing from stale training."
+ },
+ {
+  "repo": "Leonxlnx/cinetic",
+  "link": "https://github.com/Leonxlnx/cinetic",
+  "date": "2026-12-18",
+  "stars": 3372,
+  "description": "Cinetic is a motion-design skill for coding agents that turns a plain brief into a cinematic launch film, feature demo, or explainer. A skill is a set of instructions and tools you hand to an AI coding assistant like Claude Code or Codex so it knows how to do a particular job well, and here the job is directing a short film: the agent writes the script, animates the artwork, cuts the scenes to music, and checks the finished export before handing it over. The part that matters most is what you get at the end. You do not just get a video file, you also get the editable code that made it, so if one word needs to change or one color is wrong, you change the code and render it again instead of starting over in somebody else's editor. It renders locally on your own machine, works as a plugin for Claude Code and Codex, and is MIT licensed, with more than twelve hundred commits and twelve releases behind it.",
+  "usage": "Give a coding agent a brief for a launch video or feature demo and get back both the finished film and the code to tweak it."
+ },
+ {
+  "repo": "unitycatalog/unitycatalog",
+  "link": "https://github.com/unitycatalog/unitycatalog",
+  "date": "2026-12-18",
+  "stars": 3811,
+  "description": "Unity Catalog is an open catalog for governing data and AI in one place, covering tables, files, functions, models, agents, and MCP tools under one set of rules and one permission system. Think of it like the card catalog in a very good library, except the cards also control the locks on the doors: it knows what exists, who owns it, and who is allowed to read it, so when an AI agent asks for data it can say yes to the sales table and no to the payroll table, with an audit trail of every answer. Its newest piece is an ontology layer, an organized map of what words mean inside a business, like what counts as an active customer or which tables define revenue, with definitions humans have reviewed. Agents reach that context through a built-in MCP endpoint, and every definition they receive is filtered by the same permissions that govern the underlying data. It works with open table formats like Delta Lake and Apache Iceberg, is Apache 2.0 licensed, and is hosted by the LF AI and Data Foundation.",
+  "usage": "Put a governed catalog between your agents and your company data so they answer from approved definitions and only touch what they are allowed to read."
+ },
+ {
+  "repo": "fastrepl/anarlog",
+  "link": "https://github.com/fastrepl/anarlog",
+  "date": "2026-12-18",
+  "stars": 10278,
+  "description": "Anarlog is a local-first, open-source AI notepad for meetings that listens to your device audio with no bot joining the call. Instead of sending a notetaker into the participant list, it captures the audio directly on your own machine, transcribes it there with built-in models including Whisper, and keeps notes and transcripts in a local database you can export anytime as plain files. You can plug in your own AI provider account or run a model locally with a tool like Ollama, so the cloud is optional and local recording needs no account at all. A command-line tool and a local MCP server let your own agent search and read your meeting notes without anything going to anarlog's servers. Version 2.0 rebuilt it as a native app, cutting cold launch from about four point four seconds to about a quarter of a second. It is MIT licensed, with more than three hundred sixty releases behind it.",
+  "usage": "Record and summarize meetings on your own computer, with no bot in the call and no audio leaving the machine."
+ },
+ {
+  "repo": "NVIDIA/physicsnemo",
+  "link": "https://github.com/NVIDIA/physicsnemo",
+  "date": "2026-12-18",
+  "stars": 3664,
+  "description": "PhysicsNeMo is NVIDIA's open-source PyTorch framework for physics AI, with ready-made recipes and models for aerodynamics, weather forecasting, crash simulation, and other science and engineering problems that normally need slow traditional simulation. The idea is simple to state: run the slow, careful simulation many times to build a training set, then train a neural network to imitate it, so the trained model can produce a very good prediction in seconds instead of hours or days. Recipes cover external aerodynamics over a vehicle, StormCast regional weather forecasting, crash dynamics, blood flow through patient-specific vessels, airflow inside data centers, and metal parts deforming as they are printed layer by layer. It can also split one enormous sample, like a full three-dimensional airflow field, across several GPUs so the model learns from the whole picture at once. It is Apache 2.0 licensed, dates back to January 2023, and now includes guidance for using it with coding agents.",
+  "usage": "Train a fast stand-in for a slow physics simulation, so engineers can test car shapes, storms, or data-center cooling in seconds."
  }
 ]
