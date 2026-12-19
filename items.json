@@ -1310,5 +1310,45 @@
   "stars": 3664,
   "description": "PhysicsNeMo is NVIDIA's open-source PyTorch framework for physics AI, with ready-made recipes and models for aerodynamics, weather forecasting, crash simulation, and other science and engineering problems that normally need slow traditional simulation. The idea is simple to state: run the slow, careful simulation many times to build a training set, then train a neural network to imitate it, so the trained model can produce a very good prediction in seconds instead of hours or days. Recipes cover external aerodynamics over a vehicle, StormCast regional weather forecasting, crash dynamics, blood flow through patient-specific vessels, airflow inside data centers, and metal parts deforming as they are printed layer by layer. It can also split one enormous sample, like a full three-dimensional airflow field, across several GPUs so the model learns from the whole picture at once. It is Apache 2.0 licensed, dates back to January 2023, and now includes guidance for using it with coding agents.",
   "usage": "Train a fast stand-in for a slow physics simulation, so engineers can test car shapes, storms, or data-center cooling in seconds."
+ },
+ {
+  "repo": "google/GNM",
+  "link": "https://github.com/google/GNM",
+  "date": "2026-12-19",
+  "stars": 2385,
+  "description": "GNM, from Google, is an open ecosystem of 3D parametric human models, starting with a high-fidelity head you can shape with sliders for identity, expression, and pose. Think of it as a digital mannequin head: one slider widens the jaw, another raises the eyebrows, another turns the head, and under the surface it even models the eyeballs, the teeth, and the tongue so a smile or a spoken word can look right. It works with the major AI toolkits researchers already use and is free for personal and commercial work under a permissive license. The reason it is trending now is the new GNM Prediction tool released December 17, which fits that 3D head automatically from an ordinary photo or short video, turning a flat picture into a movable head that carries the person's identity and expression. A realistic head is still a starting point, not a finished person, since hair, skin shading, and believable motion take real craft on top, but as a foundation anyone can use it is a generous release.",
+  "usage": "Build a movable avatar or character head from a photo or video without starting 3D modeling from scratch."
+ },
+ {
+  "repo": "HiveForensics-AI/knolo-core",
+  "link": "https://github.com/HiveForensics-AI/knolo-core",
+  "date": "2026-12-19",
+  "stars": 301,
+  "description": "Knolo lets AI agents pack knowledge into a portable, verifiable Knowledge Image file that another agent can mount locally over MCP and prove exactly what it used. Think of it as a sealed binder: one agent builds the binder, another opens it on its own machine, and a fingerprint called a digest proves the binder was not changed along the way, since changing one page changes the fingerprint. When an agent answers from the binder it gets a receipt naming which evidence it used and which version of the binder it came from, so a person can replay the question later and check whether the answer still holds. Knolo is careful about what that proves: a receipt proves what was used, not that the claim inside is true. It runs locally with no special database required, and the newest release finds the smallest set of evidence needed to judge a claim instead of dumping every vaguely related page on the agent. It is smaller than the other repos today but has more than seventeen hundred updates behind it, so it is a mature project having a moment.",
+  "usage": "Hand an agent a sealed binder of your prices, policies, or docs and audit exactly which pages it used for each answer."
+ },
+ {
+  "repo": "antirez/ds4",
+  "link": "https://github.com/antirez/ds4",
+  "date": "2026-12-19",
+  "stars": 24761,
+  "description": "DS4, nicknamed DwarfStar, is a fast local engine from Salvatore Sanfilippo, the programmer known as antirez who created Redis, that runs DeepSeek V4 and other big open models on your own Mac or PC hardware. It is tuned for a few excellent models starting with DeepSeek V4 Flash and squeezes them onto a high-end Mac, a compact workstation, or a desktop with gaming-style graphics cards, even streaming parts of the model from a fast drive when memory runs short. The reasons to run a model at home are privacy, since your questions never leave the house, cost, since there is no per-question bill, and control, since nobody can change or retire the model out from under you. It ships its own coding agent and can serve other coding assistants you already use, like Claude Code, from your own machine. The author is blunt that it is beta quality, changes fast, and was built with heavy help from AI coding agents with humans steering and testing, and the biggest models still want a machine with a lot of memory.",
+  "usage": "Run a large open model and coding agent on your own serious home hardware with no per-question bill and no data leaving the house."
+ },
+ {
+  "repo": "0x4m4/hexstrike-ai",
+  "link": "https://github.com/0x4m4/hexstrike-ai",
+  "date": "2026-12-19",
+  "stars": 15433,
+  "description": "HexStrike AI is an MCP server that connects Claude and other agents to more than 150 security tools for authorized penetration testing, vulnerability hunting, and bug bounty work. Penetration testing is an authorized break-in test: a company hires testers to attack its own systems, with permission, so weaknesses get fixed before criminals find them. The agent chooses and runs the right tools, one maps a network, another checks a website for known flaws, another tests cloud settings, then chains those steps together and presents the results as clear vulnerability cards with evidence. It includes specialized agents for hunting known flaws, tracking fresh vulnerability reports, and working bug bounty programs where companies pay independent testers who report weaknesses responsibly. The caveat is legal and ethical, not technical: these are real attack tools and belong only on systems you own or have written permission to test, and the project says so plainly.",
+  "usage": "Point it at a system you own or have written permission to test and let it run the standard security checks while you judge the findings."
+ },
+ {
+  "repo": "HKUDS/Vibe-Trading",
+  "link": "https://github.com/HKUDS/Vibe-Trading",
+  "date": "2026-12-19",
+  "stars": 40357,
+  "description": "Vibe-Trading, from a research group at the University of Hong Kong, is a personal trading agent for market research and strategy backtesting. You describe an idea in plain words and the agent gathers market data, tests the idea against history, and shows the results with the receipts attached. That history test, a backtest, replays past prices including fees and the small price slips that happen in real trading, so a bad idea can be killed cheaply even though a good backtest cannot promise the future. The safety rails are the interesting part: paper accounts trade with pretend money, shadow accounts mirror your real trades on the side for comparison, and a journal revisits each investment idea after one, three, and six months using only prices that existed at the time. A newer feature assembles a team of specialist agents around a table with one shared budget, and a fresh release this morning rebuilt the research and trading engine. A backtest is a rehearsal, not a prophecy, and the value here is discipline before real money is ever at risk.",
+  "usage": "State a trading idea in plain words, backtest it honestly, and practice on paper before any real money is at risk."
  }
 ]
