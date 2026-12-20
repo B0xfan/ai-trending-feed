@@ -1350,5 +1350,61 @@
   "stars": 40357,
   "description": "Vibe-Trading, from a research group at the University of Hong Kong, is a personal trading agent for market research and strategy backtesting. You describe an idea in plain words and the agent gathers market data, tests the idea against history, and shows the results with the receipts attached. That history test, a backtest, replays past prices including fees and the small price slips that happen in real trading, so a bad idea can be killed cheaply even though a good backtest cannot promise the future. The safety rails are the interesting part: paper accounts trade with pretend money, shadow accounts mirror your real trades on the side for comparison, and a journal revisits each investment idea after one, three, and six months using only prices that existed at the time. A newer feature assembles a team of specialist agents around a table with one shared budget, and a fresh release this morning rebuilt the research and trading engine. A backtest is a rehearsal, not a prophecy, and the value here is discipline before real money is ever at risk.",
   "usage": "State a trading idea in plain words, backtest it honestly, and practice on paper before any real money is at risk."
+ },
+ {
+  "repo": "commaai/openpilot",
+  "link": "https://github.com/commaai/openpilot",
+  "date": "2026-12-20",
+  "stars": 66345,
+  "description": "Openpilot from comma is an open-source operating system for robotics whose main job today is upgrading driver assistance on more than 325 supported cars. You install a small comma device with a car-specific harness, and the software helps with steering and speed control on the highway using cameras and driving models. It has been developed since 2016 with more than 18,000 commits and follows automotive safety guidelines with extensive testing, including devices replaying real drives around the clock. The project calls itself alpha quality research software, not a product, and the driver stays responsible and must follow local laws. By default it uploads road-facing driving data to train better models, while driver-facing camera and microphone logging is opt-in only, and you can turn data collection off because the code is open.",
+  "usage": "If you own a supported car and understand the alpha warning, use it to upgrade highway driver assistance while keeping responsibility for the drive and control over your data."
+ },
+ {
+  "repo": "anthropics/rattle",
+  "link": "https://github.com/anthropics/rattle",
+  "date": "2026-12-20",
+  "stars": 23543,
+  "description": "Rattle from Anthropic is a research-preview programming language that tries to prove programs correct all the way down to the machine code a processor runs. Functions carry contracts written as requires and ensures statements that say what must be true before and after the function runs, and the system checks those promises mathematically instead of only testing a few examples. Anthropic built it because formal verification matters more when AI models write most of the code, and it ships with agent skills so AI coding tools can help write the proofs. Demos include a verified compiler, a verified zlib compression library, and a processor model complete enough to boot Linux and run Python and Doom. It is explicitly not maintained, not security audited, and not for production or untrusted code.",
+  "usage": "Watch it as a signal of where AI coding is heading, and experiment with proof-carrying code if you want stronger checks than tests alone."
+ },
+ {
+  "repo": "walidboulanouar/freefall",
+  "link": "https://github.com/walidboulanouar/freefall",
+  "date": "2026-12-20",
+  "stars": 35148,
+  "description": "Freefall is a voice and screen agent for Mac, with Windows and Linux in preview, that starts acting while you are still talking. You hold a shortcut, speak, and it plans steps on your screen, handing quick judgments to a fast decision model while a bigger model handles planning, and it works with almost any model from big providers, OpenRouter, or a local model. It shows an on-screen companion pointing at where it will act, runs simple commands like scroll down instantly, and offers a guide mode that only explains and points. Before it ever clicks, it runs a dry run that plans on your real screen and clicks nothing, then in normal use it asks before sending, deleting, paying, or entering a password, stops with double Escape, and pauses when you touch mouse or keyboard. The Mac app is not yet signed with an Apple developer certificate, and it also offers an MCP server so tools like Claude Code can use the same safety gate.",
+  "usage": "Tell it in one sentence to find an email, fill a form, or navigate an app, and let the dry run show you the plan before it clicks anything."
+ },
+ {
+  "repo": "ahujasid/mcp-for-blender",
+  "link": "https://github.com/ahujasid/mcp-for-blender",
+  "date": "2026-12-20",
+  "stars": 40223,
+  "description": "MCP for Blender is a community MCP server and Blender add-on that lets an AI model build and edit 3D scenes from a prompt in Blender, the free 3D creation program. You describe something like a low-poly lighthouse at sunset, and the model creates objects, applies materials, positions the camera, and renders the result. Its strongest feature is visual verification: the tool shows the model multiple views including wireframe, X-ray, and actual renders so the AI checks its own work instead of assuming it succeeded. It can pull free models and textures and connect to services that generate 3D models, environments, and short videos, using your own keys or a premium bundle, and it works with Claude, Codex, Cursor, and other AI apps with a single-command setup. It is not an official Blender Foundation product, and because the model writes Blender Python directly, you should keep backups of work that matters.",
+  "usage": "Describe a 3D scene in words and let the model build it, then review its renders and iterate until the scene looks right."
+ },
+ {
+  "repo": "rtk-ai/rtk",
+  "link": "https://github.com/rtk-ai/rtk",
+  "date": "2026-12-20",
+  "stars": 90455,
+  "description": "RTK is a small proxy that sits between your coding agent and the command line and compresses command output by 60 to 90 percent before the agent reads it. When an agent runs tests, raw output can be hundreds of lines that mostly say things passed, and the model pays for all of it in tokens and context. RTK rewrites that output into failures with reasons plus a pass count, or a three-line status summary instead of forty lines, across more than 100 commands in under 25 milliseconds per command. It never blocks, never prints more than the original command, and tells you where the full output lives with a bypass command for unfiltered runs. A dashboard shows what you saved today and since install, and the project notes honestly that a 90 percent cut in command output is not a 90 percent cut in your whole bill.",
+  "usage": "Install it in front of a coding agent you use daily and check the savings dashboard within a week to see if it earns its place."
+ },
+ {
+  "repo": "PopostAI/popost",
+  "link": "https://github.com/PopostAI/popost",
+  "date": "2026-12-20",
+  "stars": 6706,
+  "description": "Popost is a skill for more than 20 AI agents, including Claude Code and Codex, that remakes a viral video or image post into an editable project with your own content. You paste a link from Instagram, TikTok, YouTube, or more than ten other platforms, and the agent studies the hook, structure, and rhythm, then builds your version with your topic, product, and words. A carousel comes back as editable slides and a video comes back as a project with a timeline, not a flat file, and there are more than 200 ready-made templates if you have no reference link. Popost itself is free to run locally, while image, video, and voiceover models run on your own accounts or hosted models with their own fees. Remaking a format is normal creative practice, but you should use your own assets and angle rather than copying footage, music, or brand identity.",
+  "usage": "Paste a viral post you like, swap in your own product and message, and get back an editable carousel or video project you can keep refining."
+ },
+ {
+  "repo": "openhackai/OpenHack",
+  "link": "https://github.com/openhackai/OpenHack",
+  "date": "2026-12-20",
+  "stars": 2399,
+  "description": "OpenHack is a local AI security scanner that reviews your source code for vulnerabilities and pentests web apps you are authorized to test. It maps your codebase, assigns focused reviews, then challenges each candidate finding, and a confirmed finding comes with a proof of concept you can run yourself to see the problem is real. Web pentests run inside a Docker sandbox, a separate agent reproduces each finding before it counts, and every test request carries a header identifying the engagement so the target owner can recognize and block the traffic. It runs locally with a browser dashboard, keeps scan history in your workspace, connects to your own AI provider or Claude Code or Codex login for source scans, and stops at a spending limit you set, fifty dollars by default where prices are known. A partial scan means useful results with unfinished work, not a clean bill of health, and web pentests currently need Docker plus an eligible provider.",
+  "usage": "Scan code you own and pentest apps you are authorized to test, with a runnable proof for every confirmed finding and a budget cap on each run."
  }
 ]
