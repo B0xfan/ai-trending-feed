@@ -1406,5 +1406,29 @@
   "stars": 2399,
   "description": "OpenHack is a local AI security scanner that reviews your source code for vulnerabilities and pentests web apps you are authorized to test. It maps your codebase, assigns focused reviews, then challenges each candidate finding, and a confirmed finding comes with a proof of concept you can run yourself to see the problem is real. Web pentests run inside a Docker sandbox, a separate agent reproduces each finding before it counts, and every test request carries a header identifying the engagement so the target owner can recognize and block the traffic. It runs locally with a browser dashboard, keeps scan history in your workspace, connects to your own AI provider or Claude Code or Codex login for source scans, and stops at a spending limit you set, fifty dollars by default where prices are known. A partial scan means useful results with unfinished work, not a clean bill of health, and web pentests currently need Docker plus an eligible provider.",
   "usage": "Scan code you own and pentest apps you are authorized to test, with a runnable proof for every confirmed finding and a budget cap on each run."
+ },
+ {
+  "repo": "NVIDIA/garak",
+  "link": "https://github.com/NVIDIA/garak",
+  "date": "2026-12-21",
+  "stars": 11276,
+  "description": "Garak, from NVIDIA, is an open-source vulnerability scanner for AI chatbots and models. Think of it like a home inspector for an AI assistant, except instead of tapping walls, it tries to talk the assistant into misbehaving. It sends carefully designed prompts and watches whether the model falls for them: revealing private information, following a sneaky instruction hidden in a document, producing toxic language, repeating false claims with confidence, or inventing a software package that does not exist. It runs more than 190 of these probes, and detectors check each reply to see whether the failure happened, so a team gets a score for each weakness instead of a vague feeling that a chatbot seems safe. The probes are tagged against well-known safety checklists, including the OWASP list for language models, and it can test a model on your own computer, a hosted model, or a full application with guardrails attached. It is released under the Apache license.",
+  "usage": "Run it against a chatbot or agent before launch to find jailbreaks, prompt injection, and data leaks, then re-run it after fixes to prove the score improved."
+ },
+ {
+  "repo": "1jehuang/jcode",
+  "link": "https://github.com/1jehuang/jcode",
+  "date": "2026-12-21",
+  "stars": 23298,
+  "description": "Jcode is a high-performance harness for coding agents, written in Rust. A harness is the program that sits around an AI model and gives it hands, letting it read files, edit code, run tests, and show what it is doing, the way Claude Code and Codex work. Jcode's claim is that it does the same job much faster and with far less memory because all your sessions share one background process, like giving ten assistants one shared office instead of ten separate offices. In its December test, ten sessions running at once used 62 megabytes of memory in total, and typed text appeared on screen in about 19 milliseconds after launch. When several agents work in the same project, it warns an agent if another agent edited a file it already read, lets agents message each other or spawn helpers, and can even edit and reload its own source code while your sessions stay open. It supports many model providers and is MIT licensed.",
+  "usage": "Use it when you want five or ten coding agents working in parallel without startup delays and memory use slowing your machine to a crawl."
+ },
+ {
+  "repo": "deepseek-ai/3FS",
+  "link": "https://github.com/deepseek-ai/3FS",
+  "date": "2026-12-21",
+  "stars": 11372,
+  "description": "3FS, short for Fire-Flyer File System, is DeepSeek's high-performance distributed file system for AI training and inference. When thousands of graphics processors train a model together, they constantly need fresh data, saved checkpoints, and a special memory called the KV cache that remembers work the model already did on earlier words. If storage is slow, expensive processors sit idle waiting. 3FS pools thousands of fast solid-state drives across hundreds of storage computers, connected by a fast network technology called RDMA, and presents one shared storage layer with a normal file interface. DeepSeek reports read bandwidth averaging just under one tebibyte per second on a 240-node production cluster, and a dedicated 300-node system holding about 100 pebibytes of KV cache with hit rates above 95 percent, so the model reuses past work instead of redoing it. It uses strong consistency, meaning everyone sees the new version of a file after an update, and is MIT licensed.",
+  "usage": "Study its production numbers and design if you run AI at cluster scale and need storage fast enough to keep expensive GPUs fed instead of waiting."
  }
 ]
