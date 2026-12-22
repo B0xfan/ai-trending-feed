@@ -5,7 +5,57 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:59:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:58:54 +0000</lastBuildDate>
+    <item>
+      <title>NVIDIA/NOCA</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="true">https://github.com/NVIDIA/NOCA</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>NOCA, short for NVIDIA Open Computer Agent, is an open toolkit for studying AI agents that use a real computer, opening desktop programs, clicking around in a browser, and typing commands in a terminal the way a person would. The agent runs in an isolated sandbox with rules about which files it can touch and which network connections it can make, controlling a separate target machine, so a mistake stays in the test room and your real files are never in reach. Model passwords and keys stay outside the sandbox, every action and approval is recorded for replay, and a human can require the agent to ask before certain actions and step in with feedback while a run is still going. NVIDIA&#x27;s examples include locating a street photo, planning a multi-leg train trip, rebuilding a 3D part from video, and fixing a circuit board, and its benchmark results show agents completing many desktop and web tasks while still failing often enough that supervision is not optional. It is released under the Apache 2.0 license.</p>
+<p><strong>Stars:</strong> 7323</p>
+<p><strong>Practical use:</strong> Use it as the test room for computer-use agents when you need isolation, recorded actions, and human approval buttons before trusting one with real work.</p>
+<p><a href="https://github.com/NVIDIA/NOCA">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="true">https://github.com/kalil0321/reverse-api-engineer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Reverse API Engineer turns a website into a clean, typed API client by capturing the structured requests a browser already makes behind the pretty page. You give it a site and a goal, such as fetching all the Apple jobs from a careers page, a browser driven by you or an AI agent visits the site, the network traffic is captured, and a model reads that traffic and writes a working client in your choice of language, including Python, JavaScript, TypeScript, Go, and Java. The result returns labeled data, like a price field and a rating field, instead of a mystery pile of scraped text, so it holds up better than scraping page layout. It plugs into Claude Code, Codex, Cursor, and OpenCode as an installable skill, and you can drive the browser yourself, let an agent drive the capture, or re-run generation later on a saved capture. It is MIT licensed, and like any scraping-adjacent tool it should be used within a site&#x27;s rules.</p>
+<p><strong>Stars:</strong> 7028</p>
+<p><strong>Practical use:</strong> Turn a listings, supplier, or careers page you check by hand every week into a typed client your coding agent can call for clean data.</p>
+<p><a href="https://github.com/kalil0321/reverse-api-engineer">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>google-research/harness2</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid isPermaLink="true">https://github.com/google-research/harness2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Harness2, from Google Research, is a framework that lets an agent improve the setup around itself, called its harness: the instructions, tools, memory, skills, guardrails, and helper-agent handoffs that turn a model into an agent. The agent tries a task, proposes edits to that setup, probes the edits on the same task, compares how the attempts behaved, and composes a refined setup from what actually worked, without needing an answer key. Lessons backed by evidence are saved into a persistent improvement harness that guides the next task, so the agent builds a readable playbook while the model itself never changes. Across three professional benchmarks covering professional, legal, and office, web, and code work, one step improved two models over their starting setups, with further gains from more refinement rounds, and it works with OpenCode and Codex. The project warns that executor network access is unrestricted by default, so set up network restrictions before evaluation. It is Apache 2.0 licensed.</p>
+<p><strong>Stars:</strong> 32004</p>
+<p><strong>Practical use:</strong> Study or run it to see how agents can test improvements to their own instructions and keep a readable playbook of what worked, instead of you hand-tuning prompts forever.</p>
+<p><a href="https://github.com/google-research/harness2">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>Jakubantalik/transitions.dev</title>
+      <link>https://github.com/Jakubantalik/transitions.dev</link>
+      <guid isPermaLink="true">https://github.com/Jakubantalik/transitions.dev</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Transitions.dev is a library of more than forty-three crafted user interface transitions, the little movements when something on screen changes, like a menu opening from the right spot, a modal scaling in smoothly, a number flipping into place, or a success check mark drawing itself. Each pattern is shown in a gallery with a self-contained, copy-ready CSS snippet that respects the reduced-motion setting for people who prefer less animation. The reason it is trending is the agent skill packaging: Claude Code, Codex, and Cursor can apply the tested patterns directly inside your project, instead of inventing generic motion when you ask them to make it feel nicer. There is also a skill that makes a screen look as if an agent is generating it, and a refine panel you can drop onto a running app to align transitions to the library&#x27;s motion standards with reversible changes. You may use the transitions in unlimited personal and commercial projects, but not redistribute the library itself as a competing kit.</p>
+<p><strong>Stars:</strong> 7241</p>
+<p><strong>Practical use:</strong> Install the skill and let your coding agent add polished, tested motion to menus, modals, and form feedback instead of hand-crafting animation code.</p>
+<p><a href="https://github.com/Jakubantalik/transitions.dev">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>hacksider/Deep-Live-Cam</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid isPermaLink="true">https://github.com/hacksider/Deep-Live-Cam</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Deep-Live-Cam does real-time face swap and one-click video deepfake from a single image: you pick a face, pick a camera, press live, and the face appears on screen moving with you. It can also put a face into an existing video, map different faces onto several people at once, and adjust details like the forehead and mouth so the result looks natural. Legitimate uses include artists animating custom characters, creators making content, clothing design with virtual models, and live performances. The project includes built-in checks meant to block inappropriate media and asks users to get consent before using a real person&#x27;s face, clearly label output as a deepfake when sharing, and follow the law. At over one hundred thousand stars it is also a reminder that a face on a live call is no longer proof of who is talking, so code words and call-backs matter for urgent requests.</p>
+<p><strong>Stars:</strong> 100354</p>
+<p><strong>Practical use:</strong> Use it only with consent and clear deepfake labeling for creative or performance work, and treat surprising live video from anyone else with a pause and a call-back.</p>
+<p><a href="https://github.com/hacksider/Deep-Live-Cam">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>NVIDIA/garak</title>
       <link>https://github.com/NVIDIA/garak</link>
