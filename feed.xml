@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:59:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:00:39 +0000</lastBuildDate>
+    <item>
+      <title>AgentPhone-AI/skills</title>
+      <link>https://github.com/AgentPhone-AI/skills</link>
+      <guid isPermaLink="true">https://github.com/AgentPhone-AI/skills</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>AgentPhone skills is a Claude Code plugin that gives an AI agent its own real phone number, text messages, and voice calls through a hosted MCP connection. Once installed, you sign in through your browser and can ask in plain words to create a voice assistant and buy it a number, separate from yours. People can call or text that number, the agent is told when a reply arrives instead of having to keep checking, and webhooks act like doorbells so your system knows right away when a call comes in. The repo itself is MIT licensed, but the phone service behind it is a paid hosted business, and giving an agent a voice in the real world carries more responsibility than a wrong line of code.</p>
+<p><strong>Stars:</strong> 1076</p>
+<p><strong>Practical use:</strong> Set up an agent that answers after-hours calls or texts back confirmations for a small business, with clear limits on what it may promise.</p>
+<p><a href="https://github.com/AgentPhone-AI/skills">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>useagenthq/useagent</title>
+      <link>https://github.com/useagenthq/useagent</link>
+      <guid isPermaLink="true">https://github.com/useagenthq/useagent</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>UseAgent is an open-source take on AI coworkers, pitched as an alternative to Devin. Each coworker runs a coding agent you already know, like Claude Code, Codex, or OpenCode, inside its own small computer in the cloud with a terminal, a browser, and your project files. You hand off work from the web, from Slack, or on a schedule, watch every command live, and can open its desktop and take over. Risky steps such as opening a pull request wait for your approval for that exact action, files and documents are kept with the run that made them, and a shared wiki holds how your team works so agents can search it for context. Your secret keys stay on the server and never enter the agent workspace. It can be hosted or self-run, is AGPL licensed, and the team calls it alpha software.</p>
+<p><strong>Stars:</strong> 1021</p>
+<p><strong>Practical use:</strong> Hand a routine coding or reporting job to a cloud coworker and approve the pull request yourself before anything merges.</p>
+<p><a href="https://github.com/useagenthq/useagent">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>cristicretu/diri</title>
+      <link>https://github.com/cristicretu/diri</link>
+      <guid isPermaLink="true">https://github.com/cristicretu/diri</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Diri is one fast native app for Claude Code, Codex, Gemini, and eighteen other coding agents, all on your own accounts. It opens in about eighty milliseconds, shows a reply one step at a time from the file read to the edit to the tests, and lets you ask a second agent inside the same conversation what it thinks of the first agent&#x27;s work. One chat can split a big job among several agents and check their results, separate workspaces keep sessions from stepping on each other&#x27;s files, and a canvas view shows every session at once. Your Mac keeps working when you walk away, and you can approve a command or start something new from your iPhone over your own private network. It is free and open source for Mac, Linux, and Windows, with an iPhone companion in testing.</p>
+<p><strong>Stars:</strong> 643</p>
+<p><strong>Practical use:</strong> Keep several coding agents in one tidy window and get a second opinion from another agent without copying and pasting between apps.</p>
+<p><a href="https://github.com/cristicretu/diri">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>tarqmamdouh/agent-theater</title>
+      <link>https://github.com/tarqmamdouh/agent-theater</link>
+      <guid isPermaLink="true">https://github.com/tarqmamdouh/agent-theater</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Agent Theater turns your Claude Code agents into a live pixel-art stage so you can see who is coding, reviewing, or testing at a glance. It reads what Claude Code already writes to disk, gives every workflow run a lane and every phase a station, and gives each agent a body and role, from a coder with headphones to a reviewer with glasses to a verifier in a lab coat. Speech bubbles say in plain phrases what each agent is doing and for how long. Public mode is the default, so commands, file paths, names, and prompts never reach the page, while a private view quotes the agent with secrets and email addresses removed. It stays on your machine with no account and nothing uploaded, and it can replay the last eight hours as a twelve-second time-lapse or export video.</p>
+<p><strong>Stars:</strong> 580</p>
+<p><strong>Practical use:</strong> Put the stage on a second screen to see what a crew of agents is doing right now instead of checking terminal tabs.</p>
+<p><a href="https://github.com/tarqmamdouh/agent-theater">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>lymvista/DeskDive</title>
+      <link>https://github.com/lymvista/DeskDive</link>
+      <guid isPermaLink="true">https://github.com/lymvista/DeskDive</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>DeskDive is a tiny open-source desktop control tool that lets any AI model use a Linux, Windows, or Mac desktop. It watches the screen, moves the pointer, types, and draws click-through overlays, all in one small Rust program of about ten to fourteen megabytes. It is not locked to one company, so it works with models like DeepSeek or Gemini Live, a local model through Ollama, or your existing coding agent through MCP, the standard plug that lets agents use tools. Safety is the headline: moving your mouse or pressing a key pauses automation immediately, double escape or the stop button halts the session, and risky actions wait for a local confirm click that an outside caller cannot approve or bypass. With a local model nothing leaves your machine, and the project lays out plainly what a cloud model receives.</p>
+<p><strong>Stars:</strong> 5654</p>
+<p><strong>Practical use:</strong> Let an agent drive a desktop app for you while your hand stays on the brake and only you can confirm the risky click.</p>
+<p><a href="https://github.com/lymvista/DeskDive">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="true">https://github.com/ccch1mneyyy/dsh-Go</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>DSH Go is a phone and desktop app that puts DeepSeek Harness, Claude Code, Codex, and other coding agents in your pocket. On Android it bundles a small Linux system so the agent can run locally on the phone itself, or you can remote-control your computer over a secure connection, even a machine without the agent software installed. You enter your key once and share it across compatible agents. Its Agent Hive puts agents on your phone, PC, Mac, and servers on one honeycomb map with no fixed boss, so work can split on a shared task board or agents can think independently, with permissions per seat and one queue for commands waiting on you. There are themes, pets, and a companion room that can be hidden in simple mode, plus a plugin market, tool connections, voice input, and phone automation with sensitive steps like passwords and payments blocked by default. It is free, AGPL licensed, and an unofficial community client, with model requests going straight to the provider you configure.</p>
+<p><strong>Stars:</strong> 70884</p>
+<p><strong>Practical use:</strong> Check on or steer coding agents from your phone, running locally on Android or remote-controlling your computer.</p>
+<p><a href="https://github.com/ccch1mneyyy/dsh-Go">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
