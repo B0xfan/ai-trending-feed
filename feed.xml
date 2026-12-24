@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:58:55 +0000</lastBuildDate>
+    <item>
+      <title>google-gemini/demolab</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Demolab is a set of agent skills from Google&#x27;s Gemini team, packaged from the prompts and scripts they used to build their own model demos. A skill is a small bundle of know-how an agent loads only when a task needs it. There are four here. One does deep research, sending helper agents out in parallel to check original sources and return a report with citations. One covers front-end design, the part of a website you see and click, from the opening screen to layout, color, type, and motion. One builds scrolling story pages with layered images that move at different speeds, and the fourth turns research into charts, diagrams, and maps. The team reports strong blind-test results for each, though that is their own testing. The skills install into Claude Code, Cursor, and Codex, not just Google&#x27;s tools, and the repo notes it is not an officially supported Google product.</p>
+<p><strong>Stars:</strong> 8979</p>
+<p><strong>Practical use:</strong> Load these when you ask an agent to build a page or a report and want it to look polished, not just correct.</p>
+<p><a href="https://github.com/google-gemini/demolab">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>f/prompts.chat</title>
+      <link>https://github.com/f/prompts.chat</link>
+      <guid isPermaLink="true">https://github.com/f/prompts.chat</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Prompts.chat is the old Awesome ChatGPT Prompts library, dating back to December 2022, now grown well past a list. It is a large open collection of community prompts, and it now also hosts always-on AI bots and bot teams, groups of bots that hand work to each other, which you can browse and install from. There is a free interactive book on prompting with more than thirty-one chapters in seventeen languages, plus a game-based version for kids aged eight to fourteen. Businesses can self-host a private copy with their own branding and sign-in so team prompts stay private, and it plugs into Claude Code and can act as an MCP server so an agent can search the library directly. The code and book are MIT licensed and the prompt content is dedicated to the public domain, though quality varies across a library this big.</p>
+<p><strong>Stars:</strong> 180792</p>
+<p><strong>Practical use:</strong> Start from a proven prompt instead of a blank box, then adapt it to your task.</p>
+<p><a href="https://github.com/f/prompts.chat">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>BerriAI/litellm</title>
+      <link>https://github.com/BerriAI/litellm</link>
+      <guid isPermaLink="true">https://github.com/BerriAI/litellm</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>LiteLLM is one open gateway for calling more than a hundred AI model providers in a single format. Every provider has its own sign-in, request format, and error messages, so an app that talks to five of them maintains five ways of asking the same question. LiteLLM gives you one interface, using the OpenAI format as the common language, so you can swap providers without rewriting your app. You can use it as a Python library or run it as a central gateway for a whole team, with virtual keys you can limit and revoke, spend tracking per team, guardrails, load balancing, and logging. The repo lists adopters including Stripe and Netflix. The caution is that a gateway holds your keys and sees your traffic, so a self-hosted copy needs to stay updated and locked down.</p>
+<p><strong>Stars:</strong> 65677</p>
+<p><strong>Practical use:</strong> Put one doorway in front of all your model providers so swapping models and tracking costs stays simple.</p>
+<p><a href="https://github.com/BerriAI/litellm">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>anthropics/sandbox-runtime</title>
+      <link>https://github.com/anthropics/sandbox-runtime</link>
+      <guid isPermaLink="true">https://github.com/anthropics/sandbox-runtime</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Sandbox Runtime is Anthropic&#x27;s lightweight sandbox, built for Claude Code and released as a beta research preview so others can build safer agents. It wraps any program and limits two things at the operating system level: which files the program can read or write, and which websites it can reach. Inside the sandbox, reading a file in your project folder works, while trying to read your private SSH key is blocked, and only sites on your allowlist load. Both fences matter, since file limits alone or network limits alone still leave a way for data to leak. It is secure by default, with writes and network denied until you allow specific folders and domains, and it runs without a container, using Apple&#x27;s sandboxing on Mac and bubblewrap on Linux, with Windows support in alpha.</p>
+<p><strong>Stars:</strong> 8127</p>
+<p><strong>Practical use:</strong> Fence in an agent or an MCP tool so it can only touch the folders and sites its job actually needs.</p>
+<p><a href="https://github.com/anthropics/sandbox-runtime">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>pydantic/monty</title>
+      <link>https://github.com/pydantic/monty</link>
+      <guid isPermaLink="true">https://github.com/pydantic/monty</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Monty is a tiny secure sandbox from the Pydantic team, written in Rust, for running Python code an AI wrote. Instead of fencing a normal program, Monty is a stripped-down Python interpreter where the dangerous parts simply do not exist: no filesystem, no environment variables where secrets hide, and no network. Code inside can only reach the outside through functions you deliberately hand in, so a lookup runs on your machine and the sandbox only ever sees the answer. The team says a fresh sandbox starts in under one millisecond, compared with about a second and a half for a typical container-based sandbox service, which matters when an agent runs little snippets hundreds of times. It runs a subset of Python, so not every library will work, and the limitations are published openly. It is MIT licensed.</p>
+<p><strong>Stars:</strong> 9746</p>
+<p><strong>Practical use:</strong> Let an agent run quick Python calculations safely, without files, secrets, or network access.</p>
+<p><a href="https://github.com/pydantic/monty">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>wondelai/skills</title>
+      <link>https://github.com/wondelai/skills</link>
+      <guid isPermaLink="true">https://github.com/wondelai/skills</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Wondelai Skills turns bestselling business, marketing, design, and coding books into agent skills your coding agent can follow step by step. The repo describes sixty-seven skills: fifty-two expert frameworks from books and style guides, plus fifteen guided journeys that run the frameworks for you. Business examples include Jobs to Be Done, which asks what job a customer is hiring your product to do, and the Mom Test, about asking questions that get honest answers instead of polite ones. Marketing covers StoryBrand messaging and the one-page marketing plan. Fourteen journeys walk through creating, improving, or growing a business, website, or app, keeping notes in your project folder between sessions, and one called hillclimb scores what your agent made from zero to ten and improves it round by round. These are framework summaries, a map rather than the territory, so they steer good questions but do not replace reading the book for a big decision.</p>
+<p><strong>Stars:</strong> 3806</p>
+<p><strong>Practical use:</strong> Pressure-test an offer, a homepage, or a business idea with a famous framework, guided question by question.</p>
+<p><a href="https://github.com/wondelai/skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>AgentPhone-AI/skills</title>
       <link>https://github.com/AgentPhone-AI/skills</link>

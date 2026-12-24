@@ -653,11 +653,11 @@
   "link": "https://github.com/bradautomates/claude-video",
   "repo": "bradautomates/claude-video",
   "stars": 22051,
-  "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
+  "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
  },
  {
   "date": "2026-11-28",
-  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
   "link": "https://github.com/microsoft/azure-skills",
   "repo": "microsoft/azure-skills",
   "stars": 1682,
@@ -1518,5 +1518,53 @@
   "repo": "ccch1mneyyy/dsh-Go",
   "stars": 70884,
   "usage": "Check on or steer coding agents from your phone, running locally on Android or remote-controlling your computer."
+ },
+ {
+  "date": "2026-12-24",
+  "description": "Demolab is a set of agent skills from Google's Gemini team, packaged from the prompts and scripts they used to build their own model demos. A skill is a small bundle of know-how an agent loads only when a task needs it. There are four here. One does deep research, sending helper agents out in parallel to check original sources and return a report with citations. One covers front-end design, the part of a website you see and click, from the opening screen to layout, color, type, and motion. One builds scrolling story pages with layered images that move at different speeds, and the fourth turns research into charts, diagrams, and maps. The team reports strong blind-test results for each, though that is their own testing. The skills install into Claude Code, Cursor, and Codex, not just Google's tools, and the repo notes it is not an officially supported Google product.",
+  "link": "https://github.com/google-gemini/demolab",
+  "repo": "google-gemini/demolab",
+  "stars": 8979,
+  "usage": "Load these when you ask an agent to build a page or a report and want it to look polished, not just correct."
+ },
+ {
+  "date": "2026-12-24",
+  "description": "Prompts.chat is the old Awesome ChatGPT Prompts library, dating back to December 2022, now grown well past a list. It is a large open collection of community prompts, and it now also hosts always-on AI bots and bot teams, groups of bots that hand work to each other, which you can browse and install from. There is a free interactive book on prompting with more than thirty-one chapters in seventeen languages, plus a game-based version for kids aged eight to fourteen. Businesses can self-host a private copy with their own branding and sign-in so team prompts stay private, and it plugs into Claude Code and can act as an MCP server so an agent can search the library directly. The code and book are MIT licensed and the prompt content is dedicated to the public domain, though quality varies across a library this big.",
+  "link": "https://github.com/f/prompts.chat",
+  "repo": "f/prompts.chat",
+  "stars": 180792,
+  "usage": "Start from a proven prompt instead of a blank box, then adapt it to your task."
+ },
+ {
+  "date": "2026-12-24",
+  "description": "LiteLLM is one open gateway for calling more than a hundred AI model providers in a single format. Every provider has its own sign-in, request format, and error messages, so an app that talks to five of them maintains five ways of asking the same question. LiteLLM gives you one interface, using the OpenAI format as the common language, so you can swap providers without rewriting your app. You can use it as a Python library or run it as a central gateway for a whole team, with virtual keys you can limit and revoke, spend tracking per team, guardrails, load balancing, and logging. The repo lists adopters including Stripe and Netflix. The caution is that a gateway holds your keys and sees your traffic, so a self-hosted copy needs to stay updated and locked down.",
+  "link": "https://github.com/BerriAI/litellm",
+  "repo": "BerriAI/litellm",
+  "stars": 65677,
+  "usage": "Put one doorway in front of all your model providers so swapping models and tracking costs stays simple."
+ },
+ {
+  "date": "2026-12-24",
+  "description": "Sandbox Runtime is Anthropic's lightweight sandbox, built for Claude Code and released as a beta research preview so others can build safer agents. It wraps any program and limits two things at the operating system level: which files the program can read or write, and which websites it can reach. Inside the sandbox, reading a file in your project folder works, while trying to read your private SSH key is blocked, and only sites on your allowlist load. Both fences matter, since file limits alone or network limits alone still leave a way for data to leak. It is secure by default, with writes and network denied until you allow specific folders and domains, and it runs without a container, using Apple's sandboxing on Mac and bubblewrap on Linux, with Windows support in alpha.",
+  "link": "https://github.com/anthropics/sandbox-runtime",
+  "repo": "anthropics/sandbox-runtime",
+  "stars": 8127,
+  "usage": "Fence in an agent or an MCP tool so it can only touch the folders and sites its job actually needs."
+ },
+ {
+  "date": "2026-12-24",
+  "description": "Monty is a tiny secure sandbox from the Pydantic team, written in Rust, for running Python code an AI wrote. Instead of fencing a normal program, Monty is a stripped-down Python interpreter where the dangerous parts simply do not exist: no filesystem, no environment variables where secrets hide, and no network. Code inside can only reach the outside through functions you deliberately hand in, so a lookup runs on your machine and the sandbox only ever sees the answer. The team says a fresh sandbox starts in under one millisecond, compared with about a second and a half for a typical container-based sandbox service, which matters when an agent runs little snippets hundreds of times. It runs a subset of Python, so not every library will work, and the limitations are published openly. It is MIT licensed.",
+  "link": "https://github.com/pydantic/monty",
+  "repo": "pydantic/monty",
+  "stars": 9746,
+  "usage": "Let an agent run quick Python calculations safely, without files, secrets, or network access."
+ },
+ {
+  "date": "2026-12-24",
+  "description": "Wondelai Skills turns bestselling business, marketing, design, and coding books into agent skills your coding agent can follow step by step. The repo describes sixty-seven skills: fifty-two expert frameworks from books and style guides, plus fifteen guided journeys that run the frameworks for you. Business examples include Jobs to Be Done, which asks what job a customer is hiring your product to do, and the Mom Test, about asking questions that get honest answers instead of polite ones. Marketing covers StoryBrand messaging and the one-page marketing plan. Fourteen journeys walk through creating, improving, or growing a business, website, or app, keeping notes in your project folder between sessions, and one called hillclimb scores what your agent made from zero to ten and improves it round by round. These are framework summaries, a map rather than the territory, so they steer good questions but do not replace reading the book for a big decision.",
+  "link": "https://github.com/wondelai/skills",
+  "repo": "wondelai/skills",
+  "stars": 3806,
+  "usage": "Pressure-test an offer, a homepage, or a business idea with a famous framework, guided question by question."
  }
 ]
