@@ -5,7 +5,37 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:58:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:59:03 +0000</lastBuildDate>
+    <item>
+      <title>mlflow/mlflow</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="true">https://github.com/mlflow/mlflow</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>MLflow is a big open source platform, dating back to 2018, for running AI in production rather than just in a demo. It started as a notebook for machine learning experiments and has grown into a control room for agents and large language models. It traces every step an agent took, so when an answer goes wrong you can replay what happened instead of guessing. It grades answers against test questions, including with another AI model as judge, so changes can be checked automatically. It keeps versions of your prompts, the instruction sheet you give the model, and lets you test new wording against the old. And it offers a gateway, one front door for calling models from different providers, with spending limits, backup models if one goes down, and secret keys kept in one place. It connects to more than sixty agent frameworks and providers and can be run on your own machines.</p>
+<p><strong>Stars:</strong> 30122</p>
+<p><strong>Practical use:</strong> Watch, grade, and control an AI assistant once real customers depend on it, instead of guessing what it did.</p>
+<p><a href="https://github.com/mlflow/mlflow">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>ccch1mneyyy/dsh-TUI</title>
+      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
+      <guid isPermaLink="true">https://github.com/ccch1mneyyy/dsh-TUI</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>dsh-TUI is a polished terminal interface for DeepSeek Harness, the coding agent setup built around DeepSeek models. Coding agents usually live in a plain text window as a wall of scrolling text, and this gives that wall some furniture: a split workspace, side-by-side views of the file changes the agent wants to make, and a side panel with nine built-in views like a task list and a timeline. It shows how fast the model is generating text and how full the agent&#x27;s working memory is getting, which warns you before it starts forgetting the start of the job. The same screen can switch between DeepSeek Harness, Claude, and Codex, and import old conversation history read-only. There are color themes you can customize, and a small animated pixel whale that idles while the agent works. The project warns that its default Windows setup runs with very broad permissions, so tighten that before using it near anything sensitive.</p>
+<p><strong>Stars:</strong> 9505</p>
+<p><strong>Practical use:</strong> Steer DeepSeek, Claude, or Codex from one comfortable terminal screen, with readable diffs and a memory gauge.</p>
+<p><a href="https://github.com/ccch1mneyyy/dsh-TUI">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>0x0funky/agent-sprite-forge</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Agent Sprite Forge is a set of agent skills that turn one approved picture into a full 2D game character set, maps, and now whole playable browser games. You ask your coding agent for a character, it generates one still master image, and you approve the look while it is still cheap to change. The agent then makes a short video clip for each action, like walking, jumping, or attacking, starting from that approved picture so the character stays consistent. Ordinary deterministic tools then cut the character out of the background, line the frames up, find the clean loop, fix timing, and package everything for a game engine or web game. Version 1.0 can build complete games as a single browser file, including a boss battle, a side-scrolling level, and a top-down map. It has no house style: the agent first paints a small scene in a few very different styles and you choose, so every game does not end up looking the same.</p>
+<p><strong>Stars:</strong> 7201</p>
+<p><strong>Practical use:</strong> Make a small playable browser game, art included, starting from one character picture you approve.</p>
+<p><a href="https://github.com/0x0funky/agent-sprite-forge">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>google-gemini/demolab</title>
       <link>https://github.com/google-gemini/demolab</link>

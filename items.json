@@ -653,11 +653,11 @@
   "link": "https://github.com/bradautomates/claude-video",
   "repo": "bradautomates/claude-video",
   "stars": 22051,
-  "usage": "Drop a video link in and ask Claude what it says \u2014 handy for long talks, tutorials, and meetings you would rather skim than sit through."
+  "usage": "Drop a video link in and ask Claude what it says — handy for long talks, tutorials, and meetings you would rather skim than sit through."
  },
  {
   "date": "2026-11-28",
-  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work \u2014 provisioning, checking, and managing resources \u2014 instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
+  "description": "azure-skills is Microsoft's official agent plugin for working with Azure, the company's cloud platform. It bundles more than 19 skills plus a server that exposes over 200 tools across more than 40 Azure services, so an AI agent can actually do Azure work — provisioning, checking, and managing resources — instead of just talking about it. Being official, it comes from the team that builds Azure itself.",
   "link": "https://github.com/microsoft/azure-skills",
   "repo": "microsoft/azure-skills",
   "stars": 1682,
@@ -1566,5 +1566,29 @@
   "repo": "wondelai/skills",
   "stars": 3806,
   "usage": "Pressure-test an offer, a homepage, or a business idea with a famous framework, guided question by question."
+ },
+ {
+  "date": "2026-12-25",
+  "description": "MLflow is a big open source platform, dating back to 2018, for running AI in production rather than just in a demo. It started as a notebook for machine learning experiments and has grown into a control room for agents and large language models. It traces every step an agent took, so when an answer goes wrong you can replay what happened instead of guessing. It grades answers against test questions, including with another AI model as judge, so changes can be checked automatically. It keeps versions of your prompts, the instruction sheet you give the model, and lets you test new wording against the old. And it offers a gateway, one front door for calling models from different providers, with spending limits, backup models if one goes down, and secret keys kept in one place. It connects to more than sixty agent frameworks and providers and can be run on your own machines.",
+  "link": "https://github.com/mlflow/mlflow",
+  "repo": "mlflow/mlflow",
+  "stars": 30122,
+  "usage": "Watch, grade, and control an AI assistant once real customers depend on it, instead of guessing what it did."
+ },
+ {
+  "date": "2026-12-25",
+  "description": "dsh-TUI is a polished terminal interface for DeepSeek Harness, the coding agent setup built around DeepSeek models. Coding agents usually live in a plain text window as a wall of scrolling text, and this gives that wall some furniture: a split workspace, side-by-side views of the file changes the agent wants to make, and a side panel with nine built-in views like a task list and a timeline. It shows how fast the model is generating text and how full the agent's working memory is getting, which warns you before it starts forgetting the start of the job. The same screen can switch between DeepSeek Harness, Claude, and Codex, and import old conversation history read-only. There are color themes you can customize, and a small animated pixel whale that idles while the agent works. The project warns that its default Windows setup runs with very broad permissions, so tighten that before using it near anything sensitive.",
+  "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+  "repo": "ccch1mneyyy/dsh-TUI",
+  "stars": 9505,
+  "usage": "Steer DeepSeek, Claude, or Codex from one comfortable terminal screen, with readable diffs and a memory gauge."
+ },
+ {
+  "date": "2026-12-25",
+  "description": "Agent Sprite Forge is a set of agent skills that turn one approved picture into a full 2D game character set, maps, and now whole playable browser games. You ask your coding agent for a character, it generates one still master image, and you approve the look while it is still cheap to change. The agent then makes a short video clip for each action, like walking, jumping, or attacking, starting from that approved picture so the character stays consistent. Ordinary deterministic tools then cut the character out of the background, line the frames up, find the clean loop, fix timing, and package everything for a game engine or web game. Version 1.0 can build complete games as a single browser file, including a boss battle, a side-scrolling level, and a top-down map. It has no house style: the agent first paints a small scene in a few very different styles and you choose, so every game does not end up looking the same.",
+  "link": "https://github.com/0x0funky/agent-sprite-forge",
+  "repo": "0x0funky/agent-sprite-forge",
+  "stars": 7201,
+  "usage": "Make a small playable browser game, art included, starting from one character picture you approve."
  }
 ]
