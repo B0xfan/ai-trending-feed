@@ -1590,5 +1590,45 @@
   "repo": "0x0funky/agent-sprite-forge",
   "stars": 7201,
   "usage": "Make a small playable browser game, art included, starting from one character picture you approve."
+ },
+ {
+  "date": "2026-12-26",
+  "description": "Horizon is your own AI news radar. It pulls from RSS feeds, Hacker News, Reddit with its top comments, Telegram channels, people on X, GitHub releases and trending projects, financial watchlists, and general news searches, then throws away the noise and merges repeated coverage of the same story. The key idea is processing profiles, reusable editorial rules that say what belongs, what is worth keeping, and how the write-up should look, so technology news, an engineering deep dive, and financial news each get treated differently. You can score stories from zero to ten with your own rubric, set a cutoff, and cap how much of the digest any one topic can take. It delivers a daily briefing as a markdown file, a web page, an email, or a message in a chat tool like Slack or Discord, in English or Chinese. You run it yourself, so you bring your own model access and source list, and you teach it your taste.",
+  "link": "https://github.com/Thysrael/Horizon",
+  "repo": "Thysrael/Horizon",
+  "stars": 18839,
+  "usage": "Replace forty open tabs with one daily briefing scored by your own rules, instead of a feed ranked for engagement."
+ },
+ {
+  "date": "2026-12-26",
+  "description": "Claude Code Action is Anthropic's official way to put Claude Code inside GitHub, where a lot of software projects live. Mention Claude in a comment on a pull request, a proposed change other people review before it joins the project, or on an issue, a reported problem or requested feature, and it shows up with the context of that exact change already in hand. It can answer questions about the code, review the proposed change and suggest improvements, or go further and implement a fix, a refactor, or a small new feature, posting a progress checklist that ticks itself off while it works. It runs on your own GitHub runner, the machine your project already uses for automated jobs, and model calls go to the provider you choose. It ships ready-made patterns for automatic review on every pull request, extra review when sensitive files change, security-focused review, scheduled maintenance, sorting incoming issues, and keeping documentation in sync. A human still decides what merges.",
+  "link": "https://github.com/anthropics/claude-code-action",
+  "repo": "anthropics/claude-code-action",
+  "stars": 10861,
+  "usage": "Summon Claude inside a pull request or issue to answer, review, or write the fix, while your team keeps the final say."
+ },
+ {
+  "date": "2026-12-26",
+  "description": "Future AGI is an open source control room for AI agents, built around one idea: a better model alone does not know which of last week's answers were wrong, cannot test a fix before your users see it, and cannot tell whether the fix broke something else. It traces every run step by step, what the agent was asked, which tools it called, what came back, how long it took, and what it cost. It grades answers with mechanical checks, with another model judging against your criteria, or with an agent as judge that works through the whole run and points at the step that went wrong. It simulates realistic pretend users, in text or voice, so the agent can practice against scenarios drawn from real traffic. Then it helps you find a change that fixes the failures and prove it on a test set before it ships, with a gateway for live traffic that adds guardrails, spending budgets, and fallbacks if a provider goes down. It claims more than one hundred thirty built-in evaluations, and you can run it yourself or use their cloud version.",
+  "link": "https://github.com/future-agi/future-agi",
+  "repo": "future-agi/future-agi",
+  "stars": 6156,
+  "usage": "Grade an agent that real customers depend on, and prove a fix works before it ships instead of finding out from users."
+ },
+ {
+  "date": "2026-12-26",
+  "description": "LinkedIn Skills is twelve skills for Claude Code and Codex, the popular coding assistants, and no coding is required to use them. A skill is a packaged set of instructions that teaches an assistant one job well, and these jobs cover writing posts, drafting comments, handling replies, auditing a draft before you publish, planning a week of content, rewriting your profile, and turning a blog post or video transcript into a native LinkedIn post. An interviewer skill asks you questions and keeps a story bank of your real numbers and turning points, so drafts use your actual receipts instead of inventing details. The post writer marks places where your opinion is missing rather than inventing one, and a humanizer skill strips the tells that make writing sound machine-made. Every skill shows you a draft first and waits for your approval, so nothing publishes on its own. The same team ships matching bundles for other platforms with the same approve-before-publish flow.",
+  "link": "https://github.com/sergebulaev/linkedin-skills",
+  "repo": "sergebulaev/linkedin-skills",
+  "stars": 6937,
+  "usage": "Draft LinkedIn posts and comments in your own voice, with real details from your story bank and approval before anything publishes."
+ },
+ {
+  "date": "2026-12-26",
+  "description": "MinerU turns complex PDFs, scans, images, and Office documents into clean markdown and structured data an AI can actually use. Markdown is the plain text format with light formatting that these tools read best, and the hard part is everything a PDF does to torture you: tables that span pages, formulas, figures with captions, two-column layouts, and scanned pages that are slightly crooked. The new version handles ultra-tall and ultra-wide documents and foldouts, and automatically straightens skewed scans and photos. It can extract text, tables, formulas, and figures, read a long document a few pages at a time, and cite the original page or passage behind each answer, so an AI summary becomes something you can check. It plugs into agents through a skill, so you can ask your assistant to summarize a paper with page citations or pull tables out of a scanned report, and it can run locally so documents do not have to leave your machine. It uses its own open source license based on Apache with additional conditions, so a company building a product on it should read the terms.",
+  "link": "https://github.com/opendatalab/MinerU",
+  "repo": "opendatalab/MinerU",
+  "stars": 85850,
+  "usage": "Feed contracts, papers, invoices, or reports to an AI without mangling the tables, and check answers against the original pages."
  }
 ]
