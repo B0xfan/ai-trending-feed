@@ -1630,5 +1630,45 @@
   "repo": "opendatalab/MinerU",
   "stars": 85850,
   "usage": "Feed contracts, papers, invoices, or reports to an AI without mangling the tables, and check answers against the original pages."
+ },
+ {
+  "date": "2026-12-27",
+  "description": "Whisper is OpenAI's open speech recognition model, first released in 2022 and now the listening layer under a huge number of transcription apps. You hand it an audio file and it hands back the words, and in the same pass it can identify which language is being spoken, transcribe in that language, or translate the speech into English. It comes in sizes from tiny and fast to large and most accurate, plus a newer turbo size that runs much faster with very little accuracy loss, though turbo is not trained for translation so the regular multilingual sizes are the ones to use for turning Spanish speech into English text. Because the code and model weights are open under an MIT license, you can run it on your own machine with no per-minute charge and no recording leaving your computer, though the larger models want a decent graphics card and some technical comfort to set up.",
+  "link": "https://github.com/openai/whisper",
+  "repo": "openai/whisper",
+  "stars": 115931,
+  "usage": "Transcribe meetings, voice memos, or a Spanish conversation locally, and study the transcript without sending the recording to a cloud service."
+ },
+ {
+  "date": "2026-12-27",
+  "description": "Pi Web is a browser front end for pi, a coding agent that normally lives in the terminal. Terminal sessions pile up and are hard to search, so Pi Web puts them in a browser window while sharing pi's own session files and settings, meaning a conversation started in the terminal shows up in the browser and the other way around. You can browse past conversations grouped by project, rename and export them, see how much context and money each one is using, fork an old message into a new session or branch inside the same one, and pull another conversation in as background reading. It also shows project files, previews documents and images, and shows what changed in the code, with a desktop app for Mac and Windows. The project warns plainly that anyone who can reach Pi Web can run commands on your computer through the agent, so it belongs on your own machine or behind a password on a network you trust.",
+  "link": "https://github.com/agegr/pi-web",
+  "repo": "agegr/pi-web",
+  "stars": 9436,
+  "usage": "Keep track of long coding agent sessions, their costs, and their history in a readable window instead of hunting through terminal scrollback."
+ },
+ {
+  "date": "2026-12-27",
+  "description": "Lusor lets AI agents drive real iPhone and Android apps, not a pretend simulator phone, either on your own phone or on hosted cloud phones. It reads each screen as structured text with labeled buttons the agent can tap, scripts predictable flows directly for speed, and lets the agent look again and adapt when screens change. Ready-made kits cover jobs like comparing prices on a shopping app without adding anything to a cart, searching for places to stay under a nightly price cap and reporting the real total, and researching videos without liking or following anything. The purchase kit pauses for human approval and double-checks the total before any order is placed. The caution is obvious: an agent with a signed-in phone is one bad tap away from your bank, messages, and photos, so it is power tool territory best started on a spare or cloud phone.",
+  "link": "https://github.com/lusor-ai/lusor",
+  "repo": "lusor-ai/lusor",
+  "stars": 1338,
+  "usage": "Automate app-only research like price comparisons or stay searches, starting on a spare or cloud phone rather than your main one."
+ },
+ {
+  "date": "2026-12-27",
+  "description": "Warp is NVIDIA's Python framework for fast physics simulation on graphics cards, around since 2022. Simulating how robots move, fluids flow, or cloth drapes is heavy math that runs best on a graphics card, but programming graphics cards directly is a painful specialist skill, so Warp lets you write ordinary Python and compiles it into fast graphics card code for you. Its example simulates a million particles pulling on each other with gravity in about twenty lines. The key word is differentiable: a normal simulation only tells you what happens, while a differentiable one also tells you how to change the inputs to get a better outcome, which is how you plug physics into machine learning so a robot hand learns a grip that works instead of guessing thousands of times. It works alongside PyTorch and Jax and is open under an Apache license.",
+  "link": "https://github.com/NVIDIA/warp",
+  "repo": "NVIDIA/warp",
+  "stars": 7797,
+  "usage": "Teach robots and other physical systems how the world pushes back, writing plain Python instead of graphics card code."
+ },
+ {
+  "date": "2026-12-27",
+  "description": "Wan 2.2 is an open family of video generation models covering text to video, image to video, speech to video, and character animation that copies movement and expression from a reference performance. Its headline trick is a mixture of experts design, where specialized expert models take turns at different stages of making the video, giving a bigger and smarter overall system without more computer time per video. The practical headline is the smaller five billion parameter model, which makes 720p video at 24 frames per second on a consumer graphics card, turning video generation from a cloud service you rent into a tool on your own desk. It is already woven into ComfyUI and the Diffusers library, so a community is forming around it fast. The biggest models still want serious hardware, and generated video of people raises the usual consent and fakery questions.",
+  "link": "https://github.com/Wan-Video/Wan2.2",
+  "repo": "Wan-Video/Wan2.2",
+  "stars": 20971,
+  "usage": "Generate or animate short videos on your own graphics card, starting with the smaller 720p model if your hardware is modest."
  }
 ]
