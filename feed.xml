@@ -5,7 +5,67 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:59:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:59:24 +0000</lastBuildDate>
+    <item>
+      <title>thisnick/agent-wechat</title>
+      <link>https://github.com/thisnick/agent-wechat</link>
+      <guid isPermaLink="true">https://github.com/thisnick/agent-wechat</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Agent WeChat is an open source WeChat client that talks to WeChat directly, the way the official computer version does, without needing the official app running at all. You can use it as a desktop chat app, from a terminal, or through a connection other programs can talk to, and it covers direct messages, group chats, photos and video at original quality, voice notes, stickers, voice and video calls, the Moments feed, and even tracking money transfers and red packets. A plug-in for the OpenClaw agent lets an AI assistant read chats, hear transcribed voice notes, and reply, which turns a busy supplier or family group into something an agent can summarize and watch for mentions. The catch is plain: it is not made or approved by Tencent, and the authors warn WeChat may restrict accounts that use unofficial clients, so the power comes with a real risk to your own account.</p>
+<p><strong>Stars:</strong> 2916</p>
+<p><strong>Practical use:</strong> Let an AI agent summarize a busy WeChat group and flag messages that mention you, if you accept the account risk of an unofficial client.</p>
+<p><a href="https://github.com/thisnick/agent-wechat">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>Gamer92000/echo-dot-assist</title>
+      <link>https://github.com/Gamer92000/echo-dot-assist</link>
+      <guid isPermaLink="true">https://github.com/Gamer92000/echo-dot-assist</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Echo Dot Assist turns older Amazon Echo speakers into local voice satellites for Home Assistant, the free software you run in your own house to control lights, switches, and sensors. It keeps the Echo&#x27;s microphone processing and wake word, which are genuinely good at hearing you across a room, and replaces Alexa with a small local program that hands your request to Home Assistant on your own network, so the speaker never talks to Amazon again. It handles timers, announcements between rooms, follow-up questions, multiroom music, and Bluetooth speaker duty, and several Echos work out among themselves which one is closest so only one answers. The author is upfront that this is a tinkerer project: unlocking an Echo can mean opening the case and soldering wires, a mistake can leave the speaker unusable, and the code is described as vibecoded and unaudited. It works on specific older models, like the Echo Dot third generation.</p>
+<p><strong>Stars:</strong> 4283</p>
+<p><strong>Practical use:</strong> Give a spare older Echo a second life as a private, local voice assistant for your Home Assistant setup instead of sending everything to Amazon.</p>
+<p><a href="https://github.com/Gamer92000/echo-dot-assist">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>adaptyteam/paywall-expert</title>
+      <link>https://github.com/adaptyteam/paywall-expert</link>
+      <guid isPermaLink="true">https://github.com/adaptyteam/paywall-expert</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Paywall Expert is a Claude Code skill for subscription app pricing, built around one trap: judging a price test by conversion alone. Raise a weekly price and fewer people buy, so conversion falls and the test looks like a failure, even when each buyer pays enough more that money per visitor actually goes up. The skill judges the test on money per user, shows the math, and gives a plain verdict to ship, hold, or roll back, including how much more data you need when the sample is still too small to be sure. The arithmetic is done by a small calculator program bundled with the skill, not by the language model in its head, and the advice separates what is backed by actual tests from common practice. It can also grade a screenshot of your paywall, warn about App Store review risks, compare your price with market benchmarks, and keep a log of past decisions so you do not test the same idea twice.</p>
+<p><strong>Stars:</strong> 1249</p>
+<p><strong>Practical use:</strong> Get a ship, hold, or roll back call on a subscription price test, with the revenue math shown, before killing a higher price that is actually earning more.</p>
+<p><a href="https://github.com/adaptyteam/paywall-expert">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>clipy-recorder/claude-watch-video</title>
+      <link>https://github.com/clipy-recorder/claude-watch-video</link>
+      <guid isPermaLink="true">https://github.com/clipy-recorder/claude-watch-video</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Claude Watch Video gives Claude Code, Codex, Cursor, and a few other coding assistants a watch command for YouTube videos, Loom links, and video files. A text based assistant normally cannot open a video at all, so a teammate&#x27;s bug recording or a useful tutorial stays invisible to it. This tool turns the video into text first: for YouTube and Loom it fetches the captions or transcript on your own machine, and for a video file it transcribes the speech locally with a small speech model, picks out key moments, and grabs a screenshot of each one. Claude then answers with timestamps, so every claim points at the exact minute and second you can check. There is no account, no login, and nothing uploaded, though a YouTube video with no captions has nothing to fetch and would need to be handed over as a file instead.</p>
+<p><strong>Stars:</strong> 1030</p>
+<p><strong>Practical use:</strong> Ask questions about a tutorial, talk, or bug recording and get answers that cite the exact timestamp instead of watching the whole video yourself.</p>
+<p><a href="https://github.com/clipy-recorder/claude-watch-video">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>JacobTheJacobs/claude-lean</title>
+      <link>https://github.com/JacobTheJacobs/claude-lean</link>
+      <guid isPermaLink="true">https://github.com/JacobTheJacobs/claude-lean</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Claude Lean is a token optimizer for Claude Code, aimed at the background spending you never asked for: suggestions for your next prompt, automatic session titles, idle recaps, and the same tool descriptions repeated over and over. It cuts those background requests, shortens repeated descriptions, and helps avoid breaking the prompt cache discount you get when the start of a request stays the same as last time, while full instructions still load when they are actually needed. Your settings are backed up before anything changes and it uninstalls cleanly, with no telemetry phoning home. In the author&#x27;s own benchmarks the assistant solved the same number of problems with or without it, twenty out of thirty three, but ran about twenty four percent faster and cost about twenty percent less, so treat the numbers as promising rather than proven. Its report card reads your local logs and shows what a week of Claude Code cost at list prices and how much went to re-reading context.</p>
+<p><strong>Stars:</strong> 510</p>
+<p><strong>Practical use:</strong> Trim Claude Code&#x27;s background token overhead and see a report card of what your sessions actually cost, even on a flat subscription.</p>
+<p><a href="https://github.com/JacobTheJacobs/claude-lean">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>samyin999/busy-clawd</title>
+      <link>https://github.com/samyin999/busy-clawd</link>
+      <guid isPermaLink="true">https://github.com/samyin999/busy-clawd</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Busy Clawd puts a small animated Clawd, the crab-like character associated with Claude, on top of Claude Code&#x27;s message box, where he acts out whatever Claude is doing. He thinks while Claude thinks, hops around on a giant keyboard while commands run, swaps a red line of code for a green one while editing, and is joined by up to five mini Clawds when helper agents are running. He squashes the conversation flat when it gets compacted, finds small things to do while waiting for you, and falls asleep after five quiet minutes. There is a wardrobe of about one hundred fifty hats and accessories and twenty three team outfits, and you can ask Claude to make a new costume that lands in the wardrobe seconds later. Under the fun is a real interface idea: agent state at a glance, instead of a spinner. He sees what kind of thing Claude is doing, never what you or Claude wrote, with no network and no dependencies.</p>
+<p><strong>Stars:</strong> 612</p>
+<p><strong>Practical use:</strong> See at a glance whether Claude Code is reading, editing, running helpers, or waiting on you, with a mascot acting it out on the message box.</p>
+<p><a href="https://github.com/samyin999/busy-clawd">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>openai/whisper</title>
       <link>https://github.com/openai/whisper</link>
