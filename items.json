@@ -1718,5 +1718,21 @@
   "repo": "samyin999/busy-clawd",
   "stars": 612,
   "usage": "See at a glance whether Claude Code is reading, editing, running helpers, or waiting on you, with a mascot acting it out on the message box."
+ },
+ {
+  "date": "2026-12-29",
+  "description": "RAEA, the Render Anything Engine, lets you tell an AI what to make and have it write the result as React and TypeScript code: videos, motion graphics, 3D scenes, and games, rendered on your own GPU instead of a cloud service. What the AI makes lands in a chat app where you can watch it, scrub through it, and leave comments on the exact moment that needs fixing, and there is still a hand-editable timeline for trimming and moving clips yourself. Because everything it draws stays queryable as data, the agent can check its own work for clipped text, low contrast, unsafe areas near the edges, and frozen frames before you ever watch the result. The same project file can also play live as a game with keyboard or controller input, physics, and sound, and dragging something by hand writes the change back into the scene code so you and the agent are editing the same thing. It ships agent skills for Claude Code, but it is young and experimental, the app is described as unstable for now especially on Linux and Windows, and its source-available license bars competing products until each version turns fully open two years after release.",
+  "link": "https://github.com/shinyobjectz/raea",
+  "repo": "shinyobjectz/raea",
+  "stars": 7115,
+  "usage": "Describe a short promo video, explainer, or motion graphic in chat and let a coding agent build and render it on your own machine, then mark up the rough cut with comments."
+ },
+ {
+  "date": "2026-12-29",
+  "description": "RAGFlow is an open source retrieval engine that turns messy documents into a searchable knowledge layer for AI agents, so answers come from your actual files instead of the model's memory. It does deep document parsing across Word files, slide decks, spreadsheets, images, and scanned pages, keeping tables and layout intact instead of treating everything as plain paragraphs. When a question comes in, its agentic retrieval works like a researcher: breaking hard questions into smaller ones, searching, checking whether the evidence actually answers the question, and searching again if it does not. Answers carry traceable citations back to the exact passage, so a person can verify them in seconds and made-up answers get cut down. It can also compile documents into structured knowledge like summaries, topic trees, and timelines. Running it yourself is a real commitment, with suggested starting resources of four processor cores, sixteen gigabytes of memory, and fifty gigabytes of disk, though a cloud version exists.",
+  "link": "https://github.com/infiniflow/ragflow",
+  "repo": "infiniflow/ragflow",
+  "stars": 96415,
+  "usage": "Build an internal assistant or support tool that answers from your manuals, contracts, and tickets with citations you can click to check."
  }
 ]
