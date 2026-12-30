@@ -5,7 +5,37 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:59:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:59:22 +0000</lastBuildDate>
+    <item>
+      <title>coreyhaines31/marketingskills</title>
+      <link>https://github.com/coreyhaines31/marketingskills</link>
+      <guid isPermaLink="true">https://github.com/coreyhaines31/marketingskills</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Marketing Skills is a large library of marketing instruction files for Claude Code, Codex, Cursor, and other AI agents. Each skill teaches the agent how to do one kind of job properly, including conversion optimization, copywriting, search engine optimization, paid ads, analytics, pricing, launches, email sequences, and keeping customers from canceling. The key design choice is that every skill starts from one shared product marketing context file: what the product is, who it is for, what problem it solves, and how it is positioned against alternatives. That way the copywriting, search, and ads work all describe the same business instead of inventing three different ones, and the skills cross-reference each other so customer research feeds into copy and conversion work. There is even a skill for getting cited inside AI answers, the newer cousin of search ranking. It is free under the MIT license and heavily maintained, but the output is only as good as the context you fill in. Vague or wrong product context produces polished work aimed at the wrong people.</p>
+<p><strong>Stars:</strong> 69621</p>
+<p><strong>Practical use:</strong> Fill in one product context file for a business, then let your agent draft landing page copy, emails, ads, and search content that all stay on the same message.</p>
+<p><a href="https://github.com/coreyhaines31/marketingskills">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>yushui2022/Moltskin-Browser</title>
+      <link>https://github.com/yushui2022/Moltskin-Browser</link>
+      <guid isPermaLink="true">https://github.com/yushui2022/Moltskin-Browser</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Moltskin Browser is an open source, local-first fingerprint browser built on patched Chromium, the open source engine underneath Chrome. Each window runs in its own isolated profile with its own cookies, settings, proxy, and browser fingerprint, the combination of screen size, fonts, graphics hardware, time zone, and language signals websites use to recognize a device. Each profile is made to look like a separate, ordinary, coherent machine, and it can route through its own proxy so sites see a different network address. It runs on your own computer with no cloud account and no telemetry, on Mac, Windows, and Linux. For AI work it plugs into Claude Code, Codex, Cursor, and Playwright through MCP, with about seventy-two tool actions for creating profiles, navigating, clicking, filling forms, and taking screenshots, plus a built-in side agent with human approval gates for sensitive actions. It is young, it patches the browser engine itself, and a browser sees passwords and payment pages, so it deserves careful testing before you trust it with important logins. Using profile isolation to get around a site&#x27;s one-account rules is also on you.</p>
+<p><strong>Stars:</strong> 2548</p>
+<p><strong>Practical use:</strong> Give an agent separate clean browser sessions for a client account, a test account, and a logged-out view from another country or language, without mixing cookies between them.</p>
+<p><a href="https://github.com/yushui2022/Moltskin-Browser">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>anhao/ai-pose-gallery-zh</title>
+      <link>https://github.com/anhao/ai-pose-gallery-zh</link>
+      <guid isPermaLink="true">https://github.com/anhao/ai-pose-gallery-zh</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>AI Pose Gallery is a character reference workbench for AI image generation, built around the problem that the same character rarely looks like the same person twice. It holds one thousand original character sheets showing each character from the front, side, and back with the outfit broken down piece by piece, about fourteen hundred poses shown as body models and depth maps, more than three thousand costume references, and about fifteen hundred portrait references, over seven thousand entries and fourteen thousand images in all. A studio page lets you combine a portrait, an outfit, and a pose, assembles a careful written prompt, and sends it to an image model or to ComfyUI, the flowchart-style image generation tool. It is also a ComfyUI plugin, and a remote MCP service lets an assistant like Claude Code or Codex search the library and assemble prompts without downloading the whole collection. The interface works in Chinese, English, Thai, and Korean. The code is MIT licensed, but the images are credited to original artists and are meant for learning and lawful creative work, not reselling or putting a real person&#x27;s face on someone else, and some adult-oriented references are hidden behind a safe mode that is on by default.</p>
+<p><strong>Stars:</strong> 13264</p>
+<p><strong>Practical use:</strong> Pick one character sheet, then generate that same character in a running pose for one scene and a seated pose for the next, so a storybook or game keeps a consistent look across pages.</p>
+<p><a href="https://github.com/anhao/ai-pose-gallery-zh">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>shinyobjectz/raea</title>
       <link>https://github.com/shinyobjectz/raea</link>
