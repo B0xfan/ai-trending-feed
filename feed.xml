@@ -5,7 +5,37 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:59:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:59:00 +0000</lastBuildDate>
+    <item>
+      <title>hatchet-dev/hatchet</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Hatchet is an open source orchestration engine for background tasks, AI agents, and durable workflows. Orchestration means coordinating lots of pieces of work and deciding what runs when, and durable means the work survives trouble: if a server restarts in the middle of a long job, it picks back up instead of vanishing. It provides queuing, automatic retries when something fails, scheduling for jobs that should run later, and a live dashboard to see what is running, stuck, or failed, with the full history of every run kept for debugging. It works with Python, TypeScript, Go, and Ruby, uses Postgres to remember the state of every job, and can be self-hosted or used through its cloud version. It also has rate limiting, priorities so urgent work jumps ahead, worker slots so no machine is overloaded, and multi-tenancy so one installation can serve several teams separately. Traditional task queues are faster in raw throughput, but Hatchet trades a little overhead for not losing work.</p>
+<p><strong>Stars:</strong> 8613</p>
+<p><strong>Practical use:</strong> Keep a long-running agent job or batch process alive through failures, so a hiccup at minute nineteen retries the failed piece instead of starting over.</p>
+<p><a href="https://github.com/hatchet-dev/hatchet">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>bytedance/deer-flow</title>
+      <link>https://github.com/bytedance/deer-flow</link>
+      <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>DeerFlow is ByteDance&#x27;s open source long-horizon SuperAgent harness. Long-horizon means it is built for tasks that take minutes to hours, and a harness is the scaffolding around the AI model that lets it actually do things instead of just talking. Version 2 was rebuilt from scratch after the original deep research tool started being used for data pipelines, slide decks, dashboards, and content workflows. It is batteries included: a filesystem the agent can work in, long-term memory, built-in skills plus your own, a sandbox where the agent can run code and create files in isolation, sub-agents for complex multi-step jobs, and connections to outside tools through MCP. It is model-agnostic, working with any large language model that speaks the OpenAI-compatible interface. The honest warning in its readme matters: it can execute commands and read and write files, so it is designed for a local, trusted environment and should not be exposed to a network without reading its security notice.</p>
+<p><strong>Stars:</strong> 88031</p>
+<p><strong>Practical use:</strong> Hand an agent a real multi-step job like researching a topic and building a report or dashboard, with memory, skills, and helper agents, instead of wiring that scaffolding yourself.</p>
+<p><a href="https://github.com/bytedance/deer-flow">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>OpenBMB/MiniCPM-o</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="true">https://github.com/OpenBMB/MiniCPM-o</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>MiniCPM-o is an open source full-duplex omni-modal model from OpenBMB, with the 5.5 release open sourced on December 29, 2026. Full-duplex means it can listen and speak at the same time, like a phone call rather than a walkie-talkie, and omni-modal means it handles video, audio, speech, text, and tool calls together on one timeline. It continuously processes live video and audio while speaking, reasoning, and calling tools, so if you interrupt it mid-sentence or point the camera at something new, it can adapt right away. It is a mixture-of-experts model with 35 billion parameters total and about 3 billion active at a time, which lets it run in real time locally on an M4 iPad with memory use cut to about 7.6 gigabytes and response latency under a second. A desktop companion can delegate heavier computer-use work to background agents like Claude Code and Codex, since the model does not yet do end-to-end computer use on its own. Code and weights are under the Apache 2.0 license.</p>
+<p><strong>Stars:</strong> 27870</p>
+<p><strong>Practical use:</strong> Talk to an assistant that watches through the camera, answers out loud, and can be interrupted or redirected mid-task, running locally so video and audio stay on your own device.</p>
+<p><a href="https://github.com/OpenBMB/MiniCPM-o">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>coreyhaines31/marketingskills</title>
       <link>https://github.com/coreyhaines31/marketingskills</link>
