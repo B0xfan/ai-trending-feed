@@ -5,7 +5,37 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:58:27 +0000</lastBuildDate>
+    <item>
+      <title>t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="true">https://github.com/t8y2/motty</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Motty is a native desktop SSH client that puts the terminal, SFTP file panel, port forwards, and VNC/RDP remote desktops in one window, so a home server, storage box, or rented machine can be managed side by side instead of across separate apps. It adds an AI assistant that can read the terminal in Ask mode or run commands in Agent mode behind a risk rating and approval gate, with secrets scrubbed before anything reaches the model, and it can optionally expose its tools over MCP to an outside agent, off by default and token protected. A browser build via Docker lets it run on a NAS or headless server. Passwords live in an encrypted vault, there is no analytics tracking, and the license is Apache 2.0.</p>
+<p><strong>Stars:</strong> 6602</p>
+<p><strong>Practical use:</strong> Manage a home lab or a few servers from one window, and ask the built-in assistant what an error in the terminal means before approving any command it proposes.</p>
+<p><a href="https://github.com/t8y2/motty">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>huggingface/speech-to-speech</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid isPermaLink="true">https://github.com/huggingface/speech-to-speech</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Speech-to-speech is Hugging Face&#x27;s low-latency voice agent built from open models that runs entirely on your own computer, with no API key and no cloud, and works offline after the first download. It chains four swappable stages: a listener that detects when you start and stop speaking, a speech-to-text model, a language model that composes the reply and can use tools, and a text-to-speech voice that starts speaking while the reply is still being written. The default lineup uses Silero, Parakeet, and Qwen models sized for a good laptop or a GPU machine. It speaks the OpenAI Realtime protocol, so existing realtime apps can point at your machine instead, and the same pipeline runs in production as the conversation backend for thousands of Reachy Mini robots. The license is Apache 2.0.</p>
+<p><strong>Stars:</strong> 14469</p>
+<p><strong>Practical use:</strong> Build a talking assistant, kiosk, or robot voice that keeps recordings on your own machine, or point an existing OpenAI Realtime app at your computer instead of the cloud.</p>
+<p><a href="https://github.com/huggingface/speech-to-speech">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>artemnovitckii/claude-animation-skills</title>
+      <link>https://github.com/artemnovitckii/claude-animation-skills</link>
+      <guid isPermaLink="true">https://github.com/artemnovitckii/claude-animation-skills</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Claude Animation Skills is a set of sixteen Claude Code skills that make finished vertical animations for reels with no footage and no editing app, rendered on your own computer. You type a style name and your idea, and the skill draws every frame: styles include PS2, Sims, Roblox, Vox, Minecraft, and Kurzgesagt, plus a paper collage explainer, a stick figure explainer, a route drawing itself across a 3D city map, and a phone coming apart with every part labelled. Flat styles render in about ten seconds and 3D ones in a minute and a half to two and a half minutes, producing a video file and a contact sheet with the safe area marked so captions stay clear of app buttons.</p>
+<p><strong>Stars:</strong> 4890</p>
+<p><strong>Practical use:</strong> Turn a typed idea into a ready-to-post vertical animation for a reel or explainer, without filming anything or opening a video editor.</p>
+<p><a href="https://github.com/artemnovitckii/claude-animation-skills">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>hatchet-dev/hatchet</title>
       <link>https://github.com/hatchet-dev/hatchet</link>
