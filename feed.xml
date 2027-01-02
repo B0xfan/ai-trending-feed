@@ -5,7 +5,27 @@
     <link>https://github.com/trending</link>
     <description>One item per repo from the daily AI Trending report: what it does, how many stars it has, and how you would actually use it.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:58:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:58:56 +0000</lastBuildDate>
+    <item>
+      <title>stanfordnlp/dspy</title>
+      <link>https://github.com/stanfordnlp/dspy</link>
+      <guid isPermaLink="true">https://github.com/stanfordnlp/dspy</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>DSPy, from Stanford&#x27;s NLP group, is a framework for programming language models instead of hand-writing brittle prompts. Its slogan is programming, not prompting: you describe the job in structured Python code, saying what goes in, what should come out, and how the steps connect, then give it examples of correct work. DSPy can automatically try different prompt wordings and example combinations, measure which version performs best against your examples, and keep the winner. It can optimize both the prompts and the model&#x27;s weights, and it is built for modular AI systems like classifiers, retrieval systems that look up documents before answering, and agent loops. It started in early 2023, has had well over a hundred releases, and is MIT licensed. The honest limit is that automatic optimization is only as good as the examples and scorecard you give it, so it removes hand tuning but not judgment.</p>
+<p><strong>Stars:</strong> 40240</p>
+<p><strong>Practical use:</strong> Build an AI feature that has to work every day, like sorting support emails, and let the system measure and improve its own prompts against examples you trust instead of polishing one fragile paragraph by hand.</p>
+<p><a href="https://github.com/stanfordnlp/dspy">View on GitHub</a></p>]]></description>
+    </item>
+    <item>
+      <title>monicahq/monica</title>
+      <link>https://github.com/monicahq/monica</link>
+      <guid isPermaLink="true">https://github.com/monicahq/monica</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Monica is an open-source personal CRM, around since 2017, that helps you remember friends, family, and business relationships: birthdays, dinners, conversations, things you lent out, and follow-ups you promised. It organizes life into separate vaults for family, friends, and work, with contacts, life events on a timeline, and reminders for dates that matter, and you can run your own copy on your own server for free or use their hosted service. What puts it on the trending chart now is that it also works as a backend for your agents, with a JSON API and an MCP server, so an AI assistant can ask when you last talked with someone, what you discussed, and what you promised, and can record a new note after a conversation. The record lives in a system you can inspect and control, instead of in an assistant&#x27;s hidden memory. It is AGPL licensed. Each account belongs to one person today, and shared editing for couples or households is a stated goal, not a current feature.</p>
+<p><strong>Stars:</strong> 26654</p>
+<p><strong>Practical use:</strong> Keep one inspectable record of the people in your life, and let your AI assistant read and add to it through MCP so it stops forgetting who matters and what you promised them.</p>
+<p><a href="https://github.com/monicahq/monica">View on GitHub</a></p>]]></description>
+    </item>
     <item>
       <title>t8y2/motty</title>
       <link>https://github.com/t8y2/motty</link>

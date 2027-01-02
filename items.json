@@ -1806,5 +1806,21 @@
     "stars": 4890,
     "description": "Claude Animation Skills is a set of sixteen Claude Code skills that make finished vertical animations for reels with no footage and no editing app, rendered on your own computer. You type a style name and your idea, and the skill draws every frame: styles include PS2, Sims, Roblox, Vox, Minecraft, and Kurzgesagt, plus a paper collage explainer, a stick figure explainer, a route drawing itself across a 3D city map, and a phone coming apart with every part labelled. Flat styles render in about ten seconds and 3D ones in a minute and a half to two and a half minutes, producing a video file and a contact sheet with the safe area marked so captions stay clear of app buttons.",
     "usage": "Turn a typed idea into a ready-to-post vertical animation for a reel or explainer, without filming anything or opening a video editor."
+  },
+  {
+    "repo": "stanfordnlp/dspy",
+    "link": "https://github.com/stanfordnlp/dspy",
+    "date": "2027-01-02",
+    "stars": 40240,
+    "description": "DSPy, from Stanford's NLP group, is a framework for programming language models instead of hand-writing brittle prompts. Its slogan is programming, not prompting: you describe the job in structured Python code, saying what goes in, what should come out, and how the steps connect, then give it examples of correct work. DSPy can automatically try different prompt wordings and example combinations, measure which version performs best against your examples, and keep the winner. It can optimize both the prompts and the model's weights, and it is built for modular AI systems like classifiers, retrieval systems that look up documents before answering, and agent loops. It started in early 2023, has had well over a hundred releases, and is MIT licensed. The honest limit is that automatic optimization is only as good as the examples and scorecard you give it, so it removes hand tuning but not judgment.",
+    "usage": "Build an AI feature that has to work every day, like sorting support emails, and let the system measure and improve its own prompts against examples you trust instead of polishing one fragile paragraph by hand."
+  },
+  {
+    "repo": "monicahq/monica",
+    "link": "https://github.com/monicahq/monica",
+    "date": "2027-01-02",
+    "stars": 26654,
+    "description": "Monica is an open-source personal CRM, around since 2017, that helps you remember friends, family, and business relationships: birthdays, dinners, conversations, things you lent out, and follow-ups you promised. It organizes life into separate vaults for family, friends, and work, with contacts, life events on a timeline, and reminders for dates that matter, and you can run your own copy on your own server for free or use their hosted service. What puts it on the trending chart now is that it also works as a backend for your agents, with a JSON API and an MCP server, so an AI assistant can ask when you last talked with someone, what you discussed, and what you promised, and can record a new note after a conversation. The record lives in a system you can inspect and control, instead of in an assistant's hidden memory. It is AGPL licensed. Each account belongs to one person today, and shared editing for couples or households is a stated goal, not a current feature.",
+    "usage": "Keep one inspectable record of the people in your life, and let your AI assistant read and add to it through MCP so it stops forgetting who matters and what you promised them."
   }
 ]
